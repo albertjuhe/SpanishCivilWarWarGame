@@ -189,7 +189,7 @@ func _ready() -> void:
 		$Difficulty.visible = false
 		_build_tutorial_panel()
 	$Calendar.pressed.connect(_show_calendar)
-	$Legend.pressed.connect(func(): legend_dialog.popup_centered(Vector2i(820, 960)))
+	$Legend.pressed.connect(func(): legend_dialog.popup_centered(Vector2i(840, 720)))
 	_build_legend()
 	_build_layer_panel()
 	$Fit.pressed.connect(fit_view)
@@ -316,10 +316,16 @@ func _build_legend() -> void:
 	legend_dialog = AcceptDialog.new()
 	legend_dialog.title = tr("Cómo leer las fichas")
 	legend_dialog.ok_button_text = tr("Cerrar")
+	var scroll := ScrollContainer.new()
+	scroll.custom_minimum_size = Vector2(790, 560)
+	scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	scroll.vertical_scroll_mode = ScrollContainer.SCROLL_MODE_AUTO
+	legend_dialog.add_child(scroll)
 	legend_view = Control.new()
-	legend_view.custom_minimum_size = Vector2(790, 1060)
+	legend_view.custom_minimum_size = Vector2(780, 1060)
+	legend_view.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	legend_view.draw.connect(_draw_legend)
-	legend_dialog.add_child(legend_view)
+	scroll.add_child(legend_view)
 	add_child(legend_dialog)
 
 
@@ -410,17 +416,23 @@ func _draw_legend() -> void:
 			tr("«T»: transporte. Solo los barcos de transporte llevan tropas; los aviones de transporte, una tropa entre aeródromos.")]],
 	]
 	canvas = legend_view
-	var row_height := 124.0
+	var body_width := 600.0
+	var cursor := 8.0
 	for row in samples.size():
-		var top := 8.0 + row * row_height
+		var top := cursor
 		var unit: Dictionary = samples[row][0]
 		_draw_counter(font, unit, Rect2(16, top, 116, 100), 56)
 		legend_view.draw_string(font, Vector2(156, top + 20), samples[row][1], HORIZONTAL_ALIGNMENT_LEFT, -1, 17, INK)
+		var body_top := top + 42.0
 		for line in samples[row][2].size():
-			legend_view.draw_string(font, Vector2(156, top + 44 + line * 19), samples[row][2][line],
-				HORIZONTAL_ALIGNMENT_LEFT, 620, 14, Color(INK, 0.82))
+			var text: String = samples[row][2][line]
+			legend_view.draw_multiline_string(font, Vector2(156, body_top), text,
+				HORIZONTAL_ALIGNMENT_LEFT, body_width, 14, -1, Color(INK, 0.82))
+			var wrapped := font.get_multiline_string_size(text, HORIZONTAL_ALIGNMENT_LEFT, body_width, 14)
+			body_top += wrapped.y + 4.0
+		cursor = maxf(top + 100.0, body_top) + 18.0
 	canvas = self
-	var top := 8.0 + samples.size() * row_height + 6
+	var top := cursor + 6.0
 	legend_view.draw_string(font, Vector2(16, top + 14), tr("Colores y marcas"), HORIZONTAL_ALIGNMENT_LEFT, -1, 17, INK)
 	var swatches := [
 		[REPUBLIC, "REGULAR", tr("Ejército Popular")], [REPUBLIC, "BI", tr("Brigadas Int.")], [REPUBLIC, "USSR", tr("Soviéticos")],
@@ -433,6 +445,7 @@ func _draw_legend() -> void:
 		legend_view.draw_rect(swatch, FILLS[swatches[index][0]][swatches[index][1]].lightened(0.28))
 		legend_view.draw_rect(swatch, FACTION_FRAMES[swatches[index][0]], false, 3.0)
 		legend_view.draw_string(font, spot + Vector2(38, 15), swatches[index][2], HORIZONTAL_ALIGNMENT_LEFT, 150, 14, Color(INK, 0.82))
+	var notes_top := top + 104.0
 	var notes := [
 		tr("Borde rojo: República · Borde amarillo: Nacional. El relleno indica el contingente."),
 		tr("Círculo negro con número: fichas apiladas en el hexágono (se ve la más fuerte; tócalo para elegir otra)."),
@@ -442,8 +455,15 @@ func _draw_legend() -> void:
 		tr("Barco en el borde de una ciudad, unido con una raya: flota amarrada en ese puerto."),
 		tr("Tablón marrón sobre un río: puente. Solo se cruzan los ríos por los puentes; aspa roja: puente volado."),
 	]
+	var note_width := 750.0
+	var note_y := notes_top
 	for line in notes.size():
-		legend_view.draw_string(font, Vector2(16, top + 104 + line * 19), notes[line], HORIZONTAL_ALIGNMENT_LEFT, 770, 14, Color(INK, 0.82))
+		legend_view.draw_multiline_string(font, Vector2(16, note_y), notes[line],
+			HORIZONTAL_ALIGNMENT_LEFT, note_width, 14, -1, Color(INK, 0.82))
+		note_y += font.get_multiline_string_size(notes[line], HORIZONTAL_ALIGNMENT_LEFT, note_width, 14).y + 5.0
+	var needed := Vector2(780, note_y + 8.0)
+	if legend_view.custom_minimum_size != needed:
+		legend_view.custom_minimum_size = needed
 
 
 func _event_status() -> String:
