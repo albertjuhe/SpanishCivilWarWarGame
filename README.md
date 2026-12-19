@@ -12,6 +12,36 @@ El objetivo es entrenar un agente capaz de jugar partidas completas y tomar deci
 
 La cabecera de cada partida incluye un vocabulario global y congelado de unidades (`data/vocabulario_unidades.json`) para usar como tabla de embeddings, de modo que los identificadores numéricos sean iguales en todas las partidas. La idea es separar la investigación del entorno del modelado: primero generar datos diversos con bots y exploración, después entrenar y evaluar un agente que aprenda a maniobrar, combatir, abastecer y ganar retos.
 
+## Capturas
+
+![Menú principal](docs/images/menu.png)
+
+*Menú principal: tutoriales, retos, nueva partida y ajustes.*
+
+![Campaña completa](docs/images/campana.png)
+
+*Campaña de 17 bimestres sobre el mapa hexagonal de la Península, con suministro, frentes y refuerzos.*
+
+![Fichas ampliadas](docs/images/fichas.png)
+
+*Fichas ampliadas: fuerza, movimiento, factor aire-superficie (rallitas) y pila de unidades.*
+
+![Combate con apoyo aéreo](docs/images/combate.png)
+
+*Combate: proporción, modificadores de terreno y apoyo aéreo antes de resolver el dado.*
+
+![Apoyo aéreo en el combate](docs/images/combate-aereo.png)
+
+*Apoyo aéreo: una escuadrilla en Cádiz suma su fuerza al ataque sobre Málaga.*
+
+![Flota y bloqueo](docs/images/flota.png)
+
+*Flota: acorazado, crucero, destructor, submarino y transportes con su propio factor de movimiento.*
+
+![Leyenda de unidades](docs/images/leyenda.png)
+
+*Leyenda integrada con los distintos tipos de tierra, aviación y flota.*
+
 Abre la carpeta en Godot 4.7 y pulsa F5. Elige bando con «Juegas: República / Nacional» (reinicia la partida). El ordenador lleva el otro, y los Nacionales siempre abren el bimestre. El selector Fácil/Normal/Difícil cambia las decisiones del rival, no sus dados ni su fuerza.
 
 ## Controles
