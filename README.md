@@ -1,5 +1,17 @@
 # La Guerra Civil Española (1936) — prototipo en Godot
 
+## Resumen del juego
+
+Wargame hexagonal en Godot 4 sobre la Guerra Civil Española. Se juega por turnos entre dos bandos, República y Nacional, con 17 bimestres de campaña: suministro y refuerzos, movimiento con zona de control, combate terrestre, batallas navales y aéreas, artillería y bombarderos, puentes e ingenieros, transporte marítimo y puente aéreo del Estrecho, fortificaciones con puntos de producción y eventos históricos.
+
+Incluye un rival controlado por la IA, tres niveles de dificultad, tutoriales de campaña, economía y combate, y 30 retos en 10 niveles de dificultad. El mapa, el escenario, las provincias y el calendario están en `data/`, y las reglas implementadas se documentan en `DOCUMENTACION.md`.
+
+### Idea: un agente de IA que juegue
+
+El objetivo es entrenar un agente capaz de jugar partidas completas y tomar decisiones tácticas y estratégicas, no solo seguir reglas. Para ello el juego graba cada jugada en JSONL con el estado del tablero, las acciones legales, la acción tomada, su efecto y el resultado final; ese dataset alimenta modelos supervisados y de refuerzo.
+
+La cabecera de cada partida incluye un vocabulario global y congelado de unidades (`data/vocabulario_unidades.json`) para usar como tabla de embeddings, de modo que los identificadores numéricos sean iguales en todas las partidas. La idea es separar la investigación del entorno del modelado: primero generar datos diversos con bots y exploración, después entrenar y evaluar un agente que aprenda a maniobrar, combatir, abastecer y ganar retos.
+
 Abre la carpeta en Godot 4.7 y pulsa F5. Elige bando con «Juegas: República / Nacional» (reinicia la partida). El ordenador lleva el otro, y los Nacionales siempre abren el bimestre. El selector Fácil/Normal/Difícil cambia las decisiones del rival, no sus dados ni su fuerza.
 
 ## Controles
