@@ -1,0 +1,684 @@
+b20df25abd	Fácil
+960b44c579	Normal
+6554e96b71	Difícil
+ee84ea0426	Juegas: República
+af35de4842	Juegas: Nacional
+1906b868f2	Fortificación · 3 PP
+a29ac065e9	Menú
+d5763763a5	Fichas
+b0743a1c9d	Calendario
+66e114d044	Encuadrar
+582480bcc5	Ampliar
+b8be6cf04b	Reducir
+5214fb41e8	Calendario de campaña
+92eb39a140	Cerrar
+87827cff44	Refuerzos
+3f3466455a	Entendido
+d3270bdb8d	Guardar
+b46105abe4	Guarda la partida para continuarla desde el menú. También se guarda sola al empezar cada turno tuyo.
+9151c0eb84	Salir
+bcf4017c55	Guarda la partida (si es posible) y cierra el juego.
+55c9901cb2	[b]Referencia provisional.[/b] Las fichas listadas en cada bimestre entran en juego. Eventos aplicados: puente aéreo, carreteras (turno 4), Bilbao (−3 PP, turno 6), caída del Norte (+2 PP, turno 8), ruptura al Mediterráneo, soviéticos finales (turno 13), retirada de voluntarios (turno 14) y caída de Cataluña (turno 16).
+e8c4d50bd3	[b]Eventos ocurridos:[/b] 
+2bd923a95c	  (actual)
+899384c03e	[b]%s[/b]\nNacional: %s\nRepública: %s
+53217e62e1	\nEvento: 
+d4954b94c6	\nEn juego: 
+d5970f0ad8	Cómo leer las fichas
+060ea77274	PP ?
+9bec482c88	Cómo se ganan y se gastan los puntos de producción (PP)
+652aa9bc65	Puntos de producción (PP)
+d209b57d93	Tu situación
+b4c1c411c3	Tienes %d PP. Al empezar este turno cobraste %d PP.
+b617c9e656	Fortificaciones: te quedan %d de %d.
+fddab82f24	En el turno 1 no se pueden gastar PP: se guardan para el turno siguiente.
+e0ba47d94c	Cómo se ganan
+3e1a449451	Al empezar tu turno cobras la producción de cada ciudad que ya era tuya al empezar el turno y que tiene suministro; pasa el ratón por una ciudad para ver cuántos PP da. Lo que no gastes se guarda para más adelante.
+c6b5eff1bb	Desde el turno 6, si Bilbao ha caído, la República cobra 3 PP menos. Desde el turno 8, si los nacionales tienen Bilbao, Santander y Gijón, cobran 2 PP más.
+927ef18c16	Cómo se gastan
+f1c1bbca1a	Solo en la fase de Refuerzos y desde el turno 2. Elige una opción en el desplegable que aparece junto al botón de avanzar y toca una ciudad (o la casilla a fortificar).
+bb824deead	• Fortificación: 3 PP, en una casilla con una ficha tuya. Baja una columna a quien la ataque. Como mucho 2 por bando en toda la partida.
+d7ffcef1e3	• Los PP no se gastan en reclutar ni reconstruir: las tropas nuevas llegan solo por el calendario de refuerzos.
+178575f8a2	Dónde se construyen
+013fdc5662	En cualquier casilla con una ficha de tierra tuya, al principio de la fase de Refuerzos. La fortificación queda en esa casilla.
+1139e97251	Los refuerzos históricos del calendario llegan gratis en su turno: no cuestan PP.
+698e476ac1	Ejército (cuadro con aspa)
+3ff3494094	Arriba: nombre de la unidad.
+fc59ed2f65	Primer número (4): fuerza de combate. Segundo (4): movimiento (montaña cuesta 2).
+1c6594e7a7	Rallitas a la derecha: factor aire-superficie (1 en infantería; 2 en blindados; 4 en antiaéreas).
+cdd863a654	Blindados: cuadro con un óvalo. Mismas reglas que los ejércitos.
+27116c52a7	Guarnición (cuadro con punto)
+e5a61f9bbc	2-3: fuerza 2 y movimiento 3.
+7a7483794f	No entra en montaña ni hace marcha estratégica.
+c4ca2012fc	Esquina naranja «½»: sin suministro; combate con la mitad de su fuerza.
+b783a8a5ca	Aviación (avión de fondo)
+0825087c34	Caza (2-6, 2 rallitas): +1 en duelo aéreo; a superficie solo acierta con 4 o 5.
+01df5d30c2	Caza-bombardero (3-6, 3 rallitas, «FB»): polivalente, sin bonus.
+7a9f2453d9	Bombardero (2-4, 4 rallitas): ataca tierra, barcos y puentes; no ataca aviones.
+7144155e62	Izquierda: fuerza. Derecha: alcance desde su base.
+c5b2795f59	«R»: en reserva; no apoya tus ataques, pero sí defiende.
+90d4812397	Flota (barco de perfil)
+ad3110390a	Acorazado 4-3 (4 rallitas): buque insignia; crucero 3-4 (3); destructor 2-4 (2); submarino 2-4 (2); transporte 1-3 (1).
+c1d04edab6	Primer número: fuerza de combate. Segundo: hexágonos que puede navegar por turno.
+b8df3e5ffb	Destructor: +1 contra submarinos y único barco que puede atacarlos.
+0db2546819	Submarino: solo lo atacan destructores o aviones; él ataca barcos salvo destructores.
+12eb60bdb9	Rallitas: factor aire-superficie (4 el acorazado, 3 el crucero, 2 el destructor).
+15bdacc761	Cada barco usa su propio factor de movimiento; «+1»: tropas embarcadas (máx. 2).
+abddb0a072	Antiaérea (A)
+669b10a688	Antiaérea: solo dispara a aviones enemigos en su alcance (dado 2/4/5).
+d308af0d28	No ataca tierra ni puentes; tiene 4 rallitas (factor aire-superficie).
+0d5c364d65	Artillería y acorazados/cruceros: bombardean a 2 hexágonos (aciertan con 2, 4 o 5).
+201a702d3c	Azul claro: ejército portugués, neutral hasta que la República entre en Portugal.
+daf30980c4	Ingenieros (puente) y transportes
+1fc4672571	Ingenieros: botón Puentes en movimiento; vuelan o tienden un puente junto a ellos. 0 rallitas.
+e5a201cb0a	«T»: transporte. Solo los barcos de transporte llevan tropas; los aviones de transporte, una tropa entre aeródromos.
+a4fe73738a	Colores y marcas
+7338897e8f	Ejército Popular
+bbd3810d11	Brigadas Int.
+228cdfa8e5	Soviéticos
+344c91afa0	Ejército Nacional
+8ba2d3ed9c	África
+f25c9a89d5	CTV italiano
+d92a4f8773	Legión Cóndor
+ea71b362e3	Portugal
+79ce83303e	Borde rojo: República · Borde amarillo: Nacional. El relleno indica el contingente.
+3525f717c9	Círculo negro con número: fichas apiladas en el hexágono (se ve la más fuerte; tócalo para elegir otra).
+d5b87c0009	«+Av» / «+Fl»: aviones o barcos en el mismo hexágono. Amplía el mapa para ver dibujos y nombres.
+b3efa60be7	Avión morado en la esquina: el ejército puede volar con el puente aéreo (Ceuta → Sevilla o Cádiz, turnos 1 y 2).
+a51c027fe6	Rallitas junto al tipo: factor aire-superficie (1 infantería; 2 blindados, cazas y destructores; 3 cruceros; 4 antiaéreas, bombarderos y acorazados).
+503b3211e6	Barco en el borde de una ciudad, unido con una raya: flota amarrada en ese puerto.
+08c07d1059	Tablón marrón sobre un río: puente. Solo se cruzan los ríos por los puentes; aspa roja: puente volado.
+5ca82bd8ac	Cae Bilbao
+0fd8dbf582	Cae el Frente Norte
+3fb6ba7ad9	Ruptura al Mediterráneo
+d17bd0591c	Cae Cataluña
+bf47f86535	%s (turno %d)
+24b7e71852	ninguno todavía.
+c760c207de	EVENTO: 
+ff89ad56fe	Tu turno. Las fortificaciones con PP se abren en el segundo bimestre.
+2f1d2dfcc1	 Puente aéreo: selecciona un ejército en Ceuta y toca Sevilla o Cádiz.
+2084f13d1d	Puedes fortificar una casilla con una ficha tuya (3 PP).
+69e6d3a402	Llegan: 
+944d1664dc	  ·  Carreteras abiertas: +2 PM siguiendo carretera y marcha estratégica de 10 por territorio propio.
+34780c25c0	  ·  1 unidad sin suministro (fuerza a la mitad).
+4c148b7c41	  ·  %d unidades sin suministro (fuerza a la mitad).
+323ba7fe56	Ir a movimiento
+e45475b045	%s (%s) en %s
+4fd53833e9	 · ahora %s
+61786dfcf3	Turno %d
+ce2d73fe08	Tus refuerzos:
+5b0c044edb	El enemigo ha recibido:
+20b74bc3e4	Están marcados en el mapa con un anillo y la palabra «Refuerzo» durante este turno.
+f7d74926e7	Solo se puede guardar durante tu turno.
+335d4f7292	No se ha podido guardar la partida.
+938c02fdee	Partida guardada (turno %d). Podrás continuarla desde el menú.
+217725f1c4	Ir a combate
+e7b929e818	Terminar turno
+642b752c6f	Partida cargada: turno %d. 
+dcce3c3f24	Embarcar
+350519cb15	Mover
+8209e5b4fc	Puentes
+1bc33ad5ec	Atacar
+ae4db01737	Bombardear
+2a13c53812	Activar avión
+7e752770d0	Reservar avión
+4161c850dc	Toca un hexágono marcado en naranja al otro lado del río: con puente lo vuelas, sin puente lo construyes. El ingeniero no podrá moverse ni atacar este turno.
+2cb39b8861	Toca un destino para mover a los ingenieros.
+2047075aba	Toca un objetivo naranja dentro del alcance. Acierta con dado 2, 4 o 5.
+945ad33c26	Toca un enemigo adyacente para atacar.
+d38d538eff	queda en reserva: no apoyará tus ataques, pero sí defenderá
+4431ce80bc	vuelve a apoyar tus ataques
+5734892a46	%s embarca en %s. Mueve el barco y toca la costa morada para desembarcar.
+362c0571f8	%s embarca en %s. Queda sitio: pulsa otra vez Embarcar para subir %s.
+6e26fd1aac	Toca una ficha propia y después un destino resaltado. Cada barco navega tantos hexágonos como su factor de movimiento (segundo número).
+9908c80ef5	Toca una ficha propia y luego un enemigo adyacente marcado en rojo. Cada objetivo muestra la proporción y el apoyo aéreo (tuyo vs. del enemigo).
+4439045038	El bando %s está jugando…
+a718e1015b	fortificación en 
+4f1df0bdfe	Refuerzos %s: 
+d634a42dc8	ninguno
+cf7f91d5c2	  ·  1 unidad sin suministro.
+42fd7e50a3	  ·  %d unidades sin suministro.
+76abf9c2a9	aterriza en %s
+ca2699083d	aborta el vuelo hacia %s
+af3089e668	es derribado rumbo a %s
+a0313f2243	Puente aéreo: %s %s.
+d4e1ac60a0	Transporte aéreo: %s vuela a %s.
+12074c449c	Flota %s: 
+4d02d764d5	Movimiento %s: %s.
+4c0981ed57	%s vuela el puente junto a %s.
+4c8df521d6	%s tiende un puente hacia %s.
+776ca8c474	Bombardeo %s en %s
+22c195c1a1	Bombardeo de %s en %s: dado %d · %s
+64f6e09854	Ataque %s en %s
+9b78fce7f2	Ataque %s en %s: dado %d · %s
+a1c93abbf7	Combate naval en %s
+d53e3fa05d	Combate naval en %s: dado %d · %s
+62faff4bc0	Desembarco %s en %s
+35e18b2b00	Desembarco anfibio %s en %s: dado %d · %s
+3233a83b8f	fallo
+7824139f00	puente destruido
+12b4c5b56d	%s derribado
+142c895cf8	duelo aéreo %s
+5347cb7da1	%s eliminado
+d10444f7cd	aguas de
+f9a0fd6b80	cerca de
+cacd8a0c26	Empate.
+12cc3756a1	Victoria republicana por aniquilación.
+0573388794	Victoria nacional por aniquilación.
+5f245953d6	Victoria republicana por superioridad 10:1.
+1595320b44	Victoria nacional por superioridad 10:1.
+771ea690fc	Empate: %d puntos (ciudades + provincias) por bando.
+eb03a71ae0	Victoria republicana por ciudades y provincias (%d a %d).
+6a16599820	Victoria nacional por ciudades y provincias (%d a %d).
+c5bac33393	Fortificación construida en %s (−1 columna al atacarla).
+5c1168c553	No es posible: hace falta una unidad propia en el hexágono, %d PP y no superar %d fortificaciones.
+74b612b5eb	aborta el vuelo hacia %s (dado 2)
+8dd5cc7dbc	es derribado rumbo a %s (dado 5)
+ba3722db6b	no puede volar a %s
+55a448d6ef	%s vuela en avión de transporte a %s. Ya no puede moverse este turno.
+a62a48bba6	%s vuela el puente hacia %s: nadie podrá cruzar el río por ahí.
+b26b670f42	Bombardeo en %s
+6e52d45984	%s queda vacía, pero el bombardeo no permite avanzar: solo se avanza tras ganar un ataque. Entra en la fase de movimiento del turno siguiente.
+7be3eeea24	%s avanza a %s.
+02e1953d62	No se puede avanzar.
+7e200b6651	%s cambia su base a %s.
+c926c7a49c	el interceptor se hunde
+27b02ca202	el interceptor se retira
+96d0e19ec3	ambos pierden barcos
+9387b26079	el convoy vuelve atrás
+1c1d5ea018	el convoy se hunde con las tropas
+e5fad974e2	el convoy pasa sin daños
+ca548071b0	¡Interceptado! Dado %d: %s.
+13dee951cb	Detenido junto a la flota enemiga.
+2de497a191	Navegación realizada.
+00feeb3bb5	%s desembarca en %s.
+228b8a1742	Detenida por ZOC enemiga.
+72034013a0	Movimiento realizado.
+be5428bcf8	Marcha estratégica: la unidad no podrá atacar este turno.
+f07f03f9e7	Ataque
+76f500c682	Combate naval
+f6f8e0dee1	Desembarco anfibio
+ff04b0605b	%s en %s
+021d090cd0	Ese ataque no es posible: debe ser adyacente y con fichas que no hayan atacado.
+c369f17831	%s en %s: dado %d · %s
+cc8c8dbaf8	  ·  Toca el hexágono liberado para avanzar (toca antes el origen para elegir la ficha).
+d09387680a	  ·  No hay puente: no puedes avanzar a través del río.
+0c6f02086a	Un barco no asalta ciudades ni tropas: si está en el mar junto al objetivo, suma su fuerza al ataque de tus fichas de tierra. Ataca con ellas.
+ca1a7a7d01	También puede bombardear objetivos a 2 casillas o menos (acierta con 2, 4 o 5), pero está a %d: acércalo en la fase de movimiento.
+519e6b2a44	Este turno ya ha disparado.
+8a82b23ff0	%s · %s · %d PP%s
+affbc7f573	República
+7a51896e64	Nacional
+468d7d7473	 · puerto
+5ce955ebd7	Provincia de %s (%s)
+b4f399c91c	Portugal (en guerra)
+2c0a01925c	Portugal (neutral)
+6cedb5b8d7	Fortificada (%s, −1 columna)
+9a703dd45e	 (aislada: fuerza %d)
+5e9d21563d	 [a bordo: %s %s]
+7c536de892	 (radio %d%s)
+517b525ac1	, ya actuó
+5c9e1748a5	 (neutral)
+a8e9ce9e71	Hexágono vacío.
+97220aa2ce	Av %d%s
+29d4686334	Refuerzo
+7fd58b0112	Atacante eliminado
+010741a2a9	Atacante retrocede
+43618e2fd5	Intercambio
+968fcf05ff	Defensor retrocede
+9f8dcb2faf	Defensor eliminado
+d36ab02e53	Sin efecto
+943c96c56e	 (menos de 1:3)
+c4b9b1150d	 (más de 6:1)
+029a5c4974	Dado %d · %s%s
+7c28840263	Tirando el dado…
+5d0b03803c	Dado
+57d1f77548	Resultado
+94c4f09579	acierto
+074e106458	Acierta con 2, 4 o 5: elimina la ficha enemiga más débil o el puente.
+981ddf3d1a	Dado %d · %s
+b1df567469	Alcance %d · apoya combates dentro de esta zona
+91b4561abe	Volar puente
+68ab90f8a3	Tender puente
+6c0814c4ae	Bombardear · 2/4/5
+ee0df45dbe	Bombardear puente · 2/4/5
+ebf3e628ca	Objetivo aéreo · 2/4/5
+8ab8014151	Ataque %s · Defensa %s
+ebbc5f0e10	puente: puedes avanzar
+524fd86fb2	sin puente: no avanzas
+e42298f6f4	no puedes ganar: solo NE, AR o AE
+ca1e87d4b1	%d barcos
+6898dfc243	%d aire
+de2f8789cb	La Guerra Civil Española (1936)
+aa4109511a	Movimiento
+3bb2d80a0a	Combate
+7434b37278	Turno rival
+0475def81f	Fin
+7b5491677d	Turno %d/%d · %s · %s · PP %d · Ciudades R%d N%d · Prov. R%d N%d
+8c1c4f831c	%s %s · %d PM  |  %s
+bc3adcf31b	Zoom: rueda, pellizco o +/− · 0: encuadrar · Mover: arrastrar o flechas · Espacio: acelerar la IA · F: pantalla completa
+ebfbce571e	Mostrar en el mapa
+1641d6a701	Tropas de tierra
+1815de2741	Aviación
+7ea82df746	Flota
+3957ebb0c4	Alcance de los aviones
+36dd86cda7	Siguiente ▸
+204c35a4e0	Jugar partida completa
+ae63dc2d63	Pista
+17965461c2	Reintentar
+1f30bc9e1f	Siguiente reto ▸
+75d4f54dbe	Reto terminado.
+3f50a6019f	Tutorial terminado.
+874df7e75f	Turno republicano…
+4e5b32948e	Movimiento republicano: %s.
+554abf7888	Ataque republicano en %s
+e8edb42265	Ataque republicano en %s: dado %d · %s
+d167c4dce9	LA GUERRA CIVIL ESPAÑOLA
+c7a3c8f1bf	Juego de estrategia por hexágonos inspirado en el wargame de NAC (1984)
+4550f7059c	Tutoriales: aprende jugando, paso a paso
+bac45936f0	Retos
+8dc8a9a501	%d pequeñas misiones · %d superadas
+3ca9e35f5a	Continuar partida
+f58f2ce2e4	Turno %d · Juegas: %s
+1cbf09fef4	Nueva partida
+33f0a627a6	Campaña completa de 17 turnos contra el ordenador
+77df56df7a	Ya tienes una partida guardada. Si empiezas una nueva, se sustituirá al empezar tu primer turno.\n\n¿Empezar una partida nueva?
+d7998af4c8	Empezar nueva
+847607d75e	Cancelar
+a26ac1f38c	Ajustes · Idioma:
+13a94fdfe1	Guardar mis partidas de retos para entrenar una IA
+40c7a1ce48	Cada jugada se guarda en la carpeta dataset del proyecto, en formato JSON.
+7174b1d173	Cae Bilbao: la República pierde %d PP por turno de forma permanente%s.
+3054ed614f	 desde el turno %d
+14becc846e	Cae el Frente Norte: el bando Nacional gana +%d PP por turno de industria pesada%s.
+60f4a94a0d	Ruptura al Mediterráneo: los Nacionales cortan el territorio republicano entre Barcelona y Valencia. Cataluña queda separada por tierra del Centro-Sur y depende de sus puertos.
+10a1f4a3e6	Cae Barcelona: se eliminan las %d fichas republicanas que quedaban en Cataluña.
+890fa6e1d2	La República invade Portugal: el ejército portugués entra en guerra del lado nacional.
+90246447cd	duelo aéreo %s, 
+e870ddb083	aviación +%d / +%d
+ded0ba8f27	montaña -1
+708103b5ff	ciudad -1
+5a3746b604	fortificación -1
+f860c60698	río -1
+50bb8724eb	anfibio %d
+4644cb0d03	sin suministro +1
+b8040cd54b	%s embarca en %s
+4da6b2d3c6	%s interceptado: %s
+68b0e7a33f	%s desembarca en %s
+eb7cca3a2c	%s desembarca junto a %s
+604589a49c	Campaña
+5d5ddb4cd0	Tutorial de %s · paso %d de %d · turno %d
+70093db865	ninguna ciudad
+9bca4c0859	¡Tutorial completado!
+d29b306e7b	Has conquistado [b]Málaga[/b] y [b]Jaén[/b]. Ya sabes mover, atacar, usar la aviación y la flota, desembarcar, manejar los puentes y fortificar con PP.\n\nEn la partida completa hay 17 turnos, toda España y un rival que piensa. ¡Suerte!
+efd3dd09ca	Fin del tutorial
+eb8a9224af	Se acabaron los 4 turnos sin tomar [b]%s[/b]. No pasa nada: lo importante es que ya conoces todas las acciones.\n\n
+ee23c4f89c	 y 
+1d6cc670d7	Puedes repetir el tutorial desde el menú, probar los de economía y combate o empezar una partida completa.
+c605643dd2	Primero selecciona %s (toca su casilla, varias veces si hay una pila).
+1d36b37bd4	Lee el panel del tutorial y pulsa «Siguiente».
+7e6f6e42ae	En este paso toca solo las casillas marcadas con el anillo blanco.
+983958db99	retos
+6c5788943d	Reto %d de %d · turno %d de %d
+2bca211c04	Conquista [b]%s[/b]
+2f46976dfb	Conserva [b]%s[/b]
+1220e34655	Lleva [b]%s[/b] a la casilla marcada
+21a5827b4b	Ocupa la casilla marcada con cualquier ficha de tierra
+b5cffe1bad	Elimina %s
+bc697ffdf1	Deja sin suministro a [b]%s[/b] (se comprueba al empezar el turno enemigo)
+18c256f839	Cobra [b]%d PP[/b] o más al empezar el turno siguiente
+b27164679d	Conquista [b]%s[/b] y consérvala hasta el final
+413909315f	Conserva [b]%s[/b] tras el turno enemigo
+fce3ae12b0	Tienes 1 turno.
+4466c68642	Tienes %d turnos.
+ca888fd699	Pista:
+6f1e08bf6c	Pulsa [b]Siguiente reto[/b] para continuar.
+5126630d59	¡Has superado los %d retos! Ya estás listo para la campaña completa.
+a013b325f0	¡Reto superado!
+0417d8e608	[b]%s[/b] conseguido.
+d2392b9710	Reto no superado
+628dc6b956	Se acabaron los turnos.\n\n[color=#f0c419]Pista:[/color] %s\n\nPulsa [b]Reintentar[/b] para volver a intentarlo.
+94ea81e036	Reto %d · %s
+758d8b1cbf	combate
+d950269d4a	Ya sabes calcular la proporción, aprovechar pilas, aviación y barcos, castigar a los aislados, cruzar ríos por los puentes y leer cada resultado de la tabla.\n\nDesde el menú puedes probar el tutorial de economía o jugar la campaña completa.
+3c2f72b2a8	¡Tutorial de combate completado!
+1939b43530	Huelva y Málaga son tuyas. 
+37a1d5937b	Fin del tutorial de combate
+64e3b104fc	Se acabaron los turnos sin tomar [b]%s[/b]. 
+b423b38bbe	La [b]Columna de Jaén[/b] (4) ha atacado tu guarnición de Córdoba (2): 2:1 sobre el papel. Pero la ciudad (−1), tu fortificación (−1) y el río que cruzaba (−1) la han dejado en la peor columna, [b]1:3[/b]: solo puede salir AR o AE.\n\n%s
+0c2f1e2ef2	Ha salido [b]AE[/b]: el atacante es eliminado.
+f4f9949ab4	Ha salido [b]AR[/b]: el atacante retrocede 2 casillas (o muere si no puede).
+391e73bc11	Ya conoces todo el combate. 
+fab662e5f4	[b]Objetivo:[/b] toma [b]%s[/b] antes de que acabe el turno %d.\n\n
+ec12e847b5	Huelva y Málaga ya son tuyas. Termina el turno cuando quieras.\n\n
+8cdb383715	Pistas: acerca fichas para formar pilas, mira la etiqueta de cada objetivo y busca 3:1 o más. Evita las columnas bajas: con 1:1 o menos te arriesgas a AR (retroceder) o AE (perder la pila).
+802b8386da	economía
+d5e513d1d2	Empezaste cobrando [b]%d PP[/b] por turno y ahora cobras [b]%d[/b]; la República ha pasado de %d a [b]%d[/b].
+7fd11d34ad	Recuerda: cobras por las ciudades que tenías al empezar el turno y que están abastecidas, los PP se acumulan, y cortar el suministro enemigo le quita producción y fuerza. Desde el menú puedes probar el tutorial de combate o jugar la campaña.
+f4b0a65272	¡Tutorial de economía completado!
+95c49a8711	Fin del tutorial de economía
+f00daa98e3	Arriba, en la barra de estado, ves [b]PP %d[/b]. Al empezar cada turno cobras la producción de tus ciudades:\n\n[b]%s = %d PP[/b]\n\nEl número de cada ciudad es su producción: Sevilla 3, Cádiz 2, Algeciras 0…
+1af63cc860	La República ha cobrado solo [b]%d PP[/b] (antes %d): ha perdido Huelva y Jaén está aislada.\n\nTú has cobrado [b]%d PP[/b]: %s. Como no gastaste nada, tienes [b]%d PP[/b]: los puntos se acumulan.\n\nAdemás, la Columna de Málaga ha destruido tus [b]Milicias de Antequera[/b].
+d772bcd2a5	Te quedan [b]%d PP[/b]. Lo que no gastes pasa al turno siguiente: puedes ahorrar para levantar otra fortificación más adelante. Las tropas nuevas llegan solo por el calendario de refuerzos.
+8a14b97ffd	Este turno cobras [b]%d PP[/b]: %s.\n\nHuelva y Jaén suman producción para ti y la República solo cobró [b]%d PP[/b]. Tienes [b]%d PP[/b] para gastar.
+41e628591e	Todo lo básico:\nmover, atacar,\naviación y flota
+a37cdc4c3a	Economía
+67a1421230	Los PP: cobrar,\nfortificar y\ncortar suministro
+8a2d15b1ac	Proporciones, terreno,\npilas, aviación\ny resultados
+ce4b051f56	Republicano
+728eaf516a	republicanos
+c72c9adf1a	nacionales
+407347913e	La pila
+cf64ddd90e	Unas milicias defienden [b]Huelva[/b] y una columna republicana baja desde Aracena para socorrerlas. Toma la ciudad y consérvala hasta el final del segundo turno.
+50924fe04c	Reúne los dos ejércitos de África y la guarnición en la casilla junto a Huelva: atacan juntos, 4 + 4 + 2 = 10 contra 2, que con la ciudad queda en 4:1. Avanza con un ejército de 4, no con la guarnición, y deja la Columna de Sevilla cubriendo el norte.
+9fbfa6b5b6	Hasta 3 fichas por casilla, y las fichas apiladas suman su fuerza. Quien avanza tras el combate es quien defenderá la casilla.
+d7814e95c2	Sin mojarse
+f0068b55b9	Conquista [b]Jaén[/b] en dos turnos. Al norte de la ciudad corre el Guadalquivir y desde Úbeda llega una columna de socorro. La República tiene cazas en Cartagena.
+1c24ffad0f	Atacar cruzando un río baja una columna, y sin puente no podrías entrar en la ciudad. Lleva la pila al oeste de Jaén cruzando el puente de Córdoba: allí no hay río. La Legión Cóndor apoya el ataque, pero antes tendrá que ganar el duelo con los cazas.
+f3906d185f	Ciudad, montaña, río y fortificación bajan una columna cada uno. Elige bien desde dónde atacas.
+42f0201332	Resistir en Jaén
+f7c0829616	Juegas con la [b]República[/b]. Una pila nacional de fuerza 10 está al oeste de Jaén y la IA atacará cuando vea buena proporción. Resiste dos turnos. Tienes 3 PP y una columna cerca.
+77a0753037	Mete la Columna de Úbeda en Jaén y fortifícala con los 3 PP: 10 contra 4 es 2:1, la ciudad y la fortificación lo bajan a 1:2, donde el atacante no puede ganar. Los cazas de Cartagena pueden quitarle el apoyo aéreo.
+162014d4d1	Defender bien es sumar fuerza en la casilla y aprovechar el terreno: ciudad, río y fortificación.
+8f58c119c2	Apoyo aéreo
+4d5b961dca	Tu pila está junto a [b]Málaga[/b], pero tus dos escuadrillas están en Ceuta, fuera de alcance, y en Málaga esperan cazas y una antiaérea republicanos. Tienes dos turnos.
+7f09d27234	En la fase de movimiento cambia cada escuadrilla a Cádiz: desde allí llegan a Málaga. Puedes bombardear la antiaérea con un avión en la fase de combate (dado 2/4/5), o aceptar el riesgo: su factor 4 puede derribar al avión que ataque. Antes del combate terrestre los aviones de los dos bandos se enfrentan en un duelo.
+1f07bde369	Un avión cambia de base una vez por turno, a una ciudad propia con aeródromo o de 2 PP o más. Si los dos bandos tienen aviones al alcance, primero hay duelo aéreo. Las antiaéreas solo disparan a aviones.
+2264a86d4f	Puente aéreo
+fd3aee356d	Julio de 1936. Tres unidades de África esperan en Ceuta. Toma [b]Huelva[/b] y [b]Málaga[/b] en tres turnos.\n\nEl puente aéreo especial lleva [b]dos ejércitos[/b] por turno a Sevilla o Cádiz. Para la tercera unidad tienes un [b]Junkers Ju 52[/b] de transporte.
+e58235b876	Movimiento: selecciona cada ejército de Ceuta y toca Sevilla (en morado). El Tabor vuela con el Ju 52: selecciónalo y toca Sevilla, que tiene aeródromo. Tras el puente aéreo especial aún pueden andar; con el Ju 52 llegan sin PM. Una pila contra Huelva y otra contra Málaga.
+eb8db7ea12	Un avión de transporte lleva una ficha de tierra de una base aérea propia a otra dentro de su alcance; la ficha llega sin PM y el avión gasta su cambio de base.
+8e8dd6628c	La ofensiva de Córdoba
+0dbfafcb16	Agosto de 1936. La columna de Miaja baja de Sierra Morena hacia [b]Córdoba[/b]. Tómala en tres turnos.\n\nLos nacionales mandarán socorro desde Sevilla por la orilla sur del Guadalquivir, que solo se cruza por los puentes.
+3f755244ff	Turno 1: en la fase de combate selecciona los Katiuskas, pulsa Bombardear y toca la casilla de la otra orilla, al suroeste de Córdoba: vuela ese puente (si tocas Córdoba volarías el del este). Sin él, el socorro de Sevilla tendrá que dar un rodeo o atacar cruzando el río. Córdoba tiene una antiaérea: puedes bombardearla primero o atacar desde el norte, donde no hay río, y dejar que los cazas disputen el cielo.
+fef2d7e4a3	Un bombardero puede volar puentes o atacar tropas, barcos y aviones a distancia, pero las antiaéreas disparan solo a aviones y su factor aire-superficie las hace peligrosas. Cortar el camino de los refuerzos aísla el campo de batalla.
+3dc383ee8a	Escolta
+df993ae603	Un crucero y unos destructores republicanos vigilan Málaga. Si tu convoy pasa a su lado, lo interceptarán. Toma [b]Málaga[/b] en tres turnos.
+5430e558ac	Primero el mar: junta el crucero y los destructores en la misma casilla junto a un barco enemigo y atácalo; la escuadrilla de Cádiz también ayuda. Con el mar limpio, embarca el ejército en Algeciras, navega junto a Málaga y desembarca con los barcos de guerra al lado.
+0e1f5f9fbc	Primero se gana el mar y después se desembarca. Un convoy interceptado puede hundirse con sus tropas.
+70e8876e41	Desembarco en Almería
+6903ba6342	Málaga ya es nacional. Por tierra, [b]Almería[/b] queda lejos, tras las sierras. Llévate dos ejércitos por mar y toma la ciudad en tres turnos.\n\nUnos destructores republicanos patrullan delante del puerto.
+4128bc92b7	Turno 1: embarca los dos ejércitos en el transporte y navega hacia el este con el crucero delante. Hunde o aparta a los destructores antes de pasar a su lado. Junto a Almería, el crucero bombardea la ciudad (hasta 2 casillas) y luego asalta desde el transporte: los barcos al lado suman su fuerza.
+46cd1ff100	El desembarco anfibio baja una columna. El bombardeo previo y los barcos de apoyo lo compensan.
+7ebc81717c	El bloqueo del Estrecho
+6c74d0f022	Juegas con la [b]República[/b]. Tres ejércitos de África esperan en Ceuta para cruzar el Estrecho y atacar [b]Málaga[/b]. El puente aéreo ya no funciona: solo pueden pasar por mar.\n\nConserva Málaga tres turnos.
+9f47363fb0	Tus barcos interceptan a todo convoy que entre en una casilla vecina. Pon el crucero y los destructores juntos entre Ceuta y la costa, lejos del Crucero Canarias, y ataca el transporte si puedes. En tierra, mete la columna de Ronda en Málaga.
+b7ba0cf7b5	El dominio del mar decide si el enemigo puede trasladar tropas. Un solo transporte hundido vale por dos ejércitos.
+9638166b5d	Volar el puente
+5ed80a3901	Agosto de 1936. La columna de Yagüe sube hacia [b]Badajoz[/b]. El Guadiana solo se cruza por dos puentes: el de la ciudad y el de Medellín, al este.\n\nTienes [b]un solo equipo de ingenieros[/b]. Resiste cuatro turnos. La IA nacional juega de verdad y trae [b]zapadores[/b] que tienden puentes.
+82a872002d	El puente peligroso es el de Medellín: por ahí los nacionales cruzan sin mojarse. Turno 1: lleva los ingenieros a la casilla de la Columna de Mérida, pulsa Puentes y vuela Medellín; mete la columna en Badajoz. Turno 2: vuelve a Badajoz y vuela el puente de la ciudad. Turno 3: los zapadores nacionales habrán tendido un puente al este de Badajoz; ve a la orilla norte de ese puente y vuélalo. Si sus zapadores cruzan, cortan el suministro de la ciudad y su defensa cae a la mitad.
+e698ccd35b	Un río sin puentes es una muralla: se puede atacar a través de él, pero el vencedor no puede avanzar.
+b6f494958f	Tender un puente
+39f8c084ac	Los republicanos han volado el puente de Badajoz. Aunque ganes un combate a través del río, [b]no podrás entrar[/b] en la ciudad. Tus ingenieros pueden tender un puente nuevo, pero los zapadores republicanos intentarán volarlo.\n\nToma Badajoz en tres turnos.
+7ae5070bbe	Primero los ingenieros: pulsa Puentes y tiende el puente hacia el norte, al este de Badajoz. Luego cruza con las columnas a esa casilla y ataca desde allí, sin río. Al otro lado del río cortas el suministro de la ciudad y su defensa queda a la mitad. Si el puente cae, tiéndelo otra vez.
+988593c4e1	El orden importa: el puente se tiende antes de mover a las tropas que lo usarán.
+e0b6557bd5	El Alcázar de Toledo
+ed1302908b	Septiembre de 1936. Toma [b]Toledo[/b] en cuatro turnos. Madrid enviará columnas de socorro, y el Tajo rodea la ciudad por el sur y el este: solo se entra desde el norte y el oeste.
+8881c1fc57	Cruza por los puentes de Talavera. Pon una pila en la carretera de Madrid, al nordeste de Toledo: frena los refuerzos y corta el suministro. Bombardea con la artillería y asalta desde el norte cuando el defensor esté aislado.
+58f8489fab	Aislar la ciudad antes del asalto vale más que llegar el primero.
+e3c19874c2	Fuego de artillería
+44ba2ad62a	Jaén está defendida por dos fichas que suman 5 y la República tiene artillería en la ciudad. Tu pila de 11 solo saca 1:1 contra ella. Tienes tres turnos y la IA juega al máximo nivel.\n\nLa [b]Artillería pesada[/b] dispara a 2 casillas o menos en la fase de combate.
+ea53c016fa	En combate, selecciona la artillería, pulsa Bombardear y toca Jaén: con 2, 4 o 5 elimina la ficha más débil. Después ataca con la pila. Cuidado: su artillería también puede bombardear tu pila. Si falla, bombardea otra vez el turno siguiente antes de que llegue la columna de Úbeda.
+f4a3c1adad	Bombardear antes de asaltar debilita al defensor sin arriesgar tus tropas.
+e7a36a894d	Los tanques de Seseña
+29bc2f0ed5	Octubre de 1936. Llegan los primeros [b]blindados soviéticos[/b]. Las columnas africanas están a las puertas de Madrid y ya han tomado Toledo.\n\nRecupera [b]Toledo[/b] en cuatro turnos sin perder [b]Madrid[/b]. Desde el turno 4 las carreteras están abiertas.
+fe40f19733	La carretera Madrid–Toledo da +2 PM a quien empieza con todos sus PM y la sigue. Rompe primero la pila de Seseña con los blindados, la Brigada y el apoyo de la artillería. Toledo está fortificada y tiene el Tajo al sur y al este: atácala desde el norte o el oeste, mejor cuando la hayas aislado. Deja siempre dos fichas en Madrid.
+e75902010b	Los blindados siguen las reglas de los ejércitos, pero no pueden volar en avión. Las carreteras multiplican su alcance.
+22eddaaa7b	La sierra de Granada
+dc281dbb7b	Agosto de 1936. [b]Granada[/b] ha quedado nacional, rodeada de sierras republicanas. Tómala en cuatro turnos antes de que llegue la columna de socorro de Varela.\n\nGranada está en plena montaña.
+d8e499ebbe	Las guarniciones no pueden entrar en montaña y la montaña cuesta 2 PM: las milicias no te sirven para el asalto. Corta primero el camino del oeste con una columna y bombardea con la artillería. Asalta con las columnas desde las casillas de llano del sur, junto a la costa de Motril.
+9b1954047f	Montaña: cuesta 2 PM, prohibida para guarniciones y baja una columna a quien ataque allí.
+45e301a044	Cerco y asalto
+0445b82854	Jaén está fortificada, la defiende una columna de fuerza 4 y la IA, al máximo nivel, mandará refuerzos desde Úbeda. Atacar ya es arriesgado. Tienes tres turnos.
+8504f1ebfb	Turno 1: corta su suministro con una pila al oeste (Columna y Guarnición de Córdoba) y la Columna de Granada al este. Turno 2: aislada combate a mitad de fuerza y tú subes una columna. No dejes que la columna de Úbeda rompa el cerco.
+5f67d80b35	Primero aislar y después atacar: el defensor pierde la mitad de su fuerza y tú ganas una columna.
+f7621c2519	Dos frentes, una fortificación
+4201508dc4	Juegas con la [b]República[/b]. Los nacionales atacarán Jaén y Málaga a la vez, y la IA juega al máximo nivel. Solo tienes 3 PP: una fortificación. Resiste tres turnos.
+8e1d8ba018	A Jaén puede llegar la Columna de Úbeda; a Málaga no llega nadie. Fortifica Málaga y mete Úbeda en Jaén. Usa los cazas para disputar el cielo donde ataque la Legión Cóndor.
+778833545d	Con recursos escasos, refuerza donde puedas mover tropas y fortifica donde no.
+f348c56fdb	Málaga y Almería
+e62061b330	Toma [b]Málaga[/b] y [b]Almería[/b] en tres turnos. Málaga está fortificada y tiene cazas; Almería recibirá una columna de refuerzo y tiene el mar al lado.
+dcd4af4b1d	Málaga: África I y el Tabor junto a la ciudad, el crucero en el mar y la Legión Cóndor. Almería: la Columna de Granada y la Bandera al oeste de la ciudad y los destructores en el mar de al lado.
+7a4ebbb178	Dos ofensivas a la vez obligan a repartir bien la aviación y la flota.
+3e7b9b6116	No pasarán
+1ea20d03af	Noviembre de 1936. Cuatro columnas africanas y la Legión Cóndor atacan [b]Madrid[/b]. Por el norte, otra columna baja hacia [b]Guadalajara[/b], tu salida hacia Valencia.\n\nResiste cuatro turnos sin perder ninguna de las dos. Llegan las Brigadas Internacionales.
+22ba4df093	Fortifica Madrid con los PP del primer turno y mete tres fichas fuertes. No dejes fichas sueltas fuera: la IA solo ataca cuando tiene buena proporción. Manda a Guadalajara la Brigada XI cuando llegue y usa los Chatos para defender.
+7076e6813f	En defensa, la fuerza concentrada en buen terreno aguanta; las fichas aisladas caen una a una.
+43a253cdbe	El Jarama
+5c1dd0d11c	Febrero de 1937. Los nacionales quieren cruzar el [b]Jarama[/b] y cortar la carretera de Valencia. Hay tres puentes: uno al sur de Madrid y dos junto a Guadalajara.\n\nTienes dos equipos de ingenieros y cuatro turnos. Conserva Madrid y Guadalajara.
+80f02f0252	Cada ingeniero vuela un puente por turno, pero los nacionales también traen zapadores que pueden tender puentes nuevos: vigila su ficha. Los Zapadores de Madrid vuelan el suyo el turno 1; los de Guadalajara tienen dos, así que protege su casilla con la Brigada XV mientras vuelan el segundo. Si un puente cae en manos nacionales, contraataca antes de que crucen más tropas.
+7d058fd190	Elegir qué puente volar primero es elegir dónde quieres que ataque el enemigo.
+82932d9ab7	Guadalajara
+4f622d8226	Marzo de 1937. Las divisiones italianas del [b]CTV[/b] avanzan bajo la lluvia hacia Guadalajara. Su aviación está en el barro; la tuya despega desde Madrid.\n\nEn cuatro turnos, destruye las dos divisiones de camisas negras y conserva Guadalajara.
+12ab93a377	Las Fiamme Nere y las Penne Nere tienen fuerza 2. Junta las dos brigadas internacionales y la División Líster contra una de ellas y suma los dos escuadrones de cazas. Un DR no basta: rodea la casilla para que no puedan retroceder.
+b5e207678f	Con la superioridad aérea de tu lado, un contraataque concentrado destroza a un enemigo que avanza.
+ab82e944ab	La campaña del Sur
+0ebf9a1a80	En cinco turnos toma [b]Huelva, Málaga, Jaén y Almería[/b] sin perder [b]Granada[/b]. Una columna republicana avanza desde el este y la IA defiende.
+4ff51f1b8b	Lleva la Columna de Sevilla a Huelva. Cerca Jaén con la pila de Córdoba al oeste y la Columna de Granada al este, y atácala al turno siguiente. Málaga necesita crucero y aviación, y Almería, los destructores. Deja siempre una ficha en Granada. Los PP solo sirven para fortificar.
+6ee8f0c9a7	Atacar sin descuidar la retaguardia: una ciudad sin guarnición se pierde en un turno.
+21e7bf612e	El Cinturón de Hierro
+83f2c8b0a3	Junio de 1937. [b]Bilbao[/b] está fortificada y bien defendida. Tienes seis turnos, las Brigadas Navarras, la Legión Cóndor y la flota.\n\nUn asalto directo saldría a 1:1 o peor. Piensa cómo debilitar la ciudad antes.
+1914483445	Bilbao se abastece desde Santander por el oeste. Envía dos brigadas por el sur a cortar la costa al oeste de la ciudad: aislada, su defensa baja a la mitad y tú ganas una columna. Acerca el Cervera para bombardear desde el mar y ataca con todo cuando esté cercada.
+e383057b34	Una fortaleza se rinde antes por hambre que por asalto.
+3fb2764c59	El Frente Norte
+a40244c50d	Agosto de 1937. Bilbao ya es tuya. Toma [b]Santander[/b] y [b]Gijón[/b] en seis turnos. Santander está fortificada. Entre las dos ciudades están los Picos de Europa: la montaña cuesta 2 PM y protege al defensor.
+9d0748a581	Santander primero, con el CTV y dos brigadas por el sur y el crucero en la costa. Mientras, las columnas gallegas de Oviedo fijan a los asturianos. Para Gijón, rodea las montañas por la costa: no ataques en montaña si puedes evitarlo.
+c2d1810439	En una campaña larga, cada turno cuenta: decide qué tropas avanzan y cuáles protegen lo conquistado.
+ea3b014194	Belchite
+0f9efc785a	Agosto de 1937. Ofensiva sobre [b]Zaragoza[/b]. El Ebro la protege por el norte y el este; por el sur se llega en seco, pero antes está [b]Belchite[/b], una posición fortificada.\n\nTienes cuatro turnos. Los nacionales traerán refuerzos.
+6eb0d8d508	No te quedes atascado en Belchite: bombardéala con la artillería, rodéala con una ficha y sigue con el resto hacia Zaragoza por el sur. Ataca Zaragoza desde el suroeste, sin río, y antes de que lleguen los refuerzos del turno 2.
+9c10feb28c	Un obstáculo fortificado se puede dejar atrás si lo dejas aislado.
+d30b2ef525	Teruel
+d23347a2d8	Diciembre de 1937. Toma [b]Teruel[/b], una ciudad en plena montaña, y [b]consérvala[/b] hasta el final del quinto turno. La contraofensiva nacional llegará desde Zaragoza.
+e1c951ac1a	Teruel está en montaña, que baja una columna al atacante: rodea primero Teruel por el este y el sur para aislarla y tómala el turno 2 o 3. Después deja dentro tres fichas y fortifícala con los PP: atacar una ciudad fortificada en montaña le costará dos columnas a la IA, que llegará con tres cuerpos de ejército y artillería.
+144702a916	Conquistar es la mitad del trabajo: hay que llegar al final con fuerzas para conservarlo.
+15daf9efe7	La batalla del Ebro
+6ab3027637	Julio de 1938. El Ejército del Ebro cruzará el río por sorpresa. El puente de Tortosa está volado. Toma [b]Tortosa[/b] y consérvala hasta el final del quinto turno.
+bdd8ffd5a8	Los ingenieros tienden un puente por turno. Tiéndelo al norte de Tortosa, cruza con las divisiones y ataca la ciudad desde allí, sin río. Usa el segundo equipo para abrir otro paso: si los nacionales bombardean o contraatacan el primero, tus tropas no quedarán atrapadas.
+d9ef85bb30	Una cabeza de puente necesita más de un puente: si cae el único, todo lo que está al otro lado queda aislado.
+068033fb93	Al Mediterráneo
+f2b8878242	Abril de 1938. Rompe el frente de Aragón y llega al mar: toma [b]Tortosa[/b] y [b]Castellón[/b] en cinco turnos para partir en dos la República.
+4db5f37c32	Concentra el CTV y los navarros en un solo punto del frente, al sur del Ebro, en vez de atacar en todas partes. Tortosa está a 5 hexágonos: llega en dos turnos y deja una guarnición. Después baja por la costa hacia Castellón con el crucero apoyando. Desde Palma, el transporte puede desembarcar la Columna de Baleares junto a Castellón si los destructores no lo interceptan.
+907eba85c5	Una ruptura concentrada en un punto rinde más que presionar todo el frente.
+2d87aa20c3	Cataluña
+1f2bcd9b49	Diciembre de 1938. Última ofensiva en el este: toma [b]Barcelona[/b] en cinco turnos. Está fortificada y la República aún tiene reservas. Lérida y Tortosa ya son tuyas.
+0ca1f9cbe0	Avanza en dos pilas que se cubran entre sí: una por Lérida hacia el nordeste y otra por la costa hacia Tarragona. Toma Tarragona para que la flota apoye y aísla Barcelona por el norte antes del asalto final con artillería, Cóndor y crucero.
+899f88fa8c	Las ciudades grandes caen cuando las rodeas; asaltarlas de frente sale carísimo.
+bd98160c4f	Conquista Madrid
+57e87925da	El reto final. Toma [b]Madrid[/b] en seis turnos. Está fortificada, la defienden las mejores tropas de la República y llegarán refuerzos por la carretera de Valencia. El Jarama solo se cruza por sus puentes.\n\nUn asalto directo no funcionará: tendrás que cortar el suministro.
+8b8e5054bc	Madrid se abastece desde Guadalajara y Cuenca. Envía una pila por Sigüenza a tomar Guadalajara y otra a cruzar el puente del Jarama al sur. Cuando Madrid quede aislada, bombardéala cada turno con la artillería y la Cóndor, y asáltala con tres fichas de 4 desde un hexágono sin río.
+8f349c2565	¡Enhorabuena! Has dominado la estrategia del juego. La campaña completa te espera.
+46075f085d	Jul–Ago 1936
+9c61f41e5c	Despliegue inicial. Puente aéreo del Estrecho y bloqueo naval republicano.
+ea7d69b741	Fuerzas iniciales.
+64254d998c	Sep–Oct 1936
+2f67266bc8	Sigue activo el puente aéreo del Estrecho.
+4d28dbd3c5	Crucero Canarias (A Coruña / El Ferrol); Voluntarios Italianos (Cádiz o Sevilla).
+95a4cc983e	XI y XII Brigadas Internacionales (Alicante y Cartagena); T-26 y Cazas Chatos (Valencia o Cartagena).
+017b62e05d	Nov–Dic 1936
+be86834305	Termina el puente aéreo; el cruce pasa a requerir transporte naval.
+b5575bf5cc	Legión Cóndor (Sevilla o Cádiz); Frecce Nere (Cádiz).
+85736a0431	XIII, XIV y XV Brigadas Internacionales (Valencia y Alicante); 1.ª y 2.ª Divisiones del Ejército Popular (Madrid y Barcelona).
+43844a536b	Ene–Feb 1937
+9c74658880	Bonificación de carretera (+2 PM); marcha estratégica de hasta 10 hexágonos por territorio amigo.
+2568e07ef3	División Littorio (Cádiz); Flechas Azules (Sevilla).
+ded2424112	Blindados BT-5 (Cartagena); Escuadrilla Moscas (Valencia).
+736e6f5cc0	Mar–Abr 1937
+61730027a3	Crucero Baleares (A Coruña / El Ferrol); Brigada Navarra III (Pamplona o Burgos).
+5c4c4e7f70	División Vasca (Bilbao); División Santanderina (Santander).
+03b23b602d	May–Jun 1937
+d66f4aa976	La caída de Bilbao resta 3 puntos de producción permanentes a la República.
+a0dd9ba7e5	Legión Cóndor II (Burgos o Vitoria); Cuerpo de Ejército de Castilla (Valladolid).
+57e2e048e4	V Cuerpo de Ejército (Madrid); División Asturiana (Gijón).
+4c7c739bde	Jul–Ago 1937
+691c5d3ee2	Cuerpo de Ejército de Galicia (León o A Coruña) y de Navarra (Burgos).
+7716d5377d	XVIII Cuerpo de Ejército (Madrid); XII Cuerpo de Ejército (Zaragoza o Barcelona).
+221373addc	Sep–Oct 1937
+5b310d6124	Si el bando Nacional controla Bilbao, Santander y Gijón, obtiene +2 PP y libera tropas del norte.
+96d4ef391e	División Marroquí (Oviedo o Burgos).
+7a686cf790	Ejército de Maniobra (Valencia).
+d77d6d82c3	Nov–Dic 1937
+bf943647b1	Invierno sin cambios de terreno.
+66d5090c84	Cuerpo de Ejército de Aragón (Zaragoza).
+0b25017195	XXII Cuerpo de Ejército (Valencia o Teruel).
+3a3af4469c	Ene–Feb 1938
+5228e73d8a	Refuerzos Aéreos Hispano-Alemanes (Zaragoza).
+36f641cc71	Ejército del Este (Barcelona o Lleida).
+80e6d03e3c	Mar–Abr 1938
+4b98203ca6	Un avance nacional a la costa entre Tarragona y Castellón separa Cataluña del Centro-Sur por tierra.
+5b16e99da1	Agrupación de Divisiones (Zaragoza).
+b8f041f935	Ejército de Levante (Valencia).
+866be8c455	May–Jun 1938
+306524d085	Cuerpo de Ejército del Maestrazgo (Teruel o Zaragoza).
+86b7d8f53c	Ejército del Ebro, Quinta del Biberón (Barcelona o Tarragona).
+68a0abe3e9	Jul–Ago 1938
+11b10b7d0b	El último envío soviético requiere que la República controle puertos catalanes.
+6a4ea617b4	Reemplazos ordinarios.
+af968f3ce8	Refuerzos Soviéticos Finales (Barcelona), si se cumple la condición.
+69d94c87eb	Sep–Oct 1938
+b99412af98	Retirada de Brigadas Internacionales y reducción del CTV italiano en una unidad.
+296a221e9a	Nov–Dic 1938
+c8e16117ad	Cuerpo de Ejército de Urgel (Lleida o Huesca).
+287cccdd72	Guarniciones de Defensa de Cataluña (Barcelona y Girona).
+12bede6f38	Ene–Feb 1939
+2df8da2b0f	Si cae Barcelona/Cataluña, se eliminan las unidades republicanas que queden en la región.
+f132e2c476	Últimas Reservas Centro-Sur (Madrid y Valencia).
+a987ba1317	Mar–Abr 1939
+b6ca440816	Fin de campaña. Victoria total por eliminación o superioridad 10:1. Si no, recuento de ciudades y provincias al terminar el turno republicano.
+34054e6dfc	Sin refuerzos históricos externos.
+d40c98980d	Reiniciar
+6ff9d1b7c4	Bienvenido al tutorial
+9c65a95004	Vas a jugar con el bando [b]Nacional[/b] una campaña corta en Andalucía, en el verano de 1936.\n\n[b]Objetivo:[/b] conquistar [b]Málaga[/b] y [b]Jaén[/b] antes de que termine el turno 4.\n\nPor el camino moverás tropas, combatirás, usarás la aviación, la flota y el puente aéreo, tenderás, volarás y bombardearás puentes, y fortificarás con PP. El rival solo actuará cuando el tutorial lo indique.
+073716e09b	El tablero
+50936acaf6	Cada hexágono es una casilla. El borde de las fichas indica el bando: [color=#f0c419]amarillo[/color] Nacional (tú) y [color=#d8485f]rojo[/color] República. El punto de cada ciudad muestra quién la controla.\n\nLas líneas azules son ríos; las tablas marrones sobre ellos, puentes; y las líneas marrones, carreteras (se abren en el turno 4).\n\nAmplía con la rueda, con [b]+/−[/b] o pellizcando, y arrastra el mapa para moverte.
+c8938cc8ee	Las fichas
+cee7b275a8	Esta es la [b]Columna de Sevilla[/b]. El cuadro con aspa es infantería.\n\n[b]4-4[/b]: el primer número es la [b]fuerza[/b] de combate y el segundo, los [b]puntos de movimiento[/b] (PM).\n\nEl botón [b]Fichas[/b] de arriba explica todos los símbolos.
+90ee644337	Las fases del turno
+de9da71166	Cada turno tiene tres fases: [b]Refuerzos[/b] (llegan tropas y se fortifica), [b]Movimiento[/b] y [b]Combate[/b]. En el primer turno todavía no se puede gastar PP.\n\n[b]Haz esto:[/b] pulsa [b]Ir a movimiento[/b], abajo a la derecha.
+6a6ed45697	Mover una ficha
+05a6441b80	Toca la [b]Columna de Sevilla[/b]. Las casillas verdes son las que alcanza con sus 4 PM: cada casilla cuesta 1 PM y la montaña, 2.\n\n[b]Haz esto:[/b] muévela a la casilla marcada junto a Huelva.
+63f0c8d81a	Zona de control
+281d767c3d	Las 6 casillas que rodean a una unidad enemiga son su [b]zona de control[/b] (ZOC). Al entrar en ella una ficha se detiene: por eso algunas casillas salían en naranja. Un río sin puente corta la ZOC: el enemigo de la otra orilla no te detiene.\n\nTu columna está ahora pegada a las [b]Milicias de Huelva[/b] y podrá atacarlas en la fase de combate.
+319275d7bb	En los turnos 1 y 2 los Nacionales pueden llevar en avión hasta 2 ejércitos de Ceuta a Sevilla o Cádiz.\n\n[b]Haz esto:[/b] toca Ceuta para seleccionar el [b]Ejército de África I[/b]. En una pila, cada toque elige la ficha siguiente. Después toca [b]Sevilla[/b], marcada en morado.
+b3d73d08fa	Aviación: cambiar de base
+8dca3284b0	La [b]Escuadrilla de Tablada[/b] está en Cádiz. Al seleccionarla verás su [b]alcance[/b] (6 casillas, con borde discontinuo): apoya sola los combates que haya dentro de esa zona. En la fase de Combate también puede bombardear directamente a un enemigo dentro de su alcance (dado 2/4/5), con riesgo de ser derribada según el factor aire-superficie de las rallitas.\n\nEn la fase de Movimiento puede cambiar de base una vez por turno a una ciudad propia con aeródromo o de 2 PP o más.\n\n[b]Haz esto:[/b] tócala y llévala a [b]Sevilla[/b].
+9b05124d43	La [b]Flotilla del Estrecho[/b] está en Ceuta y puede llevar 2 ejércitos. Para embarcar, la ficha tiene que estar en el puerto con el barco y no haberse movido.\n\n[b]Haz esto:[/b] toca Ceuta hasta seleccionar el [b]Ejército de África II[/b] y pulsa [b]Embarcar[/b], abajo. Repite con el [b]África III[/b].
+a5c4921a96	Navegar
+99ab2d33e7	Cada barco tiene un [b]factor de movimiento[/b]: el segundo número de su ficha. La [b]Flotilla del Estrecho[/b] es [b]1-3[/b], así que navega hasta 3 casillas por turno.\n\nLas casillas azules son las alcanzables. Un barco se detiene al llegar junto a una flota enemiga y, si lleva tropas, puede ser interceptado.\n\nEste turno acércate a la casilla marcada; el próximo llegarás frente a [b]Málaga[/b].\n\n[b]Haz esto:[/b] selecciona la flotilla en Ceuta y llévala a la casilla marcada.
+99a1e2a438	Flota de guerra
+35de68fcd6	El [b]Crucero Almirante Cervera[/b] es [b]3-4[/b]: navega hasta 4 casillas por turno. Está en Algeciras y frente a Málaga esperan los [b]Destructores republicanos[/b]. En la casilla marcada tienes ya al destructor de escolta [b]Huesca[/b] (2-4).\n\nLos barcos apilados en la misma casilla combinan su fuerza: 3 + 2 = 5 contra 2.\n\n[b]Haz esto:[/b] lleva el crucero a la casilla marcada para atacar juntos en la fase de combate.
+c414215038	A la fase de combate
+d65669e7e9	Ya has movido todo lo necesario.\n\n[b]Haz esto:[/b] pulsa [b]Ir a combate[/b].
+c139e29068	Toca la [b]Columna de Sevilla[/b]: los enemigos que puede atacar se marcan en rojo, con una etiqueta que muestra la [b]proporción[/b] (tu fuerza contra la suya, ya ajustada por el terreno) y el [b]apoyo aéreo[/b]. Tu escuadrilla está en alcance y suma +2.\n\nLa ciudad, la montaña, el río y la fortificación bajan la proporción una columna.\n\n[b]Haz esto:[/b] ataca [b]Huelva[/b].
+37a8e01450	El dado y la tabla
+564ee35182	Se tira el [b]dado NAC[/b] (caras 2, 3, 3, 4, 4 y 5: no hay ni 1 ni 6) y se cruza con la columna de la proporción.\n\n[b]DE[/b]: el defensor es eliminado · [b]DR[/b]: retrocede 2 casillas · [b]EX[/b]: intercambio · [b]NE[/b]: sin efecto · [b]AR[/b]/[b]AE[/b]: el atacante retrocede o es eliminado.\n\nCon una proporción tan buena como esta, siempre ganas.
+5db1afe0d4	Avanzar tras el combate
+d25918d1e2	El hexágono ha quedado libre y se marca en verde. Si avanzas, ocupas la ciudad y pasa a ser tuya.\n\n[b]Haz esto:[/b] toca [b]Huelva[/b] para avanzar.
+2fd29ca917	Los barcos luchan entre sí con la misma tabla. Con DR o AR, el que pierde vuelve a su puerto más cercano. El crucero y su escolta suman 5 contra 2: columna [b]2:1[/b]. El dado está preparado: saldrá un [b]2[/b] (DE), así que los destructores republicanos serán eliminados y el mar quedará libre.\n\n[b]Haz esto:[/b] toca la pila del crucero y ataca a los [b]Destructores republicanos[/b].
+474ec2a58c	Reserva aérea
+e07f8aba9f	En la fase de combate puedes seleccionar un avión y pulsar [b]Reservar avión[/b]: no apoyará tus ataques, pero se guarda para defenderte cuando te ataquen. Es útil cuando esperas un contraataque.
+cafae0be1d	Terminar el turno
+589c5f3301	[b]Haz esto:[/b] pulsa [b]Terminar turno[/b]. Después juega el rival: sus movimientos se animan y las flechas se quedan dibujadas hasta tu fase de movimiento.
+d36cf5c60f	Turno del rival
+b21accf312	La [b]Columna de Jaén[/b] republicana se ha acercado a Córdoba. Te atacará en su próximo turno.\n\nEmpieza tu segundo turno. Has cobrado [b]puntos de producción[/b] (PP) por tus ciudades abastecidas: los ves arriba.
+a10e56ca0b	Fortificar
+50607fea0e	Desde el turno 2 los PP sirven solo para [b]fortificar[/b]: cuesta 3 PP y baja una columna a quien ataque esa casilla. Necesita una ficha propia en la casilla y hay un máximo de 2 por bando.\n\nYa está elegida [b]Fortificación · 3 PP[/b] en el desplegable.\n\n[b]Haz esto:[/b] toca [b]Córdoba[/b], donde está tu guarnición.
+fd2e0bcf46	A la fase de movimiento
+b77c9dec10	[b]Haz esto:[/b] pulsa [b]Ir a movimiento[/b].
+cd21dcb774	Navegar hasta Málaga
+ced0b22c2e	La flotilla lleva dos ejércitos a bordo y vuelve a tener sus 3 PM: desde la casilla donde está alcanza la marcada frente a [b]Málaga[/b].\n\n[b]Haz esto:[/b] selecciona la flotilla y llévala a la casilla marcada.
+4f33c7713a	Crucero a Málaga
+fa5b4ba723	El [b]Crucero Almirante Cervera[/b] también vuelve a tener sus 4 PM. Si lo acercas a Málaga, sus 3 puntos de fuerza se sumarán como [b]bombardeo costero[/b] al desembarco.\n\n[b]Haz esto:[/b] selecciona el crucero y llévalo a la casilla marcada junto a Málaga.
+8b3c977323	Marcha estratégica
+37f4a491e5	Un ejército que empieza lejos del enemigo puede hacer [b]marcha estratégica[/b]: hasta 7 casillas (las amarillas), pero esa ficha no podrá atacar este turno.\n\n[b]Haz esto:[/b] selecciona el [b]Ejército de África I[/b] en Sevilla y llévalo a la casilla marcada junto a Córdoba.
+8be58c27e4	Ríos y puentes
+bcfeac0f31	Mira Sevilla: el [b]Guadalquivir[/b] (línea azul) la rodea por el sur y el este, y lo cruzan dos [b]puentes[/b] (las tablas marrones).\n\nUn río [b]solo se cruza por un puente[/b]: al mover, al retroceder y al avanzar tras un combate. Se puede atacar a través de cualquier río (−1 columna), pero sin puente el vencedor no puede avanzar.\n\nHan llegado tres fichas para practicar: dos de [b]ingenieros[/b] (pictograma de puente) y una de [b]artillería[/b] (tres puntos).
+42d52b2162	Un río sin puente
+6f05a47c65	Los [b]Ingenieros de Sevilla[/b] están a la orilla del río, al suroeste de la ciudad. Enfrente no hay puente: si los seleccionas verás que la casilla del otro lado no sale en verde, aunque esté al lado.\n\n[b]Haz esto:[/b] toca a los ingenieros.
+40b26c04b8	Los ingenieros pueden [b]tender un puente[/b] hacia una casilla vecina al otro lado del río, o [b]volar[/b] uno que ya exista. Gastan así todo su turno: ni se mueven ni atacan.\n\n[b]Haz esto:[/b] con los ingenieros seleccionados, pulsa [b]Puentes[/b] (abajo) y toca la casilla naranja marcada al otro lado del río.
+f8d0bf2877	Cruzar el puente nuevo
+de04928504	El puente nuevo ya está dibujado y sirve desde este mismo momento, para ti y para el enemigo.\n\n[b]Haz esto:[/b] selecciona en Sevilla la [b]Columna de Refuerzo[/b] y llévala a la otra orilla por el puente nuevo.
+c834c123bc	Volar un puente
+7d0f7b6b58	Volar un puente cierra el paso: es la mejor defensa detrás de un río. Un puente volado se marca con una [b]cruz roja[/b] y otros ingenieros pueden volver a tenderlo.\n\n[b]Haz esto:[/b] selecciona los [b]Zapadores de la Legión[/b], al sur de Sevilla, pulsa [b]Puentes[/b] y toca Sevilla para volar el puente que las une. Ya tienes el puente nuevo para cruzar.
+ae93e74832	[b]Haz esto:[/b] pulsa [b]Ir a combate[/b].
+d4830bf1aa	La flotilla lleva dos ejércitos frente a Málaga. Un barco con tropas puede atacar la costa de al lado: es un [b]desembarco anfibio[/b] (−1 columna). Los barcos junto a la casilla atacada suman su fuerza: es el [b]bombardeo costero[/b]. Tu escuadrilla de Sevilla está en alcance y también apoya.\n\n[b]Haz esto:[/b] toca la flotilla y ataca [b]Málaga[/b].
+359c1cffe9	Bombardear un puente
+0464c0328d	Si el enemigo controla la otra orilla, no puedes mandar ingenieros. La [b]artillería[/b] (y también acorazados, cruceros y bombarderos) destruye puentes a distancia: en la fase de combate dispara a 2 casillas o menos y acierta con [b]2, 4 o 5[/b].\n\n[b]Haz esto:[/b] selecciona la [b]Artillería de Sevilla[/b], pulsa [b]Bombardear[/b] y toca la casilla marcada al este, al otro lado del puente. El dado está preparado: saldrá un 2.
+6387af54ac	Puentes: resumen
+280a511397	Ya sabes todo sobre los puentes:\n\n· Los ríos solo se cruzan por puentes (mover, retroceder y avanzar).\n· Atacar a través de un río baja una columna; sin puente, el vencedor no avanza.\n· Los ingenieros tienden o vuelan un puente por turno en la fase de movimiento.\n· La artillería, los buques grandes y los bombarderos los destruyen a distancia en la fase de combate.\n\nEl tutorial de [b]combate[/b] tiene una lección que compara un ataque con puente y otro sin él.
+11671f4ad8	Esperar el ataque
+79cc48c8ea	Esta vez no hace falta atacar: deja que la República choque contra tu fortificación.\n\n[b]Haz esto:[/b] pulsa [b]Terminar turno[/b].
+765d038b58	La defensa
+c4fb44b23e	La Columna de Jaén ha atacado Córdoba. La ciudad (−1 columna), la fortificación (−1) y tu escuadrilla defendiendo (+2) han dejado su ataque en la peor columna. Mira el resultado en la etiqueta del ataque.\n\nAdemás han llegado [b]Milicias de Jaén[/b] (1-3) para defender la ciudad.\n\nTus aviones defienden en cada combate dentro de su alcance, salvo que ya hayan actuado en su turno.
+2122aed7d7	Suministro
+276bf3adf1	Tus unidades necesitan una ruta por tierra propia, sin enemigos ni zonas de control, hasta una ciudad de 2 PP o un puerto propio. Si quedan aisladas llevan una esquina naranja [b]½[/b]: combaten con la mitad de fuerza y sus ciudades no producen.\n\nCortar los caminos del enemigo es tan útil como atacarlo.
+26fc4c6c5f	Ahora juegas tú
+4a6ac421c9	Ya conoces todo lo esencial. [b]Objetivo:[/b] conquista [b]Jaén[/b] (y Málaga, si no cayó) antes de que termine el turno 4.\n\nPistas: lleva el [b]África I[/b] junto a Jaén. Jaén es una ciudad (−1 columna) y tu escuadrilla no llega tan lejos, así que el África I solo atacaría a 3:1, con riesgo. Si llevas también la [b]Guarnición de Córdoba[/b] a la misma casilla, las fichas apiladas atacan juntas (hasta 3) y la proporción sube a 5:1: ganas seguro. La etiqueta del objetivo te lo confirma. Tras ganar, avanza para ocupar la ciudad.\n\nCuidado con el río al norte de Jaén: ataca desde el oeste o el sur, sin río por medio, o aunque ganes no podrás entrar.\n\nEn el turno 4 se abren las carreteras: +2 PM siguiendo la vía.
+388e19201f	Tutorial de economía
+f48a3264c8	Los [b]puntos de producción[/b] (PP) son el dinero de la guerra: con ellos fortificas posiciones.\n\nEn este tutorial solo cuentan las ciudades de Andalucía y el Estrecho. Juegas con el bando [b]Nacional[/b].\n\n[b]Objetivo:[/b] en 2 turnos, cobrar más PP que ahora y dejar a la República con menos.
+bfb39ffc7e	El marcador de PP
+240137a9c7	Consulta una ciudad
+eb0df8c13b	Tocar cualquier ciudad muestra su producción y su dueño en la barra inferior.\n\n[b]Haz esto:[/b] toca [b]Huelva[/b], la ciudad republicana marcada.
+901c84671b	Quién cobra
+8be0cf8cea	Huelva da [b]1 PP[/b] y está vacía. Para cobrar una ciudad se necesitan dos cosas:\n\n1. Tenerla [b]al empezar el turno[/b].\n2. Que esté [b]abastecida[/b]: unida por territorio propio, sin enemigos ni zonas de control, a una ciudad de 2 PP o más o a un puerto propio.\n\nEn el turno 1 aún no se gasta nada: los PP se guardan y se acumulan.
+415eff6179	Conquistar producción
+04eb65835f	Una ciudad enemiga vacía se toma solo con entrar.\n\n[b]Haz esto:[/b] selecciona la [b]Columna de Sevilla[/b] y llévala a [b]Huelva[/b].
+5df17b927d	Una ciudad recién tomada
+6471f60851	Huelva ya es tuya, pero [b]este turno no la cobra nadie[/b]: tú no la tenías al empezar el turno y la República ya no la tiene abastecida.\n\nDesde el turno que viene te dará 1 PP. Tampoco puedes fortificar en una ciudad el mismo turno en que se toma.
+2f8a5f1b27	Cortar el suministro (1)
+f21aeace93	[b]Jaén[/b] es republicana. Su guarnición se abastece por los caminos que la unen al resto de la República. Las casillas en la zona de control de tus fichas no sirven de camino al enemigo.\n\n[b]Haz esto:[/b] lleva la [b]Columna de Córdoba[/b] a la casilla marcada al oeste de Jaén.
+f92f3a6f19	Cortar el suministro (2)
+dfb3e633b9	Falta cerrar el lado este.\n\n[b]Haz esto:[/b] lleva la [b]Columna de Granada[/b] a la casilla marcada al este de Jaén. Pasa por la montaña, que cuesta 2 PM.
+ebfb0a9e68	Cerco cerrado
+de3334eea1	Todas las salidas de Jaén están ahora en tu zona de control. Cuando la República calcule su suministro, [b]Jaén no le producirá nada[/b] y sus milicias quedarán [b]aisladas[/b]: combatirán a mitad de fuerza (esquina naranja ½).\n\nOjo: a ti te pasa lo mismo si el enemigo rodea tus ciudades.
+d26a06df05	Este turno no hace falta atacar.\n\n[b]Haz esto:[/b] pulsa [b]Ir a combate[/b] y después [b]Terminar turno[/b].
+6866fd5d8d	Lo que ha cobrado cada uno
+2581ca89ff	El único gasto de PP es la [b]fortificación[/b]: cuesta 3 PP, necesita una ficha propia en la casilla y baja una columna a quien la ataque. Cada bando puede construir 2 como máximo.\n\nYa está elegida [b]Fortificación · 3 PP[/b].\n\n[b]Haz esto:[/b] toca [b]Córdoba[/b], donde está tu guarnición.
+0d6ad3bafc	Ahorrar también es estrategia
+9b5a16009b	Ahora vas a cobrar Jaén.\n\n[b]Haz esto:[/b] pulsa [b]Ir a movimiento[/b] y después [b]Ir a combate[/b].
+51afca819c	Atacar la ciudad aislada
+56c548784b	Las [b]Milicias de Jaén[/b] están aisladas: su fuerza baja de 2 a 1 y el ataque sube [b]una columna[/b]. Tu escuadrilla de Córdoba suma +2.\n\n4 + 2 contra 1 es 6:1; la ciudad lo baja a 5:1 y el aislamiento lo sube a [b]6:1[/b]. Mira la etiqueta del objetivo.\n\n[b]Haz esto:[/b] selecciona la [b]Columna de Córdoba[/b] y ataca [b]Jaén[/b].
+167ad1d024	Ocupar Jaén
+d10a3cda8a	Jaén ha quedado libre.\n\n[b]Haz esto:[/b] toca [b]Jaén[/b] para ocuparla: la cobrarás desde el próximo turno.
+faf7ce0c11	[b]Haz esto:[/b] pulsa [b]Terminar turno[/b] y mira cuánto cobras en el turno 3.
+f3c118f651	El balance
+b507816029	Tutorial de combate
+36d8b0a7b6	Aquí aprenderás a ganar batallas con el bando [b]Nacional[/b]: proporciones, terreno, pilas, aviación, barcos y todos los resultados de la tabla.\n\n[b]Objetivo:[/b] tomar [b]Huelva[/b] y [b]Málaga[/b] antes de que acabe el turno 3.
+ae2dae616b	Cómo se resuelve un ataque
+2387147809	1. Se suma la [b]fuerza[/b] (primer número de la ficha) de los atacantes y la de los defensores.\n2. Se divide y se [b]redondea a favor del defensor[/b]: 11 contra 4 es 2,75, así que va a la columna [b]2:1[/b].\n3. El terreno mueve la columna.\n4. Se tira el [b]dado NAC[/b] (caras 2, 3, 3, 4, 4 y 5: no hay ni 1 ni 6) y se cruza con la tabla. [b]Cuanto más bajo, mejor para el atacante.[/b]\n\nEl panel del dado muestra la tabla con tu columna resaltada.
+63ce89a763	Primero prepara los ataques.\n\n[b]Haz esto:[/b] pulsa [b]Ir a movimiento[/b].
+4a945f9701	Apilar fichas
+9b0068b4b8	Hasta [b]3 fichas[/b] caben en una casilla y atacan juntas, sumando su fuerza. Junto a Huelva esperan los ejércitos de África I y II.\n\n[b]Haz esto:[/b] lleva la [b]Guarnición de Sevilla[/b] a esa casilla para completar la pila.
+7ad68ba752	Acercarse a Málaga
+1566fc30ad	El [b]Ejército de África III[/b] y el [b]Tabor de Regulares[/b] están juntos, cerca de Málaga. En una pila, cada toque elige la ficha siguiente.\n\n[b]Haz esto:[/b] mueve [b]las dos[/b] a la casilla marcada junto a Málaga.
+21faae9649	[b]Haz esto:[/b] pulsa [b]Ir a combate[/b]. Cada ficha puede atacar una vez por turno a una casilla vecina.
+ba27f99889	Primer ataque: la proporción
+00e6ea7955	Toca la [b]Columna de Sevilla[/b]: las [b]Milicias de Niebla[/b] se marcan en rojo con la etiqueta [b]2:1[/b]. Es 4 contra 2 en llano, sin modificadores.\n\nEn la columna 2:1 el dado da: 2 DE · 3 DR · 4 NE · 5 AR (el 3 y el 4 salen el doble). Para este ejemplo el dado está preparado y saldrá un [b]3[/b].\n\n[b]Haz esto:[/b] ataca a las milicias.
+776d550125	Sin retirada
+157459f748	[b]DR[/b] obliga al defensor a retroceder 2 casillas alejándose del atacante. Si no puede (mar, frontera, casillas llenas o zona de control enemiga), [b]es eliminado[/b].\n\nLas milicias tenían Portugal detrás y tu pila junto a Huelva: no tenían salida.
+77fcdf8299	Si la casilla atacada queda vacía, tus atacantes pueden [b]avanzar[/b] a ella. Es opcional, pero así ganas terreno.\n\n[b]Haz esto:[/b] toca la casilla liberada para avanzar.
+88d626ebb5	Defensor aislado
+4cae6b00d1	Las [b]Milicias de Osuna[/b] han quedado en tu retaguardia sin ruta de suministro: llevan la esquina naranja [b]½[/b].\n\nUn aislado combate a [b]mitad de fuerza[/b] (2 → 1) y quien lo ataca sube [b]una columna[/b]: tu guarnición de 2 pasa de 2:1 a [b]3:1[/b]. El dado está preparado: saldrá un [b]2[/b].\n\n[b]Haz esto:[/b] ataca con la [b]Guarnición de Carmona[/b].
+9233e7f844	[b]DE[/b]: el defensor es eliminado. Puedes avanzar a la casilla vacía o quedarte donde estás.\n\nPulsa [b]Siguiente[/b] para seguir (o toca la casilla para avanzar).
+38904d7aad	Pila y terreno
+432a38a092	La pila junto a Huelva suma 4 + 4 + 2 = [b]10[/b] contra 2: [b]5:1[/b]. Pero Huelva es una ciudad.\n\n[b]Ciudad, montaña, cruzar un río y fortificación[/b] bajan una columna cada uno: aquí queda en [b]4:1[/b].\n\nEl dado está preparado: saldrá un [b]5[/b].\n\n[b]Haz esto:[/b] selecciona cualquier ficha de la pila y ataca [b]Huelva[/b].
+5ec07b487d	[b]EX[/b] es un intercambio: el defensor es eliminado, pero tú pierdes [b]al menos tanta fuerza como la suya[/b]. El juego elige la ficha más pequeña que lo cubra: la Guarnición de Sevilla (2) paga por las milicias (2).\n\nPor eso conviene meter alguna ficha pequeña en las pilas.
+10e9555a5a	Ocupar Huelva
+31db21e301	[b]Haz esto:[/b] toca [b]Huelva[/b] para ocuparla con uno de los ejércitos.
+13b4208ba6	Aviación y barcos
+af2b405eb3	Selecciona la pila junto a Málaga. La etiqueta muestra [b]aire +5 vs +1[/b]: tus dos escuadrillas de Ceuta llegan (alcance 6, borde discontinuo al seleccionarlas) y los [b]Cazas de Málaga[/b] defienden.\n\nAntes del ataque hay un [b]duelo aéreo[/b]: 5 contra 1 es 5:1, así que no lo puedes perder. Además, el [b]Crucero Canarias[/b], en el mar junto a Málaga, suma su fuerza: es el [b]bombardeo costero[/b].\n\n4 + 4 + 3 + 5 = 16 contra 3 + 1 es 4:1; la ciudad lo baja a 3:1. Si ganas el duelo quedará 16 contra 3: [b]4:1[/b].\n\nEsta vez el dado es de verdad.\n\n[b]Haz esto:[/b] ataca [b]Málaga[/b].
+1132feeffd	Ocupar Málaga
+0738850c2b	Málaga ha quedado libre.\n\n[b]Haz esto:[/b] tócala para ocuparla.
+c4160e4b46	Junto a Sevilla han aparecido dos columnas tuyas y, al otro lado del [b]Guadalquivir[/b], dos milicias.\n\nAtacar cruzando un río siempre baja [b]una columna[/b], haya puente o no. La diferencia está en lo que pasa después:\n• [b]Con puente[/b] (el tablón marrón de Sevilla), si ganas puedes [b]avanzar[/b] al otro lado.\n• [b]Sin puente[/b], puedes atacar, pero aunque ganes [b]no puedes entrar[/b]: el río no se cruza.\n\nLa etiqueta de cada objetivo lo avisa: «puente: puedes avanzar» o «sin puente: no avanzas».
+9219690c82	Atacar por el puente
+7234da533f	La [b]Columna de Utrera[/b], en Sevilla, ataca a las [b]Milicias de Dos Hermanas[/b] por el puente: 4 contra 1 es 4:1, y el río lo baja a [b]3:1[/b]. El dado está preparado: saldrá un [b]2[/b] (DE).\n\n[b]Haz esto:[/b] selecciona la Columna de Utrera y ataca.
+8b61e8d772	Cruzar el puente
+90f0b99f02	La casilla ha quedado vacía y se marca en verde: el puente te deja pasar.\n\n[b]Haz esto:[/b] tócala para avanzar al otro lado del río.
+2c294f6a61	Atacar sin puente
+bc304e1499	La [b]Columna de Écija[/b] ataca a las [b]Milicias de Coria[/b] cruzando el río por donde no hay puente. La proporción es la misma, [b]3:1[/b], y el dado saldrá otra vez [b]2[/b] (DE).\n\n[b]Haz esto:[/b] selecciona la Columna de Écija y ataca.
+6e395c3ad2	Sin puente no hay avance
+d5761cf163	Las milicias han caído, pero la casilla [b]no se marca en verde[/b]: sin puente nadie cruza el río, ni siquiera tras una victoria.\n\nPara pasar por aquí necesitarías [b]ingenieros[/b] que tiendan un puente, o dar un rodeo hasta otro puente. Y al revés: si el enemigo [b]vuela[/b] tus puentes, tu ataque se queda en la orilla. Un río sin puentes es una muralla.
+8a5583d480	Cada avión, una vez
+408189b36b	Cada avión apoya [b]un solo combate[/b] en tu turno, el primero que hagas dentro de su alcance. Si quieres guardarlo, selecciónalo en la fase de combate y pulsa [b]Reservar avión[/b]: no apoyará tus ataques.\n\nTambién puedes usarlo para [b]bombardear directamente[/b] un avión, unidad terrestre o barco enemigo dentro de su alcance (al seleccionarlo, los objetivos salen en naranja): acierta con 2, 4 o 5 y el factor de las rallitas decide si el avión sobrevive.\n\nPor rol: el [b]caza[/b] es superior en duelo aéreo pero a superficie solo acierta con 4 o 5; el [b]caza-bombardero[/b] es polivalente; el [b]bombardero[/b] castiga tierra, barcos y puentes pero no ataca aviones. En el mar, el [b]destructor[/b] es el único que ataca submarinos y suma +1 contra ellos; el [b]submarino[/b] solo es atacable por destructores o aviones.\n\nEn el turno enemigo tus aviones vuelven a estar listos y [b]defienden[/b] en los combates que haya dentro de su alcance.
+c98896774b	[b]Haz esto:[/b] pulsa [b]Terminar turno[/b] y mira el contraataque republicano.
+f01c6fa4aa	Fin del reto

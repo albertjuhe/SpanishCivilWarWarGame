@@ -1,0 +1,1851 @@
+{
+ "note": "Generado por tools/build_map_1936.py. Silueta tomada de la foto del tablero; posiciones aproximadas.",
+ "columns": 43,
+ "rows": [
+  "~~~~~~~~~~~~~~~~~~~~~~##################   ",
+  "~~~~~~~~~~~~~~~~~~~~~~##################   ",
+  "~~~~~~.~~~~~~~~~~~~~~~##################   ",
+  "~~~~......^..~~.~~~~~############~~~~###   ",
+  "~~~....^^^^^^^^^.......##########~~~~~~~   ",
+  "~~~....^^^^^^^^.........^^^^^##^~~~~~~~~   ",
+  "~~~......^....^...^.........^^^..~~~~~~~.  ",
+  "~~~...^^^^.......^^^.....^.......~~~~~~~   ",
+  "~~~....^..........................~~~~~~~  ",
+  "~~~######........................~~~~~~~   ",
+  "~~~#######.....^.................~~~~~~~~  ",
+  "~~~#####..^.^^^...............~~~~~~~~~~   ",
+  "~~~#####..^.^^.^.....^^^......~~~~~~~~~~~  ",
+  "~~######.^^^.^.......^^.......~~~~~~~~~~~  ",
+  "~#######.............^^^....~~~~~~~~~~~~~  ",
+  "~######....................~~~~~~~~~.~~~~  ",
+  "~######.....^.^............~~~~~~~~~~~~~~  ",
+  "~#####......^^^^.........~~~~~~~..~.~~~~~  ",
+  "~~#####...................~~~~~~.~..~~~~~~ ",
+  "~#####...........^^......~~~~~~~~.~~~~~~~  ",
+  "~######...........^.......~~~.~~~~~~~~~~~~ ",
+  "~#####....^^^.^.^^^......~~~~~~~~~~~~~~~~  ",
+  "~#####...^^^.....^^^.....~~~~~~~~~~~~~~~~~ ",
+  "~####............^^^....~~~~~~~~~~~~~~~~~  ",
+  "~#####............^^....~~~~~~~~~~~~~~~~~~ ",
+  "#####..........^.^.....~~~~~~~~~~~~~~~~~~~ ",
+  "#####.........^^^^...~~~~~~~~~~~~~~~~~~~~~ ",
+  "~..~.......^^^^^^...~~~~~~~~~~~~~~~~~~~~~~ ",
+  "~~~~~~..............~~~~~~~~~~~~~~~~~~~~~~ ",
+  "~~~~~~......~~~~.~~~~~~~~~~~~~~~~~~~~~~~~~ ",
+  "~~~~~~~...~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~.~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ",
+  "~~~~~~~~.~~~~~~~~~~~~~~~~####~~~~~~~~~~~~~~",
+  "~~~~~~~~~~~~~~~~~~~~~~~~~~#########~~~~~~~ ",
+  "~~~~~~~~aa~~~~~~~~~~~~~~#~~###########~~~~~",
+  "~.~.~~aaaaa~~~~~~a~~~~###~################ ",
+  "~~~~~##aAAaaaaaaaaa#######~###~~~~~~~~~~~~~",
+  "~~~~~#aAaAAAAAaAaa#######~#~~#~~~~~~~~~~###"
+ ],
+ "legend": {
+  "~": "SEA",
+  ".": "PLAIN",
+  "^": "MOUNTAIN",
+  "a": "PLAIN_AFRICA",
+  "A": "MOUNTAIN_AFRICA",
+  "#": "NEUTRAL",
+  " ": "OFF_BOARD"
+ },
+ "sea_zones": {
+  "STRAIT": [
+   -8,
+   33
+  ]
+ },
+ "rivers": [
+  [
+   14,
+   4,
+   14,
+   5
+  ],
+  [
+   14,
+   4,
+   13,
+   5
+  ],
+  [
+   15,
+   4,
+   14,
+   5
+  ],
+  [
+   3,
+   5,
+   4,
+   5
+  ],
+  [
+   3,
+   5,
+   3,
+   6
+  ],
+  [
+   14,
+   5,
+   15,
+   5
+  ],
+  [
+   15,
+   5,
+   15,
+   6
+  ],
+  [
+   15,
+   5,
+   14,
+   6
+  ],
+  [
+   16,
+   5,
+   15,
+   6
+  ],
+  [
+   2,
+   6,
+   3,
+   6
+  ],
+  [
+   3,
+   6,
+   2,
+   7
+  ],
+  [
+   15,
+   6,
+   16,
+   6
+  ],
+  [
+   16,
+   6,
+   16,
+   7
+  ],
+  [
+   16,
+   6,
+   15,
+   7
+  ],
+  [
+   17,
+   6,
+   17,
+   7
+  ],
+  [
+   17,
+   6,
+   16,
+   7
+  ],
+  [
+   18,
+   6,
+   17,
+   7
+  ],
+  [
+   1,
+   7,
+   1,
+   8
+  ],
+  [
+   2,
+   7,
+   3,
+   7
+  ],
+  [
+   2,
+   7,
+   2,
+   8
+  ],
+  [
+   2,
+   7,
+   1,
+   8
+  ],
+  [
+   17,
+   7,
+   18,
+   7
+  ],
+  [
+   18,
+   7,
+   18,
+   8
+  ],
+  [
+   18,
+   7,
+   17,
+   8
+  ],
+  [
+   19,
+   7,
+   18,
+   8
+  ],
+  [
+   0,
+   8,
+   1,
+   8
+  ],
+  [
+   15,
+   8,
+   15,
+   9
+  ],
+  [
+   15,
+   8,
+   14,
+   9
+  ],
+  [
+   18,
+   8,
+   19,
+   8
+  ],
+  [
+   19,
+   8,
+   19,
+   9
+  ],
+  [
+   19,
+   8,
+   18,
+   9
+  ],
+  [
+   20,
+   8,
+   19,
+   9
+  ],
+  [
+   8,
+   9,
+   8,
+   10
+  ],
+  [
+   9,
+   9,
+   9,
+   10
+  ],
+  [
+   9,
+   9,
+   8,
+   10
+  ],
+  [
+   10,
+   9,
+   10,
+   10
+  ],
+  [
+   10,
+   9,
+   9,
+   10
+  ],
+  [
+   11,
+   9,
+   11,
+   10
+  ],
+  [
+   11,
+   9,
+   10,
+   10
+  ],
+  [
+   12,
+   9,
+   12,
+   10
+  ],
+  [
+   12,
+   9,
+   11,
+   10
+  ],
+  [
+   13,
+   9,
+   13,
+   10
+  ],
+  [
+   13,
+   9,
+   12,
+   10
+  ],
+  [
+   14,
+   9,
+   15,
+   9
+  ],
+  [
+   14,
+   9,
+   14,
+   10
+  ],
+  [
+   14,
+   9,
+   13,
+   10
+  ],
+  [
+   19,
+   9,
+   20,
+   9
+  ],
+  [
+   20,
+   9,
+   20,
+   10
+  ],
+  [
+   20,
+   9,
+   19,
+   10
+  ],
+  [
+   21,
+   9,
+   20,
+   10
+  ],
+  [
+   5,
+   10,
+   5,
+   11
+  ],
+  [
+   5,
+   10,
+   4,
+   11
+  ],
+  [
+   6,
+   10,
+   6,
+   11
+  ],
+  [
+   6,
+   10,
+   5,
+   11
+  ],
+  [
+   7,
+   10,
+   8,
+   10
+  ],
+  [
+   7,
+   10,
+   7,
+   11
+  ],
+  [
+   7,
+   10,
+   6,
+   11
+  ],
+  [
+   20,
+   10,
+   21,
+   10
+  ],
+  [
+   21,
+   10,
+   21,
+   11
+  ],
+  [
+   21,
+   10,
+   20,
+   11
+  ],
+  [
+   22,
+   10,
+   22,
+   11
+  ],
+  [
+   22,
+   10,
+   21,
+   11
+  ],
+  [
+   23,
+   10,
+   22,
+   11
+  ],
+  [
+   3,
+   11,
+   4,
+   11
+  ],
+  [
+   3,
+   11,
+   3,
+   12
+  ],
+  [
+   3,
+   11,
+   2,
+   12
+  ],
+  [
+   22,
+   11,
+   23,
+   11
+  ],
+  [
+   23,
+   11,
+   22,
+   12
+  ],
+  [
+   22,
+   12,
+   23,
+   12
+  ],
+  [
+   23,
+   12,
+   23,
+   13
+  ],
+  [
+   23,
+   12,
+   22,
+   13
+  ],
+  [
+   12,
+   13,
+   12,
+   14
+  ],
+  [
+   13,
+   13,
+   13,
+   14
+  ],
+  [
+   13,
+   13,
+   12,
+   14
+  ],
+  [
+   14,
+   13,
+   13,
+   14
+  ],
+  [
+   10,
+   14,
+   10,
+   15
+  ],
+  [
+   11,
+   14,
+   12,
+   14
+  ],
+  [
+   11,
+   14,
+   11,
+   15
+  ],
+  [
+   11,
+   14,
+   10,
+   15
+  ],
+  [
+   13,
+   14,
+   14,
+   14
+  ],
+  [
+   14,
+   14,
+   14,
+   15
+  ],
+  [
+   14,
+   14,
+   13,
+   15
+  ],
+  [
+   4,
+   15,
+   4,
+   16
+  ],
+  [
+   5,
+   15,
+   5,
+   16
+  ],
+  [
+   5,
+   15,
+   4,
+   16
+  ],
+  [
+   6,
+   15,
+   5,
+   16
+  ],
+  [
+   8,
+   15,
+   8,
+   16
+  ],
+  [
+   9,
+   15,
+   10,
+   15
+  ],
+  [
+   9,
+   15,
+   9,
+   16
+  ],
+  [
+   9,
+   15,
+   8,
+   16
+  ],
+  [
+   13,
+   15,
+   12,
+   16
+  ],
+  [
+   -1,
+   16,
+   -1,
+   17
+  ],
+  [
+   -1,
+   16,
+   -2,
+   17
+  ],
+  [
+   0,
+   16,
+   0,
+   17
+  ],
+  [
+   0,
+   16,
+   -1,
+   17
+  ],
+  [
+   1,
+   16,
+   1,
+   17
+  ],
+  [
+   1,
+   16,
+   0,
+   17
+  ],
+  [
+   2,
+   16,
+   2,
+   17
+  ],
+  [
+   2,
+   16,
+   1,
+   17
+  ],
+  [
+   3,
+   16,
+   4,
+   16
+  ],
+  [
+   3,
+   16,
+   3,
+   17
+  ],
+  [
+   3,
+   16,
+   2,
+   17
+  ],
+  [
+   5,
+   16,
+   6,
+   16
+  ],
+  [
+   6,
+   16,
+   6,
+   17
+  ],
+  [
+   6,
+   16,
+   5,
+   17
+  ],
+  [
+   7,
+   16,
+   8,
+   16
+  ],
+  [
+   7,
+   16,
+   7,
+   17
+  ],
+  [
+   7,
+   16,
+   6,
+   17
+  ],
+  [
+   12,
+   16,
+   13,
+   16
+  ],
+  [
+   13,
+   16,
+   12,
+   17
+  ],
+  [
+   12,
+   17,
+   13,
+   17
+  ],
+  [
+   13,
+   17,
+   13,
+   18
+  ],
+  [
+   13,
+   17,
+   12,
+   18
+  ],
+  [
+   14,
+   17,
+   13,
+   18
+  ],
+  [
+   13,
+   18,
+   14,
+   18
+  ],
+  [
+   14,
+   18,
+   14,
+   19
+  ],
+  [
+   14,
+   18,
+   13,
+   19
+  ],
+  [
+   15,
+   18,
+   15,
+   19
+  ],
+  [
+   15,
+   18,
+   14,
+   19
+  ],
+  [
+   16,
+   18,
+   15,
+   19
+  ],
+  [
+   -3,
+   19,
+   -3,
+   20
+  ],
+  [
+   -2,
+   19,
+   -2,
+   20
+  ],
+  [
+   -2,
+   19,
+   -3,
+   20
+  ],
+  [
+   -1,
+   19,
+   -1,
+   20
+  ],
+  [
+   -1,
+   19,
+   -2,
+   20
+  ],
+  [
+   0,
+   19,
+   0,
+   20
+  ],
+  [
+   0,
+   19,
+   -1,
+   20
+  ],
+  [
+   1,
+   19,
+   1,
+   20
+  ],
+  [
+   1,
+   19,
+   0,
+   20
+  ],
+  [
+   2,
+   19,
+   2,
+   20
+  ],
+  [
+   2,
+   19,
+   1,
+   20
+  ],
+  [
+   3,
+   19,
+   3,
+   20
+  ],
+  [
+   3,
+   19,
+   2,
+   20
+  ],
+  [
+   4,
+   19,
+   4,
+   20
+  ],
+  [
+   4,
+   19,
+   3,
+   20
+  ],
+  [
+   5,
+   19,
+   5,
+   20
+  ],
+  [
+   5,
+   19,
+   4,
+   20
+  ],
+  [
+   6,
+   19,
+   6,
+   20
+  ],
+  [
+   6,
+   19,
+   5,
+   20
+  ],
+  [
+   7,
+   19,
+   7,
+   20
+  ],
+  [
+   7,
+   19,
+   6,
+   20
+  ],
+  [
+   8,
+   22,
+   8,
+   23
+  ],
+  [
+   9,
+   22,
+   9,
+   23
+  ],
+  [
+   9,
+   22,
+   8,
+   23
+  ],
+  [
+   10,
+   22,
+   10,
+   23
+  ],
+  [
+   10,
+   22,
+   9,
+   23
+  ],
+  [
+   11,
+   22,
+   11,
+   23
+  ],
+  [
+   11,
+   22,
+   10,
+   23
+  ],
+  [
+   12,
+   22,
+   12,
+   23
+  ],
+  [
+   12,
+   22,
+   11,
+   23
+  ],
+  [
+   13,
+   22,
+   12,
+   23
+  ],
+  [
+   1,
+   23,
+   1,
+   24
+  ],
+  [
+   2,
+   23,
+   2,
+   24
+  ],
+  [
+   2,
+   23,
+   1,
+   24
+  ],
+  [
+   3,
+   23,
+   3,
+   24
+  ],
+  [
+   3,
+   23,
+   2,
+   24
+  ],
+  [
+   4,
+   23,
+   4,
+   24
+  ],
+  [
+   4,
+   23,
+   3,
+   24
+  ],
+  [
+   5,
+   23,
+   5,
+   24
+  ],
+  [
+   5,
+   23,
+   4,
+   24
+  ],
+  [
+   6,
+   23,
+   5,
+   24
+  ],
+  [
+   -1,
+   24,
+   -1,
+   25
+  ],
+  [
+   0,
+   24,
+   1,
+   24
+  ],
+  [
+   0,
+   24,
+   0,
+   25
+  ],
+  [
+   0,
+   24,
+   -1,
+   25
+  ],
+  [
+   -4,
+   25,
+   -4,
+   26
+  ],
+  [
+   -3,
+   25,
+   -3,
+   26
+  ],
+  [
+   -3,
+   25,
+   -4,
+   26
+  ],
+  [
+   -2,
+   25,
+   -1,
+   25
+  ],
+  [
+   -2,
+   25,
+   -2,
+   26
+  ],
+  [
+   -2,
+   25,
+   -3,
+   26
+  ],
+  [
+   -5,
+   26,
+   -4,
+   26
+  ],
+  [
+   -5,
+   26,
+   -5,
+   27
+  ],
+  [
+   -7,
+   27,
+   -7,
+   28
+  ],
+  [
+   -6,
+   27,
+   -5,
+   27
+  ],
+  [
+   -6,
+   27,
+   -6,
+   28
+  ],
+  [
+   -6,
+   27,
+   -7,
+   28
+  ],
+  [
+   -8,
+   28,
+   -7,
+   28
+  ]
+ ],
+ "cities": [
+  {
+   "id": "MAD",
+   "name": "Madrid",
+   "position": [
+    9,
+    14
+   ],
+   "controller": "REPUBLICAN",
+   "production": 4,
+   "port": false,
+   "airfield": true
+  },
+  {
+   "id": "TOL",
+   "name": "Toledo",
+   "position": [
+    7,
+    16
+   ],
+   "controller": "REPUBLICAN",
+   "production": 1,
+   "port": false,
+   "airfield": false
+  },
+  {
+   "id": "GUA",
+   "name": "Guadalajara",
+   "position": [
+    11,
+    13
+   ],
+   "controller": "REPUBLICAN",
+   "production": 1,
+   "port": false,
+   "airfield": true
+  },
+  {
+   "id": "CUE",
+   "name": "Cuenca",
+   "position": [
+    13,
+    15
+   ],
+   "controller": "REPUBLICAN",
+   "production": 1,
+   "port": false,
+   "airfield": false
+  },
+  {
+   "id": "CIU",
+   "name": "Ciudad Real",
+   "position": [
+    5,
+    20
+   ],
+   "controller": "REPUBLICAN",
+   "production": 1,
+   "port": false,
+   "airfield": false
+  },
+  {
+   "id": "ALB",
+   "name": "Albacete",
+   "position": [
+    11,
+    19
+   ],
+   "controller": "REPUBLICAN",
+   "production": 1,
+   "port": false,
+   "airfield": true
+  },
+  {
+   "id": "TAL",
+   "name": "Talavera",
+   "position": [
+    5,
+    16
+   ],
+   "controller": "REPUBLICAN",
+   "production": 0,
+   "port": false,
+   "airfield": false
+  },
+  {
+   "id": "VAL",
+   "name": "Valladolid",
+   "position": [
+    9,
+    9
+   ],
+   "controller": "NATIONALIST",
+   "production": 2,
+   "port": false,
+   "airfield": true
+  },
+  {
+   "id": "BUR",
+   "name": "Burgos",
+   "position": [
+    13,
+    7
+   ],
+   "controller": "NATIONALIST",
+   "production": 2,
+   "port": false,
+   "airfield": true
+  },
+  {
+   "id": "SAL",
+   "name": "Salamanca",
+   "position": [
+    5,
+    12
+   ],
+   "controller": "NATIONALIST",
+   "production": 1,
+   "port": false,
+   "airfield": true
+  },
+  {
+   "id": "ZAM",
+   "name": "Zamora",
+   "position": [
+    6,
+    10
+   ],
+   "controller": "NATIONALIST",
+   "production": 1,
+   "port": false,
+   "airfield": false
+  },
+  {
+   "id": "LEO",
+   "name": "León",
+   "position": [
+    8,
+    6
+   ],
+   "controller": "NATIONALIST",
+   "production": 1,
+   "port": false,
+   "airfield": true
+  },
+  {
+   "id": "PAL",
+   "name": "Palencia",
+   "position": [
+    10,
+    8
+   ],
+   "controller": "NATIONALIST",
+   "production": 1,
+   "port": false,
+   "airfield": false
+  },
+  {
+   "id": "AVI",
+   "name": "Ávila",
+   "position": [
+    7,
+    13
+   ],
+   "controller": "NATIONALIST",
+   "production": 1,
+   "port": false,
+   "airfield": false
+  },
+  {
+   "id": "SEG",
+   "name": "Segovia",
+   "position": [
+    9,
+    12
+   ],
+   "controller": "NATIONALIST",
+   "production": 1,
+   "port": false,
+   "airfield": false
+  },
+  {
+   "id": "SOR",
+   "name": "Soria",
+   "position": [
+    15,
+    9
+   ],
+   "controller": "NATIONALIST",
+   "production": 1,
+   "port": false,
+   "airfield": false
+  },
+  {
+   "id": "COR",
+   "name": "A Coruña",
+   "position": [
+    2,
+    4
+   ],
+   "controller": "NATIONALIST",
+   "production": 2,
+   "port": true,
+   "airfield": false
+  },
+  {
+   "id": "FER",
+   "name": "El Ferrol",
+   "position": [
+    3,
+    3
+   ],
+   "controller": "NATIONALIST",
+   "production": 1,
+   "port": true,
+   "airfield": false
+  },
+  {
+   "id": "LUG",
+   "name": "Lugo",
+   "position": [
+    4,
+    5
+   ],
+   "controller": "NATIONALIST",
+   "production": 1,
+   "port": false,
+   "airfield": false
+  },
+  {
+   "id": "OUR",
+   "name": "Ourense",
+   "position": [
+    2,
+    7
+   ],
+   "controller": "NATIONALIST",
+   "production": 1,
+   "port": false,
+   "airfield": false
+  },
+  {
+   "id": "PON",
+   "name": "Pontevedra / Vigo",
+   "position": [
+    0,
+    8
+   ],
+   "controller": "NATIONALIST",
+   "production": 1,
+   "port": true,
+   "airfield": false
+  },
+  {
+   "id": "OVI",
+   "name": "Oviedo",
+   "position": [
+    9,
+    3
+   ],
+   "controller": "NATIONALIST",
+   "production": 1,
+   "port": false,
+   "airfield": false
+  },
+  {
+   "id": "GIJ",
+   "name": "Gijón",
+   "position": [
+    10,
+    3
+   ],
+   "controller": "REPUBLICAN",
+   "production": 2,
+   "port": true,
+   "airfield": false
+  },
+  {
+   "id": "SAN",
+   "name": "Santander",
+   "position": [
+    14,
+    3
+   ],
+   "controller": "REPUBLICAN",
+   "production": 2,
+   "port": true,
+   "airfield": false
+  },
+  {
+   "id": "BIL",
+   "name": "Bilbao",
+   "position": [
+    16,
+    4
+   ],
+   "controller": "REPUBLICAN",
+   "production": 3,
+   "port": true,
+   "airfield": true
+  },
+  {
+   "id": "SSB",
+   "name": "San Sebastián / Irún",
+   "position": [
+    19,
+    4
+   ],
+   "controller": "REPUBLICAN",
+   "production": 1,
+   "port": true,
+   "airfield": false
+  },
+  {
+   "id": "VIT",
+   "name": "Vitoria",
+   "position": [
+    17,
+    5
+   ],
+   "controller": "NATIONALIST",
+   "production": 1,
+   "port": false,
+   "airfield": true
+  },
+  {
+   "id": "PAM",
+   "name": "Pamplona",
+   "position": [
+    19,
+    5
+   ],
+   "controller": "NATIONALIST",
+   "production": 2,
+   "port": false,
+   "airfield": false
+  },
+  {
+   "id": "LOG",
+   "name": "Logroño",
+   "position": [
+    17,
+    6
+   ],
+   "controller": "NATIONALIST",
+   "production": 1,
+   "port": false,
+   "airfield": false
+  },
+  {
+   "id": "ZAR",
+   "name": "Zaragoza",
+   "position": [
+    19,
+    9
+   ],
+   "controller": "NATIONALIST",
+   "production": 3,
+   "port": false,
+   "airfield": true
+  },
+  {
+   "id": "HUE",
+   "name": "Huesca",
+   "position": [
+    22,
+    7
+   ],
+   "controller": "NATIONALIST",
+   "production": 1,
+   "port": false,
+   "airfield": false
+  },
+  {
+   "id": "TER",
+   "name": "Teruel",
+   "position": [
+    16,
+    14
+   ],
+   "controller": "NATIONALIST",
+   "production": 1,
+   "port": false,
+   "airfield": false
+  },
+  {
+   "id": "LLE",
+   "name": "Lleida",
+   "position": [
+    24,
+    9
+   ],
+   "controller": "REPUBLICAN",
+   "production": 1,
+   "port": false,
+   "airfield": true
+  },
+  {
+   "id": "TAR",
+   "name": "Tarragona",
+   "position": [
+    24,
+    11
+   ],
+   "controller": "REPUBLICAN",
+   "production": 1,
+   "port": true,
+   "airfield": true
+  },
+  {
+   "id": "BCN",
+   "name": "Barcelona",
+   "position": [
+    27,
+    10
+   ],
+   "controller": "REPUBLICAN",
+   "production": 4,
+   "port": true,
+   "airfield": true
+  },
+  {
+   "id": "GIR",
+   "name": "Girona / Figueres",
+   "position": [
+    29,
+    7
+   ],
+   "controller": "REPUBLICAN",
+   "production": 1,
+   "port": true,
+   "airfield": true
+  },
+  {
+   "id": "TOR",
+   "name": "Tortosa",
+   "position": [
+    22,
+    12
+   ],
+   "controller": "REPUBLICAN",
+   "production": 0,
+   "port": true,
+   "airfield": false
+  },
+  {
+   "id": "CAS",
+   "name": "Castellón",
+   "position": [
+    18,
+    16
+   ],
+   "controller": "REPUBLICAN",
+   "production": 1,
+   "port": true,
+   "airfield": false
+  },
+  {
+   "id": "VLC",
+   "name": "Valencia",
+   "position": [
+    16,
+    17
+   ],
+   "controller": "REPUBLICAN",
+   "production": 3,
+   "port": true,
+   "airfield": true
+  },
+  {
+   "id": "ALI",
+   "name": "Alicante",
+   "position": [
+    13,
+    22
+   ],
+   "controller": "REPUBLICAN",
+   "production": 2,
+   "port": true,
+   "airfield": false
+  },
+  {
+   "id": "MUR",
+   "name": "Murcia",
+   "position": [
+    11,
+    23
+   ],
+   "controller": "REPUBLICAN",
+   "production": 1,
+   "port": false,
+   "airfield": false
+  },
+  {
+   "id": "CAR",
+   "name": "Cartagena",
+   "position": [
+    11,
+    24
+   ],
+   "controller": "REPUBLICAN",
+   "production": 2,
+   "port": true,
+   "airfield": true
+  },
+  {
+   "id": "CAC",
+   "name": "Cáceres",
+   "position": [
+    0,
+    17
+   ],
+   "controller": "NATIONALIST",
+   "production": 1,
+   "port": false,
+   "airfield": false
+  },
+  {
+   "id": "BAD",
+   "name": "Badajoz",
+   "position": [
+    -3,
+    19
+   ],
+   "controller": "REPUBLICAN",
+   "production": 1,
+   "port": false,
+   "airfield": false
+  },
+  {
+   "id": "HUV",
+   "name": "Huelva",
+   "position": [
+    -8,
+    26
+   ],
+   "controller": "REPUBLICAN",
+   "production": 1,
+   "port": true,
+   "airfield": false
+  },
+  {
+   "id": "SEV",
+   "name": "Sevilla",
+   "position": [
+    -5,
+    26
+   ],
+   "controller": "NATIONALIST",
+   "production": 3,
+   "port": true,
+   "airfield": true
+  },
+  {
+   "id": "CAD",
+   "name": "Cádiz",
+   "position": [
+    -8,
+    30
+   ],
+   "controller": "NATIONALIST",
+   "production": 2,
+   "port": true,
+   "airfield": false
+  },
+  {
+   "id": "ALG",
+   "name": "Algeciras",
+   "position": [
+    -8,
+    32
+   ],
+   "controller": "NATIONALIST",
+   "production": 0,
+   "port": true,
+   "airfield": false
+  },
+  {
+   "id": "CDB",
+   "name": "Córdoba",
+   "position": [
+    0,
+    24
+   ],
+   "controller": "NATIONALIST",
+   "production": 1,
+   "port": false,
+   "airfield": false
+  },
+  {
+   "id": "JAE",
+   "name": "Jaén",
+   "position": [
+    3,
+    24
+   ],
+   "controller": "REPUBLICAN",
+   "production": 1,
+   "port": false,
+   "airfield": false
+  },
+  {
+   "id": "GRA",
+   "name": "Granada",
+   "position": [
+    2,
+    27
+   ],
+   "controller": "NATIONALIST",
+   "production": 1,
+   "port": false,
+   "airfield": false
+  },
+  {
+   "id": "MAL",
+   "name": "Málaga",
+   "position": [
+    -3,
+    29
+   ],
+   "controller": "REPUBLICAN",
+   "production": 2,
+   "port": true,
+   "airfield": false
+  },
+  {
+   "id": "ALM",
+   "name": "Almería",
+   "position": [
+    5,
+    28
+   ],
+   "controller": "REPUBLICAN",
+   "production": 1,
+   "port": true,
+   "airfield": false
+  },
+  {
+   "id": "PMA",
+   "name": "Palma de Mallorca",
+   "position": [
+    24,
+    17
+   ],
+   "controller": "NATIONALIST",
+   "production": 1,
+   "port": true,
+   "airfield": true
+  },
+  {
+   "id": "MAH",
+   "name": "Mahón",
+   "position": [
+    29,
+    15
+   ],
+   "controller": "REPUBLICAN",
+   "production": 1,
+   "port": true,
+   "airfield": false
+  },
+  {
+   "id": "IBI",
+   "name": "Ibiza",
+   "position": [
+    19,
+    20
+   ],
+   "controller": "NATIONALIST",
+   "production": 0,
+   "port": true,
+   "airfield": false
+  },
+  {
+   "id": "CEU",
+   "name": "Ceuta / Tetuán",
+   "position": [
+    -9,
+    34
+   ],
+   "controller": "NATIONALIST",
+   "production": 1,
+   "port": true,
+   "airfield": true
+  },
+  {
+   "id": "MEL",
+   "name": "Melilla",
+   "position": [
+    0,
+    35
+   ],
+   "controller": "NATIONALIST",
+   "production": 1,
+   "port": true,
+   "airfield": true
+  },
+  {
+   "id": "TEN",
+   "name": "Tenerife",
+   "position": [
+    -16,
+    35
+   ],
+   "controller": "NATIONALIST",
+   "production": 1,
+   "port": true,
+   "airfield": false
+  },
+  {
+   "id": "LPA",
+   "name": "Las Palmas",
+   "position": [
+    -14,
+    35
+   ],
+   "controller": "NATIONALIST",
+   "production": 1,
+   "port": true,
+   "airfield": false
+  }
+ ]
+}

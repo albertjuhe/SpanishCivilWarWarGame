@@ -1,0 +1,370 @@
+{
+ "note": "Red de carreteras aproximada de 1936 (supuesto del prototipo, no copiada del tablero). Cada tramo une dos ciudades por el camino de tierra más llano.",
+ "roads": [
+  {
+   "from": "MAD",
+   "to": "BUR",
+   "route": "Radial I (Madrid–Burgos–Irún)"
+  },
+  {
+   "from": "BUR",
+   "to": "VIT",
+   "route": "Radial I (Madrid–Burgos–Irún)"
+  },
+  {
+   "from": "VIT",
+   "to": "SSB",
+   "route": "Radial I (Madrid–Burgos–Irún)"
+  },
+  {
+   "from": "MAD",
+   "to": "GUA",
+   "route": "Radial II (Madrid–Zaragoza–Barcelona)"
+  },
+  {
+   "from": "GUA",
+   "to": "ZAR",
+   "route": "Radial II (Madrid–Zaragoza–Barcelona)"
+  },
+  {
+   "from": "ZAR",
+   "to": "LLE",
+   "route": "Radial II (Madrid–Zaragoza–Barcelona)"
+  },
+  {
+   "from": "LLE",
+   "to": "BCN",
+   "route": "Radial II (Madrid–Zaragoza–Barcelona)"
+  },
+  {
+   "from": "BCN",
+   "to": "GIR",
+   "route": "Radial II (Madrid–Zaragoza–Barcelona)"
+  },
+  {
+   "from": "MAD",
+   "to": "CUE",
+   "route": "Radial III (Madrid–Valencia)"
+  },
+  {
+   "from": "CUE",
+   "to": "VLC",
+   "route": "Radial III (Madrid–Valencia)"
+  },
+  {
+   "from": "MAD",
+   "to": "CIU",
+   "route": "Radial IV (Madrid–Andalucía)"
+  },
+  {
+   "from": "CIU",
+   "to": "CDB",
+   "route": "Radial IV (Madrid–Andalucía)"
+  },
+  {
+   "from": "CDB",
+   "to": "SEV",
+   "route": "Radial IV (Madrid–Andalucía)"
+  },
+  {
+   "from": "SEV",
+   "to": "CAD",
+   "route": "Radial IV (Madrid–Andalucía)"
+  },
+  {
+   "from": "MAD",
+   "to": "TAL",
+   "route": "Radial V (Madrid–Badajoz)"
+  },
+  {
+   "from": "TAL",
+   "to": "BAD",
+   "route": "Radial V (Madrid–Badajoz)"
+  },
+  {
+   "from": "MAD",
+   "to": "SEG",
+   "route": "Radial VI (Madrid–A Coruña)"
+  },
+  {
+   "from": "SEG",
+   "to": "VAL",
+   "route": "Radial VI (Madrid–A Coruña)"
+  },
+  {
+   "from": "VAL",
+   "to": "LEO",
+   "route": "Radial VI (Madrid–A Coruña)"
+  },
+  {
+   "from": "LEO",
+   "to": "LUG",
+   "route": "Radial VI (Madrid–A Coruña)"
+  },
+  {
+   "from": "LUG",
+   "to": "COR",
+   "route": "Radial VI (Madrid–A Coruña)"
+  },
+  {
+   "from": "MAD",
+   "to": "ALB",
+   "route": "Madrid–Cartagena"
+  },
+  {
+   "from": "ALB",
+   "to": "MUR",
+   "route": "Madrid–Cartagena"
+  },
+  {
+   "from": "MUR",
+   "to": "CAR",
+   "route": "Madrid–Cartagena"
+  },
+  {
+   "from": "BCN",
+   "to": "TAR",
+   "route": "Mediterráneo"
+  },
+  {
+   "from": "TAR",
+   "to": "TOR",
+   "route": "Mediterráneo"
+  },
+  {
+   "from": "TOR",
+   "to": "CAS",
+   "route": "Mediterráneo"
+  },
+  {
+   "from": "CAS",
+   "to": "VLC",
+   "route": "Mediterráneo"
+  },
+  {
+   "from": "VLC",
+   "to": "ALI",
+   "route": "Mediterráneo"
+  },
+  {
+   "from": "ALI",
+   "to": "MUR",
+   "route": "Mediterráneo"
+  },
+  {
+   "from": "CAR",
+   "to": "ALM",
+   "route": "Mediterráneo"
+  },
+  {
+   "from": "ALM",
+   "to": "MAL",
+   "route": "Mediterráneo"
+  },
+  {
+   "from": "MAL",
+   "to": "ALG",
+   "route": "Mediterráneo"
+  },
+  {
+   "from": "ALG",
+   "to": "CAD",
+   "route": "Mediterráneo"
+  },
+  {
+   "from": "SSB",
+   "to": "BIL",
+   "route": "Cantábrico"
+  },
+  {
+   "from": "BIL",
+   "to": "SAN",
+   "route": "Cantábrico"
+  },
+  {
+   "from": "SAN",
+   "to": "GIJ",
+   "route": "Cantábrico"
+  },
+  {
+   "from": "GIJ",
+   "to": "OVI",
+   "route": "Cantábrico"
+  },
+  {
+   "from": "OVI",
+   "to": "LUG",
+   "route": "Cantábrico"
+  },
+  {
+   "from": "COR",
+   "to": "FER",
+   "route": "Cantábrico"
+  },
+  {
+   "from": "COR",
+   "to": "PON",
+   "route": "Cantábrico"
+  },
+  {
+   "from": "OVI",
+   "to": "LEO",
+   "route": "Ruta de la Plata"
+  },
+  {
+   "from": "LEO",
+   "to": "ZAM",
+   "route": "Ruta de la Plata"
+  },
+  {
+   "from": "ZAM",
+   "to": "SAL",
+   "route": "Ruta de la Plata"
+  },
+  {
+   "from": "SAL",
+   "to": "CAC",
+   "route": "Ruta de la Plata"
+  },
+  {
+   "from": "CAC",
+   "to": "BAD",
+   "route": "Ruta de la Plata"
+  },
+  {
+   "from": "BAD",
+   "to": "SEV",
+   "route": "Ruta de la Plata"
+  },
+  {
+   "from": "BUR",
+   "to": "SAN",
+   "route": "Transversales"
+  },
+  {
+   "from": "BUR",
+   "to": "VAL",
+   "route": "Transversales"
+  },
+  {
+   "from": "VAL",
+   "to": "SAL",
+   "route": "Transversales"
+  },
+  {
+   "from": "VAL",
+   "to": "PAL",
+   "route": "Transversales"
+  },
+  {
+   "from": "BUR",
+   "to": "LOG",
+   "route": "Transversales"
+  },
+  {
+   "from": "LOG",
+   "to": "ZAR",
+   "route": "Transversales"
+  },
+  {
+   "from": "PAM",
+   "to": "ZAR",
+   "route": "Transversales"
+  },
+  {
+   "from": "PAM",
+   "to": "SSB",
+   "route": "Transversales"
+  },
+  {
+   "from": "PAM",
+   "to": "VIT",
+   "route": "Transversales"
+  },
+  {
+   "from": "ZAR",
+   "to": "HUE",
+   "route": "Transversales"
+  },
+  {
+   "from": "ZAR",
+   "to": "TER",
+   "route": "Transversales"
+  },
+  {
+   "from": "TER",
+   "to": "VLC",
+   "route": "Transversales"
+  },
+  {
+   "from": "ZAR",
+   "to": "SOR",
+   "route": "Transversales"
+  },
+  {
+   "from": "SOR",
+   "to": "GUA",
+   "route": "Transversales"
+  },
+  {
+   "from": "MAD",
+   "to": "TOL",
+   "route": "Transversales"
+  },
+  {
+   "from": "MAD",
+   "to": "AVI",
+   "route": "Transversales"
+  },
+  {
+   "from": "AVI",
+   "to": "SAL",
+   "route": "Transversales"
+  },
+  {
+   "from": "CDB",
+   "to": "JAE",
+   "route": "Transversales"
+  },
+  {
+   "from": "JAE",
+   "to": "GRA",
+   "route": "Transversales"
+  },
+  {
+   "from": "GRA",
+   "to": "MAL",
+   "route": "Transversales"
+  },
+  {
+   "from": "GRA",
+   "to": "ALM",
+   "route": "Transversales"
+  },
+  {
+   "from": "SEV",
+   "to": "HUV",
+   "route": "Transversales"
+  },
+  {
+   "from": "LEO",
+   "to": "OUR",
+   "route": "Transversales"
+  },
+  {
+   "from": "OUR",
+   "to": "PON",
+   "route": "Transversales"
+  },
+  {
+   "from": "HUE",
+   "to": "LLE",
+   "route": "Transversales"
+  },
+  {
+   "from": "CEU",
+   "to": "MEL",
+   "route": "Protectorado"
+  }
+ ]
+}

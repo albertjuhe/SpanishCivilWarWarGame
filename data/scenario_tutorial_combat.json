@@ -1,0 +1,291 @@
+{
+	"note": "Tutorial de combate: proporciones, terreno, pilas, aviación, bombardeo costero y resultados de la tabla. Andalucía, verano de 1936.",
+	"cities": [
+		"SEV",
+		"CAD",
+		"ALG",
+		"CDB",
+		"GRA",
+		"CEU",
+		"HUV",
+		"JAE",
+		"MAL",
+		"ALM"
+	],
+	"units": [
+		{
+			"id": "CMB_SEV",
+			"name": "Columna de Sevilla",
+			"faction": "NATIONALIST",
+			"category": "LAND",
+			"sub": "REGULAR",
+			"combat_strength": 4,
+			"type": "ARMY",
+			"movement_allowance": 4,
+			"position": [
+				-6,
+				25
+			]
+		},
+		{
+			"id": "CMB_CAR",
+			"name": "Guarnición de Carmona",
+			"faction": "NATIONALIST",
+			"category": "LAND",
+			"sub": "REGULAR",
+			"combat_strength": 2,
+			"type": "GARRISON",
+			"movement_allowance": 3,
+			"position": [
+				-4,
+				25
+			]
+		},
+		{
+			"id": "CMB_AFR1",
+			"name": "Ejército de África I",
+			"faction": "NATIONALIST",
+			"category": "LAND",
+			"sub": "AFRICA",
+			"combat_strength": 4,
+			"type": "ARMY",
+			"movement_allowance": 4,
+			"position": [
+				-7,
+				26
+			]
+		},
+		{
+			"id": "CMB_AFR2",
+			"name": "Ejército de África II",
+			"faction": "NATIONALIST",
+			"category": "LAND",
+			"sub": "AFRICA",
+			"combat_strength": 4,
+			"type": "ARMY",
+			"movement_allowance": 4,
+			"position": [
+				-7,
+				26
+			]
+		},
+		{
+			"id": "CMB_GAR",
+			"name": "Guarnición de Sevilla",
+			"faction": "NATIONALIST",
+			"category": "LAND",
+			"sub": "REGULAR",
+			"combat_strength": 2,
+			"type": "GARRISON",
+			"movement_allowance": 3,
+			"position": "SEV"
+		},
+		{
+			"id": "CMB_AFR3",
+			"name": "Ejército de África III",
+			"faction": "NATIONALIST",
+			"category": "LAND",
+			"sub": "AFRICA",
+			"combat_strength": 4,
+			"type": "ARMY",
+			"movement_allowance": 4,
+			"position": [
+				-6,
+				29
+			]
+		},
+		{
+			"id": "CMB_TAB",
+			"name": "Tabor de Regulares",
+			"faction": "NATIONALIST",
+			"category": "LAND",
+			"sub": "AFRICA",
+			"combat_strength": 4,
+			"type": "ARMY",
+			"movement_allowance": 4,
+			"position": [
+				-6,
+				29
+			]
+		},
+		{
+			"id": "CMB_CDB",
+			"name": "Guarnición de Córdoba",
+			"faction": "NATIONALIST",
+			"category": "LAND",
+			"sub": "REGULAR",
+			"combat_strength": 2,
+			"type": "GARRISON",
+			"movement_allowance": 3,
+			"position": "CDB"
+		},
+		{
+			"id": "CMB_AIR1",
+			"name": "Escuadrilla de Tablada",
+			"faction": "NATIONALIST",
+			"category": "AIR",
+			"sub": "REGULAR",
+			"combat_strength": 2,
+			"type": "AIR",
+			"movement_allowance": 0,
+			"range": 6,
+			"position": "CEU"
+		},
+		{
+			"id": "CMB_AIR2",
+			"name": "Legión Cóndor",
+			"faction": "NATIONALIST",
+			"category": "AIR",
+			"sub": "CONDOR",
+			"combat_strength": 3,
+			"type": "AIR",
+			"movement_allowance": 0,
+			"range": 6,
+			"position": "CEU"
+		},
+		{
+			"id": "CMB_SHIP",
+			"name": "Crucero Canarias",
+			"faction": "NATIONALIST",
+			"category": "NAVAL",
+			"sub": "REGULAR",
+			"combat_strength": 3,
+			"type": "NAVAL",
+			"movement_allowance": 4,
+			"position": [
+				-3,
+				30
+			],
+			"class": "CRUISER",
+			"air_surface": 3
+		},
+		{
+			"id": "CMB_R_NIE",
+			"name": "Milicias de Niebla",
+			"faction": "REPUBLICAN",
+			"category": "LAND",
+			"sub": "REGULAR",
+			"combat_strength": 2,
+			"type": "GARRISON",
+			"movement_allowance": 3,
+			"position": [
+				-7,
+				25
+			]
+		},
+		{
+			"id": "CMB_R_OSU",
+			"name": "Milicias de Osuna",
+			"faction": "REPUBLICAN",
+			"category": "LAND",
+			"sub": "REGULAR",
+			"combat_strength": 2,
+			"type": "GARRISON",
+			"movement_allowance": 3,
+			"position": [
+				-3,
+				25
+			]
+		},
+		{
+			"id": "CMB_R_HUV",
+			"name": "Milicias de Huelva",
+			"faction": "REPUBLICAN",
+			"category": "LAND",
+			"sub": "REGULAR",
+			"combat_strength": 2,
+			"type": "GARRISON",
+			"movement_allowance": 3,
+			"position": "HUV"
+		},
+		{
+			"id": "CMB_R_MAL",
+			"name": "Columna de Málaga",
+			"faction": "REPUBLICAN",
+			"category": "LAND",
+			"sub": "REGULAR",
+			"combat_strength": 3,
+			"type": "ARMY",
+			"movement_allowance": 4,
+			"position": "MAL"
+		},
+		{
+			"id": "CMB_R_AIR",
+			"name": "Cazas de Málaga",
+			"faction": "REPUBLICAN",
+			"category": "AIR",
+			"sub": "REGULAR",
+			"combat_strength": 1,
+			"type": "AIR",
+			"movement_allowance": 0,
+			"range": 3,
+			"position": "MAL"
+		},
+		{
+			"id": "CMB_R_JAE",
+			"name": "Columna de Jaén",
+			"faction": "REPUBLICAN",
+			"category": "LAND",
+			"sub": "REGULAR",
+			"combat_strength": 4,
+			"type": "ARMY",
+			"movement_allowance": 4,
+			"position": "JAE"
+		}
+	],
+	"reserve": [
+		{
+			"id": "CMB_UTR",
+			"name": "Columna de Utrera",
+			"faction": "NATIONALIST",
+			"category": "LAND",
+			"sub": "REGULAR",
+			"combat_strength": 4,
+			"type": "ARMY",
+			"movement_allowance": 4
+		},
+		{
+			"id": "CMB_ECI",
+			"name": "Columna de Écija",
+			"faction": "NATIONALIST",
+			"category": "LAND",
+			"sub": "REGULAR",
+			"combat_strength": 4,
+			"type": "ARMY",
+			"movement_allowance": 4
+		},
+		{
+			"id": "CMB_R_DOS",
+			"name": "Milicias de Dos Hermanas",
+			"faction": "REPUBLICAN",
+			"category": "LAND",
+			"sub": "REGULAR",
+			"combat_strength": 1,
+			"type": "GARRISON",
+			"movement_allowance": 3
+		},
+		{
+			"id": "CMB_R_COR",
+			"name": "Milicias de Coria",
+			"faction": "REPUBLICAN",
+			"category": "LAND",
+			"sub": "REGULAR",
+			"combat_strength": 1,
+			"type": "GARRISON",
+			"movement_allowance": 3
+		}
+	],
+	"recruit_pool": {
+		"NATIONALIST": {
+			"ARMY": 0,
+			"GARRISON": 0
+		},
+		"REPUBLICAN": {
+			"ARMY": 0,
+			"GARRISON": 0
+		}
+	},
+	"fortifications": {
+		"CDB": "NATIONALIST"
+	}
+}

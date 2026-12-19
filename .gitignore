@@ -1,0 +1,14 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Generated training datasets
+dataset/
+
+# Sistema operativo
+.DS_Store
+
+# Capturas de referencia y clon auxiliar
+Pasted *.png
+Pasted *.png.import
+SpanishCivilWarWarGame/

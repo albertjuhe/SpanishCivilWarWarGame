@@ -1,0 +1,1701 @@
+{
+ "note": "Despliegue y refuerzos inspirados en la plantilla original (NAC 1984); valores de ficha simplificados para el prototipo. Un único acorazado 4-3 por bando.",
+ "units": [
+  {
+   "id": "NAT_AFR_1",
+   "name": "Ejército de África I",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "AFRICA",
+   "combat_strength": 4,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "position": "CEU"
+  },
+  {
+   "id": "NAT_AFR_2",
+   "name": "Ejército de África II",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "AFRICA",
+   "combat_strength": 4,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "position": "CEU"
+  },
+  {
+   "id": "NAT_GAR_CEU",
+   "name": "Guarnición de Ceuta",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "AFRICA",
+   "combat_strength": 2,
+   "type": "GARRISON",
+   "movement_allowance": 3,
+   "position": "CEU"
+  },
+  {
+   "id": "NAT_AFR_3",
+   "name": "Ejército de África III",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "AFRICA",
+   "combat_strength": 3,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "position": "MEL"
+  },
+  {
+   "id": "NAT_GAR_MEL",
+   "name": "Guarnición de Melilla",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "AFRICA",
+   "combat_strength": 2,
+   "type": "GARRISON",
+   "movement_allowance": 3,
+   "position": "MEL"
+  },
+  {
+   "id": "NAT_SEV",
+   "name": "Ejército de Sevilla",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 2,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "position": "SEV"
+  },
+  {
+   "id": "NAT_GAR_SEV",
+   "name": "Guarnición de Sevilla",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 2,
+   "type": "GARRISON",
+   "movement_allowance": 3,
+   "position": "SEV"
+  },
+  {
+   "id": "NAT_AIR_SEV",
+   "name": "Escuadrilla de Tablada",
+   "faction": "NATIONALIST",
+   "category": "AIR",
+   "sub": "REGULAR",
+   "combat_strength": 2,
+   "type": "AIR",
+   "movement_allowance": 0,
+   "range": 6,
+   "position": "SEV",
+   "air_surface": 2,
+   "air_role": "FIGHTER"
+  },
+  {
+   "id": "NAT_GAR_CAD",
+   "name": "Guarnición de Cádiz",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 2,
+   "type": "GARRISON",
+   "movement_allowance": 3,
+   "position": "CAD"
+  },
+  {
+   "id": "NAT_NAV_CAD",
+   "name": "Flotilla de destructores",
+   "faction": "NATIONALIST",
+   "category": "NAVAL",
+   "sub": "REGULAR",
+   "combat_strength": 2,
+   "type": "NAVAL",
+   "movement_allowance": 4,
+   "position": "CAD",
+   "class": "DESTROYER",
+   "air_surface": 2
+  },
+  {
+   "id": "NAT_GAR_CDB",
+   "name": "Guarnición de Córdoba",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 2,
+   "type": "GARRISON",
+   "movement_allowance": 3,
+   "position": "CDB"
+  },
+  {
+   "id": "NAT_GAR_GRA",
+   "name": "Guarnición de Granada",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 2,
+   "type": "GARRISON",
+   "movement_allowance": 3,
+   "position": "GRA"
+  },
+  {
+   "id": "NAT_BUR",
+   "name": "Ejército de Burgos",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 3,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "position": "BUR"
+  },
+  {
+   "id": "NAT_GAR_BUR",
+   "name": "Guarnición de Burgos",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 2,
+   "type": "GARRISON",
+   "movement_allowance": 3,
+   "position": "BUR"
+  },
+  {
+   "id": "NAT_VAL",
+   "name": "Ejército de Valladolid",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 3,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "position": "VAL"
+  },
+  {
+   "id": "NAT_AIR_VAL",
+   "name": "Escuadrilla de Valladolid",
+   "faction": "NATIONALIST",
+   "category": "AIR",
+   "sub": "REGULAR",
+   "combat_strength": 2,
+   "type": "AIR",
+   "movement_allowance": 0,
+   "range": 6,
+   "position": "VAL",
+   "air_surface": 2,
+   "air_role": "FIGHTER"
+  },
+  {
+   "id": "NAT_NAV_1",
+   "name": "I Brigada de Navarra",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 4,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "position": "PAM"
+  },
+  {
+   "id": "NAT_NAV_2",
+   "name": "II Brigada de Navarra",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 3,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "position": "PAM"
+  },
+  {
+   "id": "NAT_ZAR",
+   "name": "Ejército de Zaragoza",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 3,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "position": "ZAR"
+  },
+  {
+   "id": "NAT_GAR_ZAR",
+   "name": "Guarnición de Zaragoza",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 2,
+   "type": "GARRISON",
+   "movement_allowance": 3,
+   "position": "ZAR"
+  },
+  {
+   "id": "NAT_AIR_ZAR",
+   "name": "Escuadrilla de Zaragoza",
+   "faction": "NATIONALIST",
+   "category": "AIR",
+   "sub": "REGULAR",
+   "combat_strength": 2,
+   "type": "AIR",
+   "movement_allowance": 0,
+   "range": 6,
+   "position": "ZAR",
+   "air_surface": 2,
+   "air_role": "FIGHTER"
+  },
+  {
+   "id": "NAT_COR",
+   "name": "Ejército de Galicia",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 3,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "position": "COR"
+  },
+  {
+   "id": "NAT_NAV_ESP",
+   "name": "Acorazado España",
+   "faction": "NATIONALIST",
+   "category": "NAVAL",
+   "sub": "REGULAR",
+   "combat_strength": 4,
+   "type": "NAVAL",
+   "movement_allowance": 3,
+   "position": "FER",
+   "class": "BATTLESHIP",
+   "air_surface": 4
+  },
+  {
+   "id": "NAT_NAV_CER",
+   "name": "Crucero Almirante Cervera",
+   "faction": "NATIONALIST",
+   "category": "NAVAL",
+   "sub": "REGULAR",
+   "combat_strength": 3,
+   "type": "NAVAL",
+   "movement_allowance": 4,
+   "position": "FER",
+   "class": "CRUISER",
+   "air_surface": 3
+  },
+  {
+   "id": "NAT_GAR_OVI",
+   "name": "Guarnición de Oviedo",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 2,
+   "type": "GARRISON",
+   "movement_allowance": 3,
+   "position": "OVI"
+  },
+  {
+   "id": "NAT_GAR_PMA",
+   "name": "Guarnición de Mallorca",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 2,
+   "type": "GARRISON",
+   "movement_allowance": 3,
+   "position": "PMA"
+  },
+  {
+   "id": "NAT_GAR_CAN",
+   "name": "Guarnición de Canarias",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 1,
+   "type": "GARRISON",
+   "movement_allowance": 3,
+   "position": "TEN"
+  },
+  {
+   "id": "REP_MAD_1",
+   "name": "Columna de Madrid I",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 3,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "position": "MAD"
+  },
+  {
+   "id": "REP_MAD_2",
+   "name": "Columna de Madrid II",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 2,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "position": "MAD"
+  },
+  {
+   "id": "REP_GAR_MAD",
+   "name": "Guarnición de Madrid",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 3,
+   "type": "GARRISON",
+   "movement_allowance": 3,
+   "position": "MAD"
+  },
+  {
+   "id": "REP_AIR_MAD",
+   "name": "Escuadrilla de Getafe",
+   "faction": "REPUBLICAN",
+   "category": "AIR",
+   "sub": "REGULAR",
+   "combat_strength": 3,
+   "type": "AIR",
+   "movement_allowance": 0,
+   "range": 6,
+   "position": "MAD",
+   "air_surface": 2,
+   "air_role": "FIGHTER"
+  },
+  {
+   "id": "REP_GAR_TOL",
+   "name": "Guarnición de Toledo",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 1,
+   "type": "GARRISON",
+   "movement_allowance": 3,
+   "position": "TOL"
+  },
+  {
+   "id": "REP_BCN_1",
+   "name": "Columna de Barcelona I",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 3,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "position": "BCN"
+  },
+  {
+   "id": "REP_BCN_2",
+   "name": "Columna de Barcelona II",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 2,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "position": "BCN"
+  },
+  {
+   "id": "REP_GAR_BCN",
+   "name": "Guarnición de Barcelona",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 2,
+   "type": "GARRISON",
+   "movement_allowance": 3,
+   "position": "BCN"
+  },
+  {
+   "id": "REP_AIR_BCN",
+   "name": "Escuadrilla de El Prat",
+   "faction": "REPUBLICAN",
+   "category": "AIR",
+   "sub": "REGULAR",
+   "combat_strength": 2,
+   "type": "AIR",
+   "movement_allowance": 0,
+   "range": 6,
+   "position": "BCN",
+   "air_surface": 2,
+   "air_role": "FIGHTER"
+  },
+  {
+   "id": "REP_VLC",
+   "name": "Ejército de Valencia",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 2,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "position": "VLC"
+  },
+  {
+   "id": "REP_GAR_VLC",
+   "name": "Guarnición de Valencia",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 2,
+   "type": "GARRISON",
+   "movement_allowance": 3,
+   "position": "VLC"
+  },
+  {
+   "id": "REP_BIL",
+   "name": "Ejército de Euzkadi",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 3,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "position": "BIL"
+  },
+  {
+   "id": "REP_GAR_BIL",
+   "name": "Guarnición de Bilbao",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 2,
+   "type": "GARRISON",
+   "movement_allowance": 3,
+   "position": "BIL"
+  },
+  {
+   "id": "REP_SAN",
+   "name": "Ejército de Santander",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 2,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "position": "SAN"
+  },
+  {
+   "id": "REP_GIJ",
+   "name": "Ejército de Asturias",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 3,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "position": "GIJ"
+  },
+  {
+   "id": "REP_GAR_CAR",
+   "name": "Guarnición de Cartagena",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 2,
+   "type": "GARRISON",
+   "movement_allowance": 3,
+   "position": "CAR"
+  },
+  {
+   "id": "REP_AIR_CAR",
+   "name": "Escuadrilla de Los Alcázares",
+   "faction": "REPUBLICAN",
+   "category": "AIR",
+   "sub": "REGULAR",
+   "combat_strength": 2,
+   "type": "AIR",
+   "movement_allowance": 0,
+   "range": 6,
+   "position": "CAR",
+   "air_surface": 2,
+   "air_role": "FIGHTER"
+  },
+  {
+   "id": "REP_NAV_JAI",
+   "name": "Acorazado Jaime I",
+   "faction": "REPUBLICAN",
+   "category": "NAVAL",
+   "sub": "REGULAR",
+   "combat_strength": 4,
+   "type": "NAVAL",
+   "movement_allowance": 3,
+   "position": "CAR",
+   "class": "BATTLESHIP",
+   "air_surface": 4
+  },
+  {
+   "id": "REP_NAV_CRU",
+   "name": "Crucero Libertad",
+   "faction": "REPUBLICAN",
+   "category": "NAVAL",
+   "sub": "REGULAR",
+   "combat_strength": 3,
+   "type": "NAVAL",
+   "movement_allowance": 4,
+   "position": "CAR",
+   "class": "CRUISER",
+   "air_surface": 3
+  },
+  {
+   "id": "REP_NAV_SUB",
+   "name": "Submarinos republicanos",
+   "faction": "REPUBLICAN",
+   "category": "NAVAL",
+   "sub": "REGULAR",
+   "combat_strength": 2,
+   "type": "NAVAL",
+   "movement_allowance": 4,
+   "position": "CAR",
+   "class": "SUBMARINE",
+   "air_surface": 2
+  },
+  {
+   "id": "REP_MAL",
+   "name": "Ejército de Málaga",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 2,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "position": "MAL"
+  },
+  {
+   "id": "REP_NAV_EST",
+   "name": "Flotilla del Estrecho",
+   "faction": "REPUBLICAN",
+   "category": "NAVAL",
+   "sub": "REGULAR",
+   "combat_strength": 2,
+   "type": "NAVAL",
+   "movement_allowance": 4,
+   "position": "STRAIT",
+   "class": "DESTROYER",
+   "air_surface": 2
+  },
+  {
+   "id": "REP_BAD",
+   "name": "Ejército de Badajoz",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 2,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "position": "BAD"
+  },
+  {
+   "id": "REP_GAR_MAH",
+   "name": "Guarnición de Menorca",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 2,
+   "type": "GARRISON",
+   "movement_allowance": 3,
+   "position": "MAH"
+  },
+  {
+   "id": "NAT_TRA_CEU",
+   "name": "Transporte Domine",
+   "faction": "NATIONALIST",
+   "category": "NAVAL",
+   "sub": "REGULAR",
+   "combat_strength": 1,
+   "type": "NAVAL",
+   "movement_allowance": 3,
+   "position": "CEU",
+   "class": "TRANSPORT",
+   "air_surface": 1
+  },
+  {
+   "id": "NAT_TRA_CEU2",
+   "name": "Transporte Vicente Puchol",
+   "faction": "NATIONALIST",
+   "category": "NAVAL",
+   "sub": "REGULAR",
+   "combat_strength": 1,
+   "type": "NAVAL",
+   "movement_allowance": 3,
+   "position": "CEU",
+   "class": "TRANSPORT",
+   "air_surface": 1
+  },
+  {
+   "id": "REP_TRA_BCN",
+   "name": "Transporte Ciudad de Barcelona",
+   "faction": "REPUBLICAN",
+   "category": "NAVAL",
+   "sub": "REGULAR",
+   "combat_strength": 1,
+   "type": "NAVAL",
+   "movement_allowance": 3,
+   "position": "BCN",
+   "class": "TRANSPORT",
+   "air_surface": 1
+  },
+  {
+   "id": "REP_TRA_CAR",
+   "name": "Transporte Motomar",
+   "faction": "REPUBLICAN",
+   "category": "NAVAL",
+   "sub": "REGULAR",
+   "combat_strength": 1,
+   "type": "NAVAL",
+   "movement_allowance": 3,
+   "position": "CAR",
+   "class": "TRANSPORT",
+   "air_surface": 1
+  },
+  {
+   "id": "NAT_ENG_ZAR",
+   "name": "Ingenieros de Zaragoza",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 1,
+   "type": "ENGINEER",
+   "movement_allowance": 2,
+   "position": "ZAR"
+  },
+  {
+   "id": "NAT_ENG_SEV",
+   "name": "Ingenieros de Sevilla",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 1,
+   "type": "ENGINEER",
+   "movement_allowance": 2,
+   "position": "SEV"
+  },
+  {
+   "id": "REP_ENG_MAD",
+   "name": "Zapadores de Madrid",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 1,
+   "type": "ENGINEER",
+   "movement_allowance": 2,
+   "position": "MAD"
+  },
+  {
+   "id": "REP_ENG_BCN",
+   "name": "Zapadores de Cataluña",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 1,
+   "type": "ENGINEER",
+   "movement_allowance": 2,
+   "position": "BCN"
+  },
+  {
+   "id": "NAT_ART_VAL",
+   "name": "Artillería pesada de Valladolid",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 4,
+   "type": "ARTILLERY",
+   "movement_allowance": 2,
+   "position": "VAL"
+  },
+  {
+   "id": "REP_ART_MAD",
+   "name": "Artillería pesada de Madrid",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 4,
+   "type": "ARTILLERY",
+   "movement_allowance": 2,
+   "position": "MAD"
+  },
+  {
+   "id": "NAT_ATR_SEV",
+   "name": "Transportes Ju 52",
+   "faction": "NATIONALIST",
+   "category": "AIR",
+   "sub": "REGULAR",
+   "combat_strength": 1,
+   "type": "AIR",
+   "movement_allowance": 0,
+   "range": 8,
+   "position": "SEV",
+   "class": "TRANSPORT",
+   "air_surface": 0,
+   "air_role": "TRANSPORT"
+  },
+  {
+   "id": "REP_ATR_MAD",
+   "name": "Transportes Douglas DC-2",
+   "faction": "REPUBLICAN",
+   "category": "AIR",
+   "sub": "REGULAR",
+   "combat_strength": 1,
+   "type": "AIR",
+   "movement_allowance": 0,
+   "range": 8,
+   "position": "MAD",
+   "class": "TRANSPORT",
+   "air_surface": 0,
+   "air_role": "TRANSPORT"
+  },
+  {
+   "id": "POR_1",
+   "name": "Ejército portugués I",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "PORTUGAL",
+   "combat_strength": 4,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "position": [
+    -4,
+    14
+   ],
+   "portuguese": true
+  },
+  {
+   "id": "POR_2",
+   "name": "Ejército portugués II",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "PORTUGAL",
+   "combat_strength": 4,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "position": [
+    -7,
+    20
+   ],
+   "portuguese": true
+  },
+  {
+   "id": "NAT_AA_SEV",
+   "name": "Artillería antiaérea de Tablada",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "type": "ANTIAIR",
+   "combat_strength": 2,
+   "movement_allowance": 2,
+   "air_surface": 4,
+   "position": "SEV"
+  },
+  {
+   "id": "NAT_AA_BUR",
+   "name": "Artillería antiaérea de Burgos",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "type": "ANTIAIR",
+   "combat_strength": 2,
+   "movement_allowance": 2,
+   "air_surface": 4,
+   "position": "BUR"
+  },
+  {
+   "id": "REP_AA_MAD",
+   "name": "Artillería antiaérea de Madrid",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "type": "ANTIAIR",
+   "combat_strength": 2,
+   "movement_allowance": 2,
+   "air_surface": 4,
+   "position": "MAD"
+  },
+  {
+   "id": "REP_AA_BCN",
+   "name": "Artillería antiaérea de Barcelona",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "type": "ANTIAIR",
+   "combat_strength": 2,
+   "movement_allowance": 2,
+   "air_surface": 4,
+   "position": "BCN"
+  },
+  {
+   "id": "NAT_FIT_SEV",
+   "name": "Cazas Fiat de Tablada",
+   "faction": "NATIONALIST",
+   "category": "AIR",
+   "sub": "REGULAR",
+   "type": "AIR",
+   "combat_strength": 2,
+   "movement_allowance": 0,
+   "range": 6,
+   "air_surface": 2,
+   "position": "SEV",
+   "air_role": "FIGHTER"
+  },
+  {
+   "id": "REP_FIT_MAD",
+   "name": "Cazas Nieuport de Getafe",
+   "faction": "REPUBLICAN",
+   "category": "AIR",
+   "sub": "REGULAR",
+   "type": "AIR",
+   "combat_strength": 2,
+   "movement_allowance": 0,
+   "range": 6,
+   "air_surface": 2,
+   "position": "MAD",
+   "air_role": "FIGHTER"
+  }
+ ],
+ "reserve": [
+  {
+   "id": "NAT_NAV_CAN",
+   "name": "Crucero Canarias",
+   "faction": "NATIONALIST",
+   "category": "NAVAL",
+   "sub": "REGULAR",
+   "combat_strength": 3,
+   "type": "NAVAL",
+   "movement_allowance": 4,
+   "entry_turn": 2,
+   "spawn": [
+    "COR",
+    "FER"
+   ],
+   "class": "CRUISER",
+   "air_surface": 3
+  },
+  {
+   "id": "NAT_CTV_VOL",
+   "name": "Voluntarios Italianos",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "CTV",
+   "combat_strength": 3,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "withdraw_turn": 14,
+   "entry_turn": 2,
+   "spawn": [
+    "CAD",
+    "SEV"
+   ]
+  },
+  {
+   "id": "REP_INT_XI",
+   "name": "XI Brigada Internacional",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "BI",
+   "combat_strength": 4,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "withdraw_turn": 14,
+   "entry_turn": 2,
+   "spawn": [
+    "ALI"
+   ]
+  },
+  {
+   "id": "REP_INT_XII",
+   "name": "XII Brigada Internacional",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "BI",
+   "combat_strength": 4,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "withdraw_turn": 14,
+   "entry_turn": 2,
+   "spawn": [
+    "CAR"
+   ]
+  },
+  {
+   "id": "REP_USSR_T26",
+   "name": "Blindados T-26",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "USSR",
+   "combat_strength": 3,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "entry_turn": 2,
+   "spawn": [
+    "CAR"
+   ]
+  },
+  {
+   "id": "REP_AIR_CHATOS",
+   "name": "Cazas Chatos",
+   "faction": "REPUBLICAN",
+   "category": "AIR",
+   "sub": "USSR",
+   "combat_strength": 3,
+   "type": "AIR",
+   "movement_allowance": 0,
+   "range": 7,
+   "entry_turn": 2,
+   "spawn": [
+    "VLC",
+    "CAR"
+   ],
+   "air_surface": 2,
+   "air_role": "FIGHTER"
+  },
+  {
+   "id": "NAT_AIR_CONDOR",
+   "name": "Legión Cóndor",
+   "faction": "NATIONALIST",
+   "category": "AIR",
+   "sub": "CONDOR",
+   "combat_strength": 4,
+   "type": "AIR",
+   "movement_allowance": 0,
+   "range": 8,
+   "entry_turn": 3,
+   "spawn": [
+    "SEV",
+    "CAD"
+   ],
+   "bomber": true,
+   "air_surface": 4,
+   "air_role": "BOMBER"
+  },
+  {
+   "id": "NAT_CTV_FRECCE",
+   "name": "Frecce Nere",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "CTV",
+   "combat_strength": 4,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "entry_turn": 3,
+   "spawn": [
+    "CAD"
+   ]
+  },
+  {
+   "id": "REP_INT_XIII",
+   "name": "XIII Brigada Internacional",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "BI",
+   "combat_strength": 4,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "withdraw_turn": 14,
+   "entry_turn": 3,
+   "spawn": [
+    "VLC"
+   ]
+  },
+  {
+   "id": "REP_INT_XIV",
+   "name": "XIV Brigada Internacional",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "BI",
+   "combat_strength": 4,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "withdraw_turn": 14,
+   "entry_turn": 3,
+   "spawn": [
+    "ALI"
+   ]
+  },
+  {
+   "id": "REP_INT_XV",
+   "name": "XV Brigada Internacional",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "BI",
+   "combat_strength": 4,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "withdraw_turn": 14,
+   "entry_turn": 3,
+   "spawn": [
+    "VLC",
+    "ALI"
+   ]
+  },
+  {
+   "id": "REP_EPR_1",
+   "name": "1.ª División del Ejército Popular",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 3,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "entry_turn": 3,
+   "spawn": [
+    "MAD"
+   ]
+  },
+  {
+   "id": "REP_EPR_2",
+   "name": "2.ª División del Ejército Popular",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 3,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "entry_turn": 3,
+   "spawn": [
+    "BCN"
+   ]
+  },
+  {
+   "id": "NAT_CTV_LIT",
+   "name": "División Littorio",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "CTV",
+   "combat_strength": 4,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "entry_turn": 4,
+   "spawn": [
+    "CAD"
+   ]
+  },
+  {
+   "id": "NAT_CTV_FLE",
+   "name": "Flechas Azules",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "CTV",
+   "combat_strength": 3,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "entry_turn": 4,
+   "spawn": [
+    "SEV"
+   ]
+  },
+  {
+   "id": "REP_USSR_BT5",
+   "name": "Brigada Blindada BT-5",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "USSR",
+   "combat_strength": 4,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "entry_turn": 4,
+   "spawn": [
+    "CAR"
+   ]
+  },
+  {
+   "id": "REP_AIR_MOSCAS",
+   "name": "Cazas Moscas",
+   "faction": "REPUBLICAN",
+   "category": "AIR",
+   "sub": "USSR",
+   "combat_strength": 3,
+   "type": "AIR",
+   "movement_allowance": 0,
+   "range": 7,
+   "entry_turn": 4,
+   "spawn": [
+    "VLC"
+   ],
+   "air_surface": 2,
+   "air_role": "FIGHTER"
+  },
+  {
+   "id": "NAT_NAV_BAL",
+   "name": "Crucero Baleares",
+   "faction": "NATIONALIST",
+   "category": "NAVAL",
+   "sub": "REGULAR",
+   "combat_strength": 3,
+   "type": "NAVAL",
+   "movement_allowance": 4,
+   "entry_turn": 5,
+   "spawn": [
+    "COR",
+    "FER"
+   ],
+   "class": "CRUISER",
+   "air_surface": 3
+  },
+  {
+   "id": "NAT_NAV_3",
+   "name": "III Brigada de Navarra",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 4,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "entry_turn": 5,
+   "spawn": [
+    "PAM",
+    "BUR"
+   ]
+  },
+  {
+   "id": "REP_DIV_VAS",
+   "name": "División Vasca",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 3,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "entry_turn": 5,
+   "spawn": [
+    "BIL"
+   ]
+  },
+  {
+   "id": "REP_DIV_SAN",
+   "name": "División Santanderina",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 2,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "entry_turn": 5,
+   "spawn": [
+    "SAN"
+   ]
+  },
+  {
+   "id": "NAT_AIR_CONDOR2",
+   "name": "Legión Cóndor II",
+   "faction": "NATIONALIST",
+   "category": "AIR",
+   "sub": "CONDOR",
+   "combat_strength": 3,
+   "type": "AIR",
+   "movement_allowance": 0,
+   "range": 8,
+   "entry_turn": 6,
+   "spawn": [
+    "BUR",
+    "VIT"
+   ],
+   "bomber": true,
+   "air_surface": 4,
+   "air_role": "BOMBER"
+  },
+  {
+   "id": "NAT_CE_CAS",
+   "name": "Cuerpo de Ejército de Castilla",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 4,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "entry_turn": 6,
+   "spawn": [
+    "VAL"
+   ]
+  },
+  {
+   "id": "REP_CE_V",
+   "name": "V Cuerpo de Ejército",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 4,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "entry_turn": 6,
+   "spawn": [
+    "MAD"
+   ]
+  },
+  {
+   "id": "REP_DIV_AST",
+   "name": "División Asturiana",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 3,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "entry_turn": 6,
+   "spawn": [
+    "GIJ"
+   ]
+  },
+  {
+   "id": "NAT_CE_GAL",
+   "name": "Cuerpo de Ejército de Galicia",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 4,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "entry_turn": 7,
+   "spawn": [
+    "LEO",
+    "COR"
+   ]
+  },
+  {
+   "id": "NAT_CE_NAV",
+   "name": "Cuerpo de Ejército de Navarra",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 4,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "entry_turn": 7,
+   "spawn": [
+    "BUR"
+   ]
+  },
+  {
+   "id": "REP_CE_XVIII",
+   "name": "XVIII Cuerpo de Ejército",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 3,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "entry_turn": 7,
+   "spawn": [
+    "MAD"
+   ]
+  },
+  {
+   "id": "REP_CE_XII",
+   "name": "XII Cuerpo de Ejército",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 3,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "entry_turn": 7,
+   "spawn": [
+    "BCN",
+    "LLE"
+   ]
+  },
+  {
+   "id": "NAT_DIV_MAR",
+   "name": "División Marroquí",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "AFRICA",
+   "combat_strength": 4,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "entry_turn": 8,
+   "spawn": [
+    "OVI",
+    "BUR"
+   ]
+  },
+  {
+   "id": "REP_EJ_MAN",
+   "name": "Ejército de Maniobra",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 3,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "entry_turn": 8,
+   "spawn": [
+    "VLC"
+   ]
+  },
+  {
+   "id": "NAT_CE_ARA",
+   "name": "Cuerpo de Ejército de Aragón",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 4,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "entry_turn": 9,
+   "spawn": [
+    "ZAR"
+   ]
+  },
+  {
+   "id": "REP_CE_XXII",
+   "name": "XXII Cuerpo de Ejército",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 3,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "entry_turn": 9,
+   "spawn": [
+    "VLC",
+    "CUE"
+   ]
+  },
+  {
+   "id": "NAT_AIR_HA",
+   "name": "Aviación hispano-alemana",
+   "faction": "NATIONALIST",
+   "category": "AIR",
+   "sub": "REGULAR",
+   "combat_strength": 3,
+   "type": "AIR",
+   "movement_allowance": 0,
+   "range": 7,
+   "entry_turn": 10,
+   "spawn": [
+    "ZAR"
+   ],
+   "bomber": true,
+   "air_surface": 4,
+   "air_role": "BOMBER"
+  },
+  {
+   "id": "REP_EJ_EST",
+   "name": "Ejército del Este",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 3,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "entry_turn": 10,
+   "spawn": [
+    "BCN",
+    "LLE"
+   ]
+  },
+  {
+   "id": "NAT_AGR",
+   "name": "Agrupación de Divisiones de Enlace",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 4,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "entry_turn": 11,
+   "spawn": [
+    "ZAR"
+   ]
+  },
+  {
+   "id": "REP_EJ_LEV",
+   "name": "Ejército de Levante",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 3,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "entry_turn": 11,
+   "spawn": [
+    "VLC"
+   ]
+  },
+  {
+   "id": "NAT_CE_MAE",
+   "name": "Cuerpo de Ejército del Maestrazgo",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 4,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "entry_turn": 12,
+   "spawn": [
+    "TER",
+    "ZAR"
+   ]
+  },
+  {
+   "id": "REP_EJ_EBR",
+   "name": "Ejército del Ebro",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 4,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "entry_turn": 12,
+   "spawn": [
+    "BCN",
+    "TAR"
+   ]
+  },
+  {
+   "id": "REP_USSR_FIN",
+   "name": "Últimos refuerzos soviéticos",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "USSR",
+   "combat_strength": 3,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "requires_any": [
+    "BCN",
+    "TAR",
+    "GIR"
+   ],
+   "entry_turn": 13,
+   "spawn": [
+    "BCN"
+   ]
+  },
+  {
+   "id": "NAT_CE_URG",
+   "name": "Cuerpo de Ejército de Urgel",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 4,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "entry_turn": 15,
+   "spawn": [
+    "LLE",
+    "HUE"
+   ]
+  },
+  {
+   "id": "REP_GAR_CAT_1",
+   "name": "Guarnición de Cataluña I",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 2,
+   "type": "GARRISON",
+   "movement_allowance": 3,
+   "entry_turn": 15,
+   "spawn": [
+    "BCN"
+   ]
+  },
+  {
+   "id": "REP_GAR_CAT_2",
+   "name": "Guarnición de Cataluña II",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 2,
+   "type": "GARRISON",
+   "movement_allowance": 3,
+   "entry_turn": 15,
+   "spawn": [
+    "GIR"
+   ]
+  },
+  {
+   "id": "REP_RES_1",
+   "name": "Últimas reservas Centro-Sur I",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 2,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "entry_turn": 16,
+   "spawn": [
+    "MAD"
+   ]
+  },
+  {
+   "id": "REP_RES_2",
+   "name": "Últimas reservas Centro-Sur II",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 2,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "entry_turn": 16,
+   "spawn": [
+    "VLC"
+   ]
+  },
+  {
+   "id": "REP_AIR_KAT",
+   "name": "Bombarderos Katiuska",
+   "faction": "REPUBLICAN",
+   "category": "AIR",
+   "sub": "USSR",
+   "type": "AIR",
+   "combat_strength": 2,
+   "movement_allowance": 0,
+   "range": 8,
+   "bomber": true,
+   "air_surface": 4,
+   "entry_turn": 3,
+   "spawn": [
+    "CAR",
+    "VLC"
+   ],
+   "air_role": "BOMBER"
+  },
+  {
+   "id": "NAT_AIR_BOM",
+   "name": "Bombarderos He 111",
+   "faction": "NATIONALIST",
+   "category": "AIR",
+   "sub": "CONDOR",
+   "type": "AIR",
+   "combat_strength": 2,
+   "movement_allowance": 0,
+   "range": 8,
+   "bomber": true,
+   "air_surface": 4,
+   "entry_turn": 4,
+   "spawn": [
+    "SEV",
+    "CAD"
+   ],
+   "air_role": "BOMBER"
+  },
+  {
+   "id": "NAT_NAV_DES2",
+   "name": "Destructores Huesca",
+   "faction": "NATIONALIST",
+   "category": "NAVAL",
+   "sub": "REGULAR",
+   "type": "NAVAL",
+   "class": "DESTROYER",
+   "combat_strength": 2,
+   "movement_allowance": 4,
+   "air_surface": 2,
+   "entry_turn": 3,
+   "spawn": [
+    "FER",
+    "CAD"
+   ]
+  },
+  {
+   "id": "REP_NAV_DES2",
+   "name": "Destructores Sánchez Barcáiztegui",
+   "faction": "REPUBLICAN",
+   "category": "NAVAL",
+   "sub": "REGULAR",
+   "type": "NAVAL",
+   "class": "DESTROYER",
+   "combat_strength": 2,
+   "movement_allowance": 4,
+   "air_surface": 2,
+   "entry_turn": 3,
+   "spawn": [
+    "CAR",
+    "BCN"
+   ]
+  },
+  {
+   "id": "REP_TRA_VLC",
+   "name": "Transporte Ciudad de Valencia",
+   "faction": "REPUBLICAN",
+   "category": "NAVAL",
+   "sub": "REGULAR",
+   "type": "NAVAL",
+   "class": "TRANSPORT",
+   "combat_strength": 1,
+   "movement_allowance": 3,
+   "air_surface": 1,
+   "entry_turn": 4,
+   "spawn": [
+    "VLC"
+   ]
+  },
+  {
+   "id": "NAT_FB_SEV",
+   "name": "Cazas-bombarderos Bf 109",
+   "faction": "NATIONALIST",
+   "category": "AIR",
+   "sub": "CONDOR",
+   "type": "AIR",
+   "air_role": "FIGHTER_BOMBER",
+   "combat_strength": 3,
+   "movement_allowance": 0,
+   "range": 7,
+   "air_surface": 3,
+   "entry_turn": 5,
+   "spawn": [
+    "SEV",
+    "VIT"
+   ]
+  },
+  {
+   "id": "REP_FB_VLC",
+   "name": "Cazas-bombarderos I-15",
+   "faction": "REPUBLICAN",
+   "category": "AIR",
+   "sub": "USSR",
+   "type": "AIR",
+   "air_role": "FIGHTER_BOMBER",
+   "combat_strength": 3,
+   "movement_allowance": 0,
+   "range": 7,
+   "air_surface": 3,
+   "entry_turn": 5,
+   "spawn": [
+    "VLC",
+    "MAD"
+   ]
+  },
+  {
+   "id": "NAT_AA_VAL",
+   "name": "Artillería antiaérea de Valladolid",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "type": "ANTIAIR",
+   "combat_strength": 2,
+   "movement_allowance": 2,
+   "air_surface": 4,
+   "entry_turn": 4,
+   "spawn": [
+    "VAL"
+   ]
+  },
+  {
+   "id": "REP_AA_VLC",
+   "name": "Artillería antiaérea de Valencia",
+   "faction": "REPUBLICAN",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "type": "ANTIAIR",
+   "combat_strength": 2,
+   "movement_allowance": 2,
+   "air_surface": 4,
+   "entry_turn": 4,
+   "spawn": [
+    "VLC"
+   ]
+  }
+ ],
+ "recruit_pool": {
+  "NATIONALIST": {
+   "ARMY": 0,
+   "GARRISON": 0
+  },
+  "REPUBLICAN": {
+   "ARMY": 0,
+   "GARRISON": 0
+  }
+ },
+ "fortifications": {
+  "MAD": "REPUBLICAN",
+  "BIL": "REPUBLICAN"
+ }
+}

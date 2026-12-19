@@ -1,0 +1,481 @@
+{
+ "note": "Provincias de julio de 1936 según la lista del usuario (provisional). Baleares se divide en Mallorca/Ibiza y Menorca porque empezaron en bandos distintos. Cada hexágono de tierra pertenece a la provincia de la ciudad más cercana por tierra.",
+ "provinces": [
+  {
+   "id": "MADRID",
+   "name": "Madrid",
+   "capital": "MAD",
+   "cities": [
+    "MAD"
+   ],
+   "controller": "REPUBLICAN"
+  },
+  {
+   "id": "TOLEDO",
+   "name": "Toledo",
+   "capital": "TOL",
+   "cities": [
+    "TOL",
+    "TAL"
+   ],
+   "controller": "REPUBLICAN"
+  },
+  {
+   "id": "GUADALAJARA",
+   "name": "Guadalajara",
+   "capital": "GUA",
+   "cities": [
+    "GUA"
+   ],
+   "controller": "REPUBLICAN"
+  },
+  {
+   "id": "CUENCA",
+   "name": "Cuenca",
+   "capital": "CUE",
+   "cities": [
+    "CUE"
+   ],
+   "controller": "REPUBLICAN"
+  },
+  {
+   "id": "CIUDAD_REAL",
+   "name": "Ciudad Real",
+   "capital": "CIU",
+   "cities": [
+    "CIU"
+   ],
+   "controller": "REPUBLICAN"
+  },
+  {
+   "id": "ALBACETE",
+   "name": "Albacete",
+   "capital": "ALB",
+   "cities": [
+    "ALB"
+   ],
+   "controller": "REPUBLICAN"
+  },
+  {
+   "id": "VALLADOLID",
+   "name": "Valladolid",
+   "capital": "VAL",
+   "cities": [
+    "VAL"
+   ],
+   "controller": "NATIONALIST"
+  },
+  {
+   "id": "BURGOS",
+   "name": "Burgos",
+   "capital": "BUR",
+   "cities": [
+    "BUR"
+   ],
+   "controller": "NATIONALIST"
+  },
+  {
+   "id": "SALAMANCA",
+   "name": "Salamanca",
+   "capital": "SAL",
+   "cities": [
+    "SAL"
+   ],
+   "controller": "NATIONALIST"
+  },
+  {
+   "id": "ZAMORA",
+   "name": "Zamora",
+   "capital": "ZAM",
+   "cities": [
+    "ZAM"
+   ],
+   "controller": "NATIONALIST"
+  },
+  {
+   "id": "LEON",
+   "name": "León",
+   "capital": "LEO",
+   "cities": [
+    "LEO"
+   ],
+   "controller": "NATIONALIST"
+  },
+  {
+   "id": "PALENCIA",
+   "name": "Palencia",
+   "capital": "PAL",
+   "cities": [
+    "PAL"
+   ],
+   "controller": "NATIONALIST"
+  },
+  {
+   "id": "AVILA",
+   "name": "Ávila",
+   "capital": "AVI",
+   "cities": [
+    "AVI"
+   ],
+   "controller": "NATIONALIST"
+  },
+  {
+   "id": "SEGOVIA",
+   "name": "Segovia",
+   "capital": "SEG",
+   "cities": [
+    "SEG"
+   ],
+   "controller": "NATIONALIST"
+  },
+  {
+   "id": "SORIA",
+   "name": "Soria",
+   "capital": "SOR",
+   "cities": [
+    "SOR"
+   ],
+   "controller": "NATIONALIST"
+  },
+  {
+   "id": "CORUNA",
+   "name": "A Coruña",
+   "capital": "COR",
+   "cities": [
+    "COR",
+    "FER"
+   ],
+   "controller": "NATIONALIST"
+  },
+  {
+   "id": "LUGO",
+   "name": "Lugo",
+   "capital": "LUG",
+   "cities": [
+    "LUG"
+   ],
+   "controller": "NATIONALIST"
+  },
+  {
+   "id": "OURENSE",
+   "name": "Ourense",
+   "capital": "OUR",
+   "cities": [
+    "OUR"
+   ],
+   "controller": "NATIONALIST"
+  },
+  {
+   "id": "PONTEVEDRA",
+   "name": "Pontevedra",
+   "capital": "PON",
+   "cities": [
+    "PON"
+   ],
+   "controller": "NATIONALIST"
+  },
+  {
+   "id": "ASTURIAS",
+   "name": "Asturias",
+   "capital": "OVI",
+   "cities": [
+    "OVI",
+    "GIJ"
+   ],
+   "controller": "REPUBLICAN"
+  },
+  {
+   "id": "SANTANDER",
+   "name": "Santander",
+   "capital": "SAN",
+   "cities": [
+    "SAN"
+   ],
+   "controller": "REPUBLICAN"
+  },
+  {
+   "id": "VIZCAYA",
+   "name": "Vizcaya",
+   "capital": "BIL",
+   "cities": [
+    "BIL"
+   ],
+   "controller": "REPUBLICAN"
+  },
+  {
+   "id": "GUIPUZCOA",
+   "name": "Guipúzcoa",
+   "capital": "SSB",
+   "cities": [
+    "SSB"
+   ],
+   "controller": "REPUBLICAN"
+  },
+  {
+   "id": "ALAVA",
+   "name": "Álava",
+   "capital": "VIT",
+   "cities": [
+    "VIT"
+   ],
+   "controller": "NATIONALIST"
+  },
+  {
+   "id": "NAVARRA",
+   "name": "Navarra",
+   "capital": "PAM",
+   "cities": [
+    "PAM"
+   ],
+   "controller": "NATIONALIST"
+  },
+  {
+   "id": "LOGRONO",
+   "name": "Logroño",
+   "capital": "LOG",
+   "cities": [
+    "LOG"
+   ],
+   "controller": "NATIONALIST"
+  },
+  {
+   "id": "ZARAGOZA",
+   "name": "Zaragoza",
+   "capital": "ZAR",
+   "cities": [
+    "ZAR"
+   ],
+   "controller": "NATIONALIST"
+  },
+  {
+   "id": "HUESCA",
+   "name": "Huesca",
+   "capital": "HUE",
+   "cities": [
+    "HUE"
+   ],
+   "controller": "NATIONALIST"
+  },
+  {
+   "id": "TERUEL",
+   "name": "Teruel",
+   "capital": "TER",
+   "cities": [
+    "TER"
+   ],
+   "controller": "NATIONALIST"
+  },
+  {
+   "id": "LLEIDA",
+   "name": "Lleida",
+   "capital": "LLE",
+   "cities": [
+    "LLE"
+   ],
+   "controller": "REPUBLICAN"
+  },
+  {
+   "id": "TARRAGONA",
+   "name": "Tarragona",
+   "capital": "TAR",
+   "cities": [
+    "TAR",
+    "TOR"
+   ],
+   "controller": "REPUBLICAN"
+  },
+  {
+   "id": "BARCELONA",
+   "name": "Barcelona",
+   "capital": "BCN",
+   "cities": [
+    "BCN"
+   ],
+   "controller": "REPUBLICAN"
+  },
+  {
+   "id": "GIRONA",
+   "name": "Girona",
+   "capital": "GIR",
+   "cities": [
+    "GIR"
+   ],
+   "controller": "REPUBLICAN"
+  },
+  {
+   "id": "CASTELLON",
+   "name": "Castellón",
+   "capital": "CAS",
+   "cities": [
+    "CAS"
+   ],
+   "controller": "REPUBLICAN"
+  },
+  {
+   "id": "VALENCIA",
+   "name": "Valencia",
+   "capital": "VLC",
+   "cities": [
+    "VLC"
+   ],
+   "controller": "REPUBLICAN"
+  },
+  {
+   "id": "ALICANTE",
+   "name": "Alicante",
+   "capital": "ALI",
+   "cities": [
+    "ALI"
+   ],
+   "controller": "REPUBLICAN"
+  },
+  {
+   "id": "MURCIA",
+   "name": "Murcia",
+   "capital": "MUR",
+   "cities": [
+    "MUR",
+    "CAR"
+   ],
+   "controller": "REPUBLICAN"
+  },
+  {
+   "id": "CACERES",
+   "name": "Cáceres",
+   "capital": "CAC",
+   "cities": [
+    "CAC"
+   ],
+   "controller": "NATIONALIST"
+  },
+  {
+   "id": "BADAJOZ",
+   "name": "Badajoz",
+   "capital": "BAD",
+   "cities": [
+    "BAD"
+   ],
+   "controller": "REPUBLICAN"
+  },
+  {
+   "id": "HUELVA",
+   "name": "Huelva",
+   "capital": "HUV",
+   "cities": [
+    "HUV"
+   ],
+   "controller": "REPUBLICAN"
+  },
+  {
+   "id": "SEVILLA",
+   "name": "Sevilla",
+   "capital": "SEV",
+   "cities": [
+    "SEV"
+   ],
+   "controller": "NATIONALIST"
+  },
+  {
+   "id": "CADIZ",
+   "name": "Cádiz",
+   "capital": "CAD",
+   "cities": [
+    "CAD",
+    "ALG"
+   ],
+   "controller": "NATIONALIST"
+  },
+  {
+   "id": "CORDOBA",
+   "name": "Córdoba",
+   "capital": "CDB",
+   "cities": [
+    "CDB"
+   ],
+   "controller": "NATIONALIST"
+  },
+  {
+   "id": "JAEN",
+   "name": "Jaén",
+   "capital": "JAE",
+   "cities": [
+    "JAE"
+   ],
+   "controller": "REPUBLICAN"
+  },
+  {
+   "id": "GRANADA",
+   "name": "Granada",
+   "capital": "GRA",
+   "cities": [
+    "GRA"
+   ],
+   "controller": "NATIONALIST"
+  },
+  {
+   "id": "MALAGA",
+   "name": "Málaga",
+   "capital": "MAL",
+   "cities": [
+    "MAL"
+   ],
+   "controller": "REPUBLICAN"
+  },
+  {
+   "id": "ALMERIA",
+   "name": "Almería",
+   "capital": "ALM",
+   "cities": [
+    "ALM"
+   ],
+   "controller": "REPUBLICAN"
+  },
+  {
+   "id": "MALLORCA",
+   "name": "Mallorca e Ibiza",
+   "capital": "PMA",
+   "cities": [
+    "PMA",
+    "IBI"
+   ],
+   "controller": "NATIONALIST"
+  },
+  {
+   "id": "MENORCA",
+   "name": "Menorca",
+   "capital": "MAH",
+   "cities": [
+    "MAH"
+   ],
+   "controller": "REPUBLICAN"
+  },
+  {
+   "id": "TENERIFE",
+   "name": "Santa Cruz de Tenerife",
+   "capital": "TEN",
+   "cities": [
+    "TEN"
+   ],
+   "controller": "NATIONALIST"
+  },
+  {
+   "id": "LAS_PALMAS",
+   "name": "Las Palmas",
+   "capital": "LPA",
+   "cities": [
+    "LPA"
+   ],
+   "controller": "NATIONALIST"
+  },
+  {
+   "id": "MARRUECOS",
+   "name": "Protectorado de Marruecos",
+   "capital": "CEU",
+   "cities": [
+    "CEU",
+    "MEL"
+   ],
+   "controller": "NATIONALIST"
+  }
+ ]
+}

@@ -1,0 +1,338 @@
+{
+ "unit_names": [
+  [
+   "Columna de Baleares",
+   "Columna de Balears"
+  ],
+  [
+   "de Cataluña",
+   "de Catalunya"
+  ],
+  [
+   "Transportes",
+   "Transports"
+  ],
+  [
+   "Transporte",
+   "Transport"
+  ],
+  [
+   "Bombarderos",
+   "Bombarders"
+  ],
+  [
+   "soviéticos",
+   "soviètics"
+  ],
+  [
+   "Ingenieros",
+   "Enginyers"
+  ],
+  [
+   "Zapadores",
+   "Sapadors"
+  ],
+  [
+   "Pontoneros",
+   "Pontoners"
+  ],
+  [
+   "Artillería pesada",
+   "Artilleria pesant"
+  ],
+  [
+   "Artillería",
+   "Artilleria"
+  ],
+  [
+   "Guarnición",
+   "Guarnició"
+  ],
+  [
+   "Milicias",
+   "Milícies"
+  ],
+  [
+   "Escuadrilla de El Prat",
+   "Esquadrilla del Prat"
+  ],
+  [
+   "Escuadrilla",
+   "Esquadrilla"
+  ],
+  [
+   "Cazas",
+   "Caces"
+  ],
+  [
+   "Cuerpo de Ejército",
+   "Cos d'Exèrcit"
+  ],
+  [
+   "División del Ejército Popular",
+   "Divisió de l'Exèrcit Popular"
+  ],
+  [
+   "Ejército de África",
+   "Exèrcit d'Àfrica"
+  ],
+  [
+   "Ejército del Ebro",
+   "Exèrcit de l'Ebre"
+  ],
+  [
+   "Ejército del Este",
+   "Exèrcit de l'Est"
+  ],
+  [
+   "Ejército",
+   "Exèrcit"
+  ],
+  [
+   "División Marroquí",
+   "Divisió Marroquina"
+  ],
+  [
+   "División Vasca",
+   "Divisió Basca"
+  ],
+  [
+   "División",
+   "Divisió"
+  ],
+  [
+   "Agrupación de Divisiones de Enlace",
+   "Agrupació de Divisions d'Enllaç"
+  ],
+  [
+   "Aviación hispano-alemana",
+   "Aviació hispanoalemanya"
+  ],
+  [
+   "Legión",
+   "Legió"
+  ],
+  [
+   "Cóndor",
+   "Còndor"
+  ],
+  [
+   "Blindados",
+   "Blindats"
+  ],
+  [
+   "Crucero ",
+   "Creuer "
+  ],
+  [
+   "Cruceros",
+   "Creuers"
+  ],
+  [
+   "Acorazado ",
+   "Cuirassat "
+  ],
+  [
+   "Destructores republicanos",
+   "Destructors republicans"
+  ],
+  [
+   "Destructores",
+   "Destructors"
+  ],
+  [
+   "destructores",
+   "destructors"
+  ],
+  [
+   "Flotilla del Estrecho",
+   "Flotilla de l'Estret"
+  ],
+  [
+   "Submarinos",
+   "Submarins"
+  ],
+  [
+   "Flechas Azules",
+   "Fletxes Blaves"
+  ],
+  [
+   "Regulares",
+   "Regulars"
+  ],
+  [
+   "Voluntarios Italianos",
+   "Voluntaris Italians"
+  ],
+  [
+   "Últimas reservas",
+   "Últimes reserves"
+  ],
+  [
+   "Últimos refuerzos soviéticos",
+   "Últims reforços soviètics"
+  ],
+  [
+   "de A",
+   "d'A"
+  ],
+  [
+   "de E",
+   "d'E"
+  ],
+  [
+   "de O",
+   "d'O"
+  ],
+  [
+   "de U",
+   "d'U"
+  ],
+  [
+   "de Á",
+   "d'À"
+  ],
+  [
+   "de É",
+   "d'É"
+  ],
+  [
+   "de Ú",
+   "d'Ú"
+  ]
+ ],
+ "short_names": [
+  [
+   "Destructors republicans",
+   "Destructors"
+  ],
+  [
+   "Cos d'Exèrcit del ",
+   "C.E. "
+  ],
+  [
+   "Cos d'Exèrcit de ",
+   "C.E. "
+  ],
+  [
+   "Cos d'Exèrcit d'",
+   "C.E. "
+  ],
+  [
+   " Cos d'Exèrcit",
+   " C.E."
+  ],
+  [
+   "Divisió de l'Exèrcit Popular",
+   "Div. EP"
+  ],
+  [
+   "Agrupació de Divisions d'Enllaç",
+   "Agr. Enllaç"
+  ],
+  [
+   "Flotilla de destructors",
+   "Destructors"
+  ],
+  [
+   "Últims reforços soviètics",
+   "Ref. soviètics"
+  ],
+  [
+   "Aviació hispanoalemanya",
+   "Hispanoalemanya"
+  ],
+  [
+   "Voluntaris Italians",
+   "Volunt. italians"
+  ],
+  [
+   "Brigada Internacional",
+   "BI"
+  ],
+  [
+   "Brigada de Navarra",
+   "Br. Navarra"
+  ],
+  [
+   "Últimes reserves ",
+   "Res. "
+  ],
+  [
+   "Exèrcit de l'",
+   ""
+  ],
+  [
+   "Exèrcit del ",
+   ""
+  ],
+  [
+   "Exèrcit d'",
+   ""
+  ],
+  [
+   "Exèrcit de ",
+   ""
+  ],
+  [
+   "Guarnició d'",
+   ""
+  ],
+  [
+   "Guarnició de ",
+   ""
+  ],
+  [
+   "Esquadrilla del ",
+   ""
+  ],
+  [
+   "Esquadrilla d'",
+   ""
+  ],
+  [
+   "Esquadrilla de ",
+   ""
+  ],
+  [
+   "Cuirassat ",
+   ""
+  ],
+  [
+   "Creuer ",
+   ""
+  ],
+  [
+   "Almirante ",
+   "Alm. "
+  ],
+  [
+   "Flotilla de l'",
+   ""
+  ],
+  [
+   "Brigada Blindada ",
+   ""
+  ],
+  [
+   "Blindats ",
+   ""
+  ],
+  [
+   "Caces ",
+   ""
+  ],
+  [
+   "Divisió ",
+   "Div. "
+  ],
+  [
+   "Columna d'",
+   "Col. "
+  ],
+  [
+   "Columna de ",
+   "Col. "
+  ]
+ ]
+}

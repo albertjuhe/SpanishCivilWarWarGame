@@ -1,0 +1,686 @@
+b20df25abd Easy
+960b44c579 Normal
+6554e96b71 Hard
+ee84ea0426 You play: Republic
+af35de4842 You play: Nationalists
+828926af5f Column 2-4 · 3 PP
+5fd63465dc Garrison 2-3 · 2 PP
+e00e64923e Rebuild loss
+1906b868f2 Fortification · 3 PP
+a29ac065e9 Menu
+55c9901cb2 [b]Provisional reference.[/b] The counters listed for each two-month period enter play. Events applied: airlift, roads (turn 4), Bilbao (−3 PP, turn 6), fall of the North (+2 PP, turn 8), breakthrough to the Mediterranean, final Soviet aid (turn 13), withdrawal of volunteers (turn 14) and fall of Catalonia (turn 16).
+e8c4d50bd3 [b]Events so far:[/b] 
+2bd923a95c   (current)
+899384c03e [b]%s[/b]\nNationalists: %s\nRepublic: %s
+53217e62e1 \nEvent: 
+d4954b94c6 \nIn play: 
+d5970f0ad8 How to read the counters
+92eb39a140 Close
+698e476ac1 Army (box with a cross)
+3ff3494094 Top: unit name.
+5319bd5b68 First number (4): combat strength, for attack and defence.
+e442e92a36 Second number (4): movement, in hexes per turn (mountains cost 2).
+cdd863a654 Armour: box with an oval. Same rules as armies.
+27116c52a7 Garrison (box with a dot)
+e5a61f9bbc 2-3: strength 2 and movement 3.
+7a7483794f Cannot enter mountains or make strategic marches.
+c4ca2012fc Orange «½» corner: out of supply; fights at half strength.
+b783a8a5ca Air force (aircraft in the background)
+bdefab6cc5 Left (3): strength added to a battle or an air duel.
+d237a35a1f Right (7): range, in hexes from its base.
+74f9d093ab Single-engine fighter or twin-engine bomber.
+c5b2795f59 «R»: in reserve; does not support your attacks, but does defend.
+90d4812397 Fleet (ship in profile)
+3a6a914f91 Number (4): strength in naval combat and shore bombardment.
+34a9ed63a3 Each turn it moves as many hexes as the NAC die shows.
+5bd849d34d «+1»: embarked troops (2 at most).
+a4fe73738a Colours and marks
+7338897e8f Popular Army
+bbd3810d11 Int. Brigades
+228cdfa8e5 Soviets
+344c91afa0 Nationalist Army
+8ba2d3ed9c Africa
+f25c9a89d5 Italian CTV
+d92a4f8773 Condor Legion
+79ce83303e Red border: Republic · Yellow border: Nationalists. The fill shows the contingent.
+3525f717c9 Black circle with a number: counters stacked in the hex (the strongest is shown; tap it to pick another).
+d5b87c0009 «+Av» / «+Fl»: aircraft or ships in the same hex. Zoom in to see drawings and names.
+5ca82bd8ac Bilbao falls
+0fd8dbf582 The Northern Front falls
+3fb6ba7ad9 Breakthrough to the Mediterranean
+d17bd0591c Catalonia falls
+bf47f86535 %s (turn %d)
+24b7e71852 none yet.
+c760c207de EVENT: 
+7c6642b255 Your turn. Recruiting opens in the second two-month period.
+2f1d2dfcc1  Airlift: select an army in Ceuta and tap Sevilla or Cádiz.
+a52909071c Choose what to recruit and tap one of your cities with no enemies next to it.
+69e6d3a402 Arriving: 
+944d1664dc   ·  Roads open: +2 MP along a road and strategic march of 10 through your own territory.
+34780c25c0   ·  1 unit out of supply (half strength).
+4c148b7c41   ·  %d units out of supply (half strength).
+323ba7fe56 Go to movement
+dcce3c3f24 Embark
+2a13c53812 Activate aircraft
+7e752770d0 Reserve aircraft
+d38d538eff stays in reserve: it will not support your attacks, but it will defend
+4431ce80bc supports your attacks again
+5734892a46 %s embarks on %s. Move the ship and tap the purple coast to land.
+362c0571f8 %s embarks on %s. There is room left: press Embark again to load %s.
+8b5028c387 Tap one of your counters and then a highlighted destination. Fleet: NAC die = %d.
+217725f1c4 Go to combat
+9908c80ef5 Tap one of your counters and then an adjacent enemy marked in red. Each target shows the odds and the air support (yours vs. the enemy's).
+e7b929e818 End turn
+4439045038 The %s side is playing…
+4f1df0bdfe %s reinforcements: 
+d634a42dc8 none
+cf7f91d5c2   ·  1 unit out of supply.
+42fd7e50a3   ·  %d units out of supply.
+76abf9c2a9 lands in %s
+ca2699083d aborts the flight to %s
+af3089e668 is shot down on the way to %s
+a0313f2243 Airlift: %s %s.
+12074c449c %s fleet: 
+4d02d764d5 %s move: %s.
+64f6e09854 %s attack at %s
+9b78fce7f2 %s attack at %s: die %d · %s
+a1c93abbf7 Naval combat at %s
+d53e3fa05d Naval combat at %s: die %d · %s
+62faff4bc0 %s landing at %s
+35e18b2b00 %s amphibious landing at %s: die %d · %s
+d10444f7cd waters off
+f9a0fd6b80 near
+cacd8a0c26 Draw.
+12cc3756a1 Republican victory by annihilation.
+0573388794 Nationalist victory by annihilation.
+5f245953d6 Republican victory by 10:1 superiority.
+1595320b44 Nationalist victory by 10:1 superiority.
+771ea690fc Draw: %d points (cities + provinces) per side.
+eb03a71ae0 Republican victory on cities and provinces (%d to %d).
+6a16599820 Nationalist victory on cities and provinces (%d to %d).
+c5bac33393 Fortification built in %s (−1 column when attacked).
+5c1168c553 Not possible: you need one of your units in the hex, %d PP and no more than %d fortifications.
+2c4bc2b563 %s deployed in %s.
+376c626f87 Not possible: not enough PP, the city is full, in an enemy ZOC or was taken this turn.
+74b612b5eb aborts the flight to %s (die 2)
+8dd5cc7dbc is shot down on the way to %s (die 5)
+ba3722db6b cannot fly to %s
+7be3eeea24 %s advances to %s.
+02e1953d62 Cannot advance.
+7e200b6651 %s rebases to %s.
+c926c7a49c the interceptor sinks
+27b02ca202 the interceptor withdraws
+96d0e19ec3 both lose ships
+9387b26079 the convoy turns back
+1c1d5ea018 the convoy sinks with its troops
+e5fad974e2 the convoy passes unharmed
+ca548071b0 Intercepted! Die %d: %s.
+13dee951cb Stopped next to the enemy fleet.
+2de497a191 Sailing done.
+00feeb3bb5 %s lands in %s.
+228b8a1742 Stopped by an enemy ZOC.
+72034013a0 Move done.
+be5428bcf8 Strategic march: the unit cannot attack this turn.
+f07f03f9e7 Attack
+76f500c682 Naval combat
+f6f8e0dee1 Amphibious landing
+ff04b0605b %s at %s
+021d090cd0 That attack is not possible: it must be adjacent and use counters that have not attacked.
+c369f17831 %s at %s: die %d · %s
+cc8c8dbaf8   ·  Tap the freed hex to advance (tap the origin first to choose the counter).
+8a82b23ff0 %s · %s · %d PP%s
+affbc7f573 Republic
+7a51896e64 Nationalist
+468d7d7473  · port
+5ce955ebd7 Province of %s (%s)
+6cedb5b8d7 Fortified (%s, −1 column)
+9a703dd45e  (isolated: strength %d)
+5e9d21563d  [on board: %s %s]
+7c536de892  (range %d%s)
+517b525ac1 , already acted
+a8e9ce9e71 Empty hex.
+97220aa2ce Av %d%s
+2dca800c82 Fl %d
+7fd58b0112 Attacker eliminated
+010741a2a9 Attacker retreats
+43618e2fd5 Exchange
+968fcf05ff Defender retreats
+9f8dcb2faf Defender eliminated
+d36ab02e53 No effect
+943c96c56e  (below 1:3)
+c4b9b1150d  (above 6:1)
+029a5c4974 Die %d · %s%s
+7c28840263 Rolling the die…
+b1df567469 Range %d · supports battles inside this area
+de2f8789cb The Spanish Civil War (1936)
+87827cff44 Reinforcements
+aa4109511a Movement
+3bb2d80a0a Combat
+7434b37278 Enemy turn
+0475def81f End
+7b5491677d Turn %d/%d · %s · %s · PP %d · Cities R%d N%d · Prov. R%d N%d
+8c1c4f831c %s %s · %d MP  |  %s
+bc3adcf31b Zoom: wheel, pinch or +/− · 0: fit · Pan: drag or arrows · Space: speed up the AI · F: full screen
+36dd86cda7 Next ▸
+204c35a4e0 Play the full game
+ae63dc2d63 Hint
+17965461c2 Retry
+9151c0eb84 Quit
+1f30bc9e1f Next challenge ▸
+75d4f54dbe Challenge over.
+3f50a6019f Tutorial over.
+874df7e75f Republican turn…
+4e5b32948e Republican move: %s.
+554abf7888 Republican attack at %s
+e8edb42265 Republican attack at %s: die %d · %s
+d167c4dce9 THE SPANISH CIVIL WAR
+c7a3c8f1bf Hex strategy game inspired by the NAC wargame (1984)
+4550f7059c Tutorials: learn by playing, step by step
+bac45936f0 Challenges
+8dc8a9a501 %d short missions · %d completed
+33f0a627a6 Full 17-turn campaign against the computer
+a26ac1f38c Settings · Language:
+7174b1d173 Bilbao falls: the Republic permanently loses %d PP per turn%s.
+3054ed614f  from turn %d
+14becc846e The Northern Front falls: the Nationalists gain +%d PP per turn from heavy industry%s.
+60f4a94a0d Breakthrough to the Mediterranean: the Nationalists cut Republican territory between Barcelona and Valencia. Catalonia is cut off by land from the Centre-South and depends on its ports.
+10a1f4a3e6 Barcelona falls: the %d Republican counters still in Catalonia are removed.
+90246447cd air duel %s, 
+e870ddb083 air force +%d / +%d
+a718e1015b fortification in 
+b8040cd54b %s embarks on %s
+4da6b2d3c6 %s intercepted: %s
+68b0e7a33f %s lands in %s
+604589a49c Campaign
+5d5ddb4cd0 %s tutorial · step %d of %d · turn %d
+70093db865 no city
+9bca4c0859 Tutorial complete!
+efd3dd09ca End of the tutorial
+eb8a9224af The 4 turns ran out without taking [b]%s[/b]. Never mind: what matters is that you now know every action.\n\n
+ee23c4f89c  and 
+1d6cc670d7 You can repeat the tutorial from the menu, try the economy and combat ones or start a full game.
+c605643dd2 First select %s (tap its hex, several times if there is a stack).
+1d36b37bd4 Read the tutorial panel and press «Next».
+7e6f6e42ae In this step tap only the hexes marked with the white ring.
+983958db99 Challenges
+6c5788943d Challenge %d of %d · turn %d of %d
+2bca211c04 Conquer [b]%s[/b]
+2f46976dfb Keep [b]%s[/b]
+1220e34655 Take [b]%s[/b] to the marked hex
+21a5827b4b Occupy the marked hex with any land counter
+b5cffe1bad Eliminate %s
+bc697ffdf1 Cut off the supply of [b]%s[/b] (checked at the start of the enemy turn)
+18c256f839 Collect [b]%d PP[/b] or more at the start of the next turn
+413909315f Keep [b]%s[/b] after the enemy turn
+fce3ae12b0 You have 1 turn.
+4466c68642 You have %d turns.
+ca888fd699 Hint:
+6f1e08bf6c Press [b]Next challenge[/b] to continue.
+5126630d59 You have beaten all %d challenges! You are ready for the full campaign.
+a013b325f0 Challenge complete!
+0417d8e608 [b]%s[/b] achieved.
+d2392b9710 Challenge failed
+628dc6b956 You ran out of turns.\n\n[color=#f0c419]Hint:[/color] %s\n\nPress [b]Retry[/b] to try again.
+94ea81e036 Challenge %d · %s
+758d8b1cbf Combat
+3c2f72b2a8 Combat tutorial complete!
+1939b43530 Huelva and Málaga are yours. 
+37a1d5937b End of the combat tutorial
+64e3b104fc The turns ran out without taking [b]%s[/b]. 
+b423b38bbe The [b]Jaén Column[/b] (4) attacked your Córdoba garrison (2): 2:1 on paper. But the city (−1), your fortification (−1) and the river it was crossing (−1) pushed it down to the worst column, [b]1:3[/b]: only AR or AE can come up.\n\n%s
+0c2f1e2ef2 It rolled [b]AE[/b]: the attacker is eliminated.
+f4f9949ab4 It rolled [b]AR[/b]: the attacker retreats 2 hexes (or dies if it cannot).
+391e73bc11 You now know all about combat. 
+fab662e5f4 [b]Goal:[/b] take [b]%s[/b] before the end of turn %d.\n\n
+ec12e847b5 Huelva and Málaga are already yours. End the turn whenever you like.\n\n
+8cdb383715 Hints: bring counters together to form stacks, check each target's label and look for 3:1 or better. Avoid the low columns: at 1:1 or less you risk AR (retreat) or AE (losing the stack).
+802b8386da Economy
+d5e513d1d2 You started collecting [b]%d PP[/b] per turn and now collect [b]%d[/b]; the Republic has gone from %d to [b]%d[/b].
+7fd11d34ad Remember: you collect for the cities you held at the start of the turn that are in supply, PP accumulate, and cutting enemy supply takes away production and strength. From the menu you can try the combat tutorial or play the campaign.
+f4b0a65272 Economy tutorial complete!
+95c49a8711 End of the economy tutorial
+f00daa98e3 At the top, in the status bar, you see [b]PP %d[/b]. At the start of each turn you collect your cities' production:\n\n[b]%s = %d PP[/b]\n\nEach city's number is its production: Sevilla 3, Cádiz 2, Algeciras 0…
+a02f0a1472 The Republic collected only [b]%d PP[/b] (%d before): it lost Huelva and Jaén is isolated.\n\nYou collected [b]%d PP[/b]: %s. Since you spent nothing, you have [b]%d PP[/b]: points accumulate.\n\nAlso, the Málaga Column destroyed your [b]Antequera Militia[/b]. You will be able to rebuild it.
+7a065e3269 You have [b]%d PP[/b] left. Whatever you do not spend carries over to the next turn: sometimes it pays to save for a strong army or to rebuild a fallen one.\n\nNew troops come from a limited pool: in this tutorial, 2 columns and 2 garrisons.
+8a14b97ffd This turn you collect [b]%d PP[/b]: %s.\n\nHuelva and Jaén add production for you and the Republic collected only [b]%d PP[/b]. You have [b]%d PP[/b] to spend.
+ce4b051f56 Republican
+728eaf516a Republican
+c72c9adf1a Nationalist
+41e628591e All the basics:\nmove, attack,\naircraft and fleet
+a37cdc4c3a Economy
+e601576ca7 PP: collect,\nrecruit, rebuild\nand cut supply
+8a2d15b1ac Odds, terrain,\nstacks, aircraft\nand results
+8b3c977323 Strategic march
+2264a86d4f Airlift
+407347913e The stack
+d7814e95c2 Keeping dry
+f3906d185f City, mountain, river and fortification lower the odds one column each. Choose carefully where you attack from.
+8f58c119c2 Air support
+42f0201332 Holding Jaén
+162014d4d1 Defending well means adding strength in the hex and using the terrain: city, river and fortification.
+45e301a044 Encircle and assault
+5f67d80b35 First isolate, then attack: the defender loses half its strength and you gain a column.
+f7621c2519 Two fronts, one fortification
+778833545d With scarce resources, reinforce where you can move troops and fortify where you cannot.
+3dc383ee8a Escort
+0e1f5f9fbc First win the sea, then land. An intercepted convoy can sink with its troops.
+f348c56fdb Málaga and Almería
+dcd4af4b1d Málaga: Africa I and the Tabor next to the city, the cruiser at sea and the Condor Legion. Almería: the Granada Column and the Bandera west of the city and the destroyers in the sea beside it.
+7a4ebbb178 Two offensives at once force you to share out the aircraft and the fleet carefully.
+ab82e944ab The Southern campaign
+7cc25c85fe Recruit in Sevilla for Huelva. Encircle Jaén with the Córdoba stack to the west and the Granada Column to the east, and attack it the next turn. Málaga needs the cruiser and aircraft, and Almería, the destroyers. Always leave a counter in Granada.
+46075f085d Jul–Aug 1936
+9c61f41e5c Initial deployment. Strait airlift and Republican naval blockade.
+ea7d69b741 Initial forces.
+64254d998c Sep–Oct 1936
+2f67266bc8 The Strait airlift remains active.
+4d28dbd3c5 Cruiser Canarias (A Coruña / El Ferrol); Italian Volunteers (Cádiz or Sevilla).
+95a4cc983e XI and XII International Brigades (Alicante and Cartagena); T-26 and Chato Fighters (Valencia or Cartagena).
+017b62e05d Nov–Dec 1936
+be86834305 The airlift ends; crossing now requires naval transport.
+b5575bf5cc Condor Legion (Sevilla or Cádiz); Frecce Nere (Cádiz).
+85736a0431 XIII, XIV and XV International Brigades (Valencia and Alicante); 1st and 2nd Popular Army Divisions (Madrid and Barcelona).
+43844a536b Jan–Feb 1937
+9c74658880 Road bonus (+2 MP); strategic march of up to 10 hexes through friendly territory.
+2568e07ef3 Littorio Division (Cádiz); Blue Arrows (Sevilla).
+ded2424112 BT-5 Armour (Cartagena); Mosca Squadron (Valencia).
+736e6f5cc0 Mar–Apr 1937
+61730027a3 Cruiser Baleares (A Coruña / El Ferrol); III Navarre Brigade (Pamplona or Burgos).
+5c4c4e7f70 Basque Division (Bilbao); Santander Division (Santander).
+03b23b602d May–Jun 1937
+d66f4aa976 The fall of Bilbao takes 3 production points permanently from the Republic.
+a0dd9ba7e5 Condor Legion II (Burgos or Vitoria); Castilla Army Corps (Valladolid).
+57e2e048e4 V Army Corps (Madrid); Asturian Division (Gijón).
+4c7c739bde Jul–Aug 1937
+691c5d3ee2 Galicia Army Corps (León or A Coruña) and Navarra Army Corps (Burgos).
+7716d5377d XVIII Army Corps (Madrid); XII Army Corps (Zaragoza or Barcelona).
+221373addc Sep–Oct 1937
+5b310d6124 If the Nationalists control Bilbao, Santander and Gijón, they gain +2 PP and free up troops from the north.
+96d4ef391e Moroccan Division (Oviedo or Burgos).
+7a686cf790 Army of Manoeuvre (Valencia).
+d77d6d82c3 Nov–Dec 1937
+bf943647b1 Winter with no terrain changes.
+66d5090c84 Aragón Army Corps (Zaragoza).
+0b25017195 XXII Army Corps (Valencia or Teruel).
+3a3af4469c Jan–Feb 1938
+5228e73d8a Spanish-German Air Reinforcements (Zaragoza).
+36f641cc71 Army of the East (Barcelona or Lleida).
+80e6d03e3c Mar–Apr 1938
+4b98203ca6 A Nationalist advance to the coast between Tarragona and Castellón cuts Catalonia off from the Centre-South by land.
+5b16e99da1 Divisions Group (Zaragoza).
+b8f041f935 Army of the Levant (Valencia).
+866be8c455 May–Jun 1938
+306524d085 Maestrazgo Army Corps (Teruel or Zaragoza).
+86b7d8f53c Army of the Ebro, the "Baby Bottle" Draft (Barcelona or Tarragona).
+68a0abe3e9 Jul–Aug 1938
+11b10b7d0b The last Soviet shipment requires the Republic to control Catalan ports.
+6a4ea617b4 Ordinary replacements.
+af968f3ce8 Final Soviet Reinforcements (Barcelona), if the condition is met.
+69d94c87eb Sep–Oct 1938
+b99412af98 Withdrawal of the International Brigades and reduction of the Italian CTV by one unit.
+296a221e9a Nov–Dec 1938
+c8e16117ad Urgel Army Corps (Lleida or Huesca).
+287cccdd72 Catalonia Defence Garrisons (Barcelona and Girona).
+12bede6f38 Jan–Feb 1939
+2df8da2b0f If Barcelona/Catalonia falls, the Republican units left in the region are removed.
+f132e2c476 Last Centre-South Reserves (Madrid and Valencia).
+a987ba1317 Mar–Apr 1939
+b6ca440816 End of the campaign. Total victory by elimination or 10:1 superiority. Otherwise, cities and provinces are counted at the end of the Republican turn.
+34054e6dfc No external historical reinforcements.
+d5763763a5 Counters
+b0743a1c9d Calendar
+66e114d044 Fit
+d40c98980d Restart
+582480bcc5 Zoom in
+b8be6cf04b Zoom out
+5214fb41e8 Campaign calendar
+6ff9d1b7c4 Welcome to the tutorial
+073716e09b The board
+c8938cc8ee The counters
+cee7b275a8 This is the [b]Sevilla Column[/b]. The box with a cross is infantry.\n\n[b]4-4[/b]: the first number is the combat [b]strength[/b] and the second, the [b]movement points[/b] (MP).\n\nThe [b]Counters[/b] button at the top explains every symbol.
+90ee644337 The phases of the turn
+d68ac23cb6 Each turn has three phases: [b]Reinforcements[/b] (troops arrive and you recruit), [b]Movement[/b] and [b]Combat[/b]. On the first turn there is no recruiting yet.\n\n[b]Do this:[/b] press [b]Go to movement[/b], at the bottom right.
+6a6ed45697 Moving a counter
+05a6441b80 Tap the [b]Sevilla Column[/b]. The green hexes are the ones it reaches with its 4 MP: each hex costs 1 MP and mountains, 2.\n\n[b]Do this:[/b] move it to the marked hex next to Huelva.
+63f0c8d81a Zone of control
+281d767c3d The 6 hexes around an enemy unit are its [b]zone of control[/b] (ZOC). A counter stops when it enters one: that is why some hexes were orange. A river without a bridge blocks the ZOC: an enemy on the other bank does not stop you.\n\nYour column is now right next to the [b]Huelva Militia[/b] and can attack them in the combat phase.
+319275d7bb On turns 1 and 2 the Nationalists can fly up to 2 armies from Ceuta to Sevilla or Cádiz.\n\n[b]Do this:[/b] tap Ceuta to select the [b]Army of Africa I[/b]. In a stack, each tap picks the next counter. Then tap [b]Sevilla[/b], marked in purple.
+b3d73d08fa Aircraft: rebasing
+2e2259e29f The [b]Tablada Squadron[/b] is in Cádiz. When you select it you will see its [b]range[/b] (6 hexes, with a dashed border): it automatically supports the battles inside that area.\n\nIn the Movement phase it can rebase once per turn to one of your cities with an airfield or worth 2 PP or more.\n\n[b]Do this:[/b] tap it and take it to [b]Sevilla[/b].
+9b05124d43 The [b]Strait Flotilla[/b] is in Ceuta and can carry 2 armies. To embark, the counter must be in port with the ship and must not have moved.\n\n[b]Do this:[/b] tap Ceuta until you select the [b]Army of Africa II[/b] and press [b]Embark[/b], at the bottom. Repeat with [b]Africa III[/b].
+a5c4921a96 Sailing
+69c7b9fb1d At the start of Movement the NAC die is rolled for your fleet: it is the number of hexes your ships can sail. This turn you rolled a [b]5[/b] (it is set up in the tutorial).\n\nThe blue hexes are the reachable ones. A ship stops when it arrives next to an enemy fleet and, if it carries troops, it can be intercepted.\n\n[b]Do this:[/b] select the flotilla in Ceuta and take it to the marked hex off [b]Málaga[/b].
+99a1e2a438 War fleet
+f84b03f8eb The [b]Cruiser Almirante Cervera[/b] is in Algeciras. Off Málaga the [b]Republican Destroyers[/b] are waiting.\n\n[b]Do this:[/b] bring the cruiser to the marked hex so you can attack them in the combat phase.
+c414215038 To the combat phase
+d65669e7e9 You have moved everything you needed.\n\n[b]Do this:[/b] press [b]Go to combat[/b].
+1bc33ad5ec Attack
+c139e29068 Tap the [b]Sevilla Column[/b]: the enemies it can attack are marked in red, with a label showing the [b]odds[/b] (your strength against theirs, already adjusted for terrain) and the [b]air support[/b]. Your squadron is in range and adds +2.\n\nCities, mountains, rivers and fortifications lower the odds one column.\n\n[b]Do this:[/b] attack [b]Huelva[/b].
+37a8e01450 The die and the table
+564ee35182 The [b]NAC die[/b] is rolled (faces 2, 3, 3, 4, 4 and 5: there is no 1 and no 6) and crossed with the odds column.\n\n[b]DE[/b]: the defender is eliminated · [b]DR[/b]: it retreats 2 hexes · [b]EX[/b]: exchange · [b]NE[/b]: no effect · [b]AR[/b]/[b]AE[/b]: the attacker retreats or is eliminated.\n\nWith odds as good as these, you always win.
+5db1afe0d4 Advancing after combat
+d25918d1e2 The hex is now empty and marked in green. If you advance, you occupy the city and it becomes yours.\n\n[b]Do this:[/b] tap [b]Huelva[/b] to advance.
+153dafe267 The flotilla carries two armies off Málaga. A ship with troops can attack the adjacent coast: that is an [b]amphibious landing[/b] (−1 column). Ships next to the attacked hex add their strength: that is [b]shore bombardment[/b].\n\nYour squadron has already acted: each aircraft supports only one combat per turn.\n\n[b]Do this:[/b] tap the flotilla and attack [b]Málaga[/b].
+e0a6a41002 Ships fight each other with the same table. With DR or AR, the loser returns to its nearest port.\n\n[b]Do this:[/b] tap the cruiser and attack the [b]Republican Destroyers[/b].
+474ec2a58c Air reserve
+e07f8aba9f In the combat phase you can select an aircraft and press [b]Reserve aircraft[/b]: it will not support your attacks, but it is kept to defend you when you are attacked. It is useful when you expect a counterattack.
+cafae0be1d Ending the turn
+589c5f3301 [b]Do this:[/b] press [b]End turn[/b]. Then the opponent plays: its moves are animated and the arrows stay drawn until your movement phase.
+d36cf5c60f The opponent's turn
+b21accf312 The Republican [b]Jaén Column[/b] has moved closer to Córdoba. It will attack you on its next turn.\n\nYour second turn begins. You have collected [b]production points[/b] (PP) for your supplied cities: you can see them at the top.
+df07c3cf07 Recruiting
+ab645ef0ec From turn 2 you can spend PP on new troops. In the drop-down at the bottom the [b]Column 2-4 · 3 PP[/b] is already selected.\n\n[b]Do this:[/b] tap [b]Sevilla[/b] to recruit it there.
+a10e56ca0b Fortifying
+905b3b70ce A [b]fortification[/b] lowers the odds one column for whoever attacks that hex. It costs 3 PP and needs one of your counters in the hex.\n\n[b]Fortification · 3 PP[/b] is already selected in the drop-down.\n\n[b]Do this:[/b] tap [b]Córdoba[/b], where your garrison is.
+fd2e0bcf46 To the movement phase
+b77c9dec10 [b]Do this:[/b] press [b]Go to movement[/b].
+37f4a491e5 An army that starts far from the enemy can make a [b]strategic march[/b]: up to 7 hexes (the yellow ones), but that counter cannot attack this turn.\n\n[b]Do this:[/b] select the [b]Army of Africa I[/b] in Sevilla and take it to the marked hex next to Córdoba.
+11671f4ad8 Awaiting the attack
+765d038b58 The defence
+c4fb44b23e The Jaén Column has attacked Córdoba. The city (−1 column), the fortification (−1) and your defending squadron (+2) have left its attack in the worst column. See the result on the attack label.\n\nAlso, the [b]Jaén Militia[/b] (1-3) have arrived to defend the city.\n\nYour aircraft defend in every combat within their range, unless they have already acted on their turn.
+2122aed7d7 Supply
+276bf3adf1 Your units need a route over your own land, with no enemies or zones of control, to a 2 PP city or one of your ports. If they are isolated they get an orange [b]½[/b] corner: they fight at half strength and their cities do not produce.\n\nCutting the enemy's roads is as useful as attacking it.
+26fc4c6c5f Now it's your turn
+388e19201f Economy tutorial
+6b73a3129b [b]Production points[/b] (PP) are the money of war: with them you recruit, rebuild and fortify.\n\nIn this tutorial only the cities of Andalusia and the Strait count. You play the [b]Nationalist[/b] side.\n\n[b]Goal:[/b] in 2 turns, collect more PP than now and leave the Republic with less.
+bfb39ffc7e The PP counter
+240137a9c7 Check a city
+eb0df8c13b Tapping any city shows its production and its owner in the bottom bar.\n\n[b]Do this:[/b] tap [b]Huelva[/b], the marked Republican city.
+901c84671b Who collects
+8be0cf8cea Huelva gives [b]1 PP[/b] and is empty. To collect from a city you need two things:\n\n1. To hold it [b]at the start of the turn[/b].\n2. That it is [b]in supply[/b]: linked through your own territory, with no enemies or zones of control, to a city of 2 PP or more or to one of your ports.\n\nOn turn 1 nothing is spent yet: PP are saved and accumulate.
+415eff6179 Conquering production
+04eb65835f An empty enemy city is taken just by entering it.\n\n[b]Do this:[/b] select the [b]Sevilla Column[/b] and take it to [b]Huelva[/b].
+5df17b927d A freshly taken city
+12c6e0fa85 Huelva is now yours, but [b]nobody collects it this turn[/b]: you did not hold it at the start of the turn and the Republic no longer keeps it in supply.\n\nFrom next turn it will give you 1 PP. You also cannot recruit in a city on the same turn it is taken.
+2f8a5f1b27 Cutting supply (1)
+f21aeace93 [b]Jaén[/b] is Republican. Its garrison is supplied along the roads linking it to the rest of the Republic. Hexes in your counters' zone of control cannot be used as a path by the enemy.\n\n[b]Do this:[/b] take the [b]Córdoba Column[/b] to the marked hex west of Jaén.
+f92f3a6f19 Cutting supply (2)
+dfb3e633b9 The east side still has to be closed.\n\n[b]Do this:[/b] take the [b]Granada Column[/b] to the marked hex east of Jaén. Go through the mountains, which cost 2 MP.
+ebfb0a9e68 Encirclement closed
+de3334eea1 All of Jaén's exits are now in your zone of control. When the Republic works out its supply, [b]Jaén will produce nothing for it[/b] and its militia will be [b]isolated[/b]: they will fight at half strength (orange ½ corner).\n\nCareful: the same happens to you if the enemy surrounds your cities.
+d26a06df05 There is no need to attack this turn.\n\n[b]Do this:[/b] press [b]Go to combat[/b] and then [b]End turn[/b].
+6866fd5d8d What each side collected
+e7a993daab Recruiting a column
+d02cf1a28e From turn 2 you spend in the [b]Reinforcements[/b] phase. The drop-down at the bottom shows what you buy: [b]Column 2-4 · 3 PP[/b] is already selected.\n\nYou recruit in one of your cities held since the start of the turn, with no enemies next to it and fewer than 3 counters.\n\n[b]Do this:[/b] tap [b]Sevilla[/b].
+31ab94448a Recruiting in the conquered city
+45be2b0d9a Huelva was already yours at the start of this turn, so you can now recruit there. [b]Garrison 2-3 · 2 PP[/b] is already selected: cheaper and defensive (it cannot enter mountains).\n\n[b]Do this:[/b] tap [b]Huelva[/b].
+bb4116266e Rebuilding a loss
+0959ae1304 Eliminated counters can be rebuilt from the following turn by paying what they are worth: garrison 2 PP, column 3 PP and army of strength 4 or more, 5 PP.\n\n[b]Rebuild loss[/b] is already selected.\n\n[b]Do this:[/b] tap [b]Sevilla[/b] to get back the Antequera Militia.
+c96dd27e5b A [b]fortification[/b] costs 3 PP, needs one of your counters in the hex and lowers the odds one column for whoever attacks it. Each side can build 2 at most.\n\n[b]Fortification · 3 PP[/b] is already selected.\n\n[b]Do this:[/b] tap [b]Córdoba[/b], where your garrison is.
+0d6ad3bafc Saving is strategy too
+9b5a16009b Now you are going to collect Jaén.\n\n[b]Do this:[/b] press [b]Go to movement[/b] and then [b]Go to combat[/b].
+51afca819c Attacking the isolated city
+56c548784b The [b]Jaén Militia[/b] are isolated: their strength drops from 2 to 1 and the attack goes up [b]one column[/b]. Your Córdoba squadron adds +2.\n\n4 + 2 against 1 is 6:1; the city lowers it to 5:1 and the isolation raises it to [b]6:1[/b]. Check the target's label.\n\n[b]Do this:[/b] select the [b]Córdoba Column[/b] and attack [b]Jaén[/b].
+167ad1d024 Occupying Jaén
+d10a3cda8a Jaén is now empty.\n\n[b]Do this:[/b] tap [b]Jaén[/b] to occupy it: you will collect it from next turn.
+faf7ce0c11 [b]Do this:[/b] press [b]End turn[/b] and see how much you collect on turn 3.
+f3c118f651 The balance
+b507816029 Combat tutorial
+36d8b0a7b6 Here you will learn to win battles with the [b]Nationalist[/b] side: odds, terrain, stacks, aircraft, ships and every result on the table.\n\n[b]Goal:[/b] take [b]Huelva[/b] and [b]Málaga[/b] before the end of turn 3.
+ae2dae616b How an attack is resolved
+2387147809 1. Add up the [b]strength[/b] (the counter's first number) of the attackers and that of the defenders.\n2. Divide and [b]round in the defender's favour[/b]: 11 against 4 is 2.75, so it goes to the [b]2:1[/b] column.\n3. Terrain shifts the column.\n4. Roll the [b]NAC die[/b] (faces 2, 3, 3, 4, 4 and 5: there is no 1 and no 6) and cross it with the table. [b]The lower, the better for the attacker.[/b]\n\nThe die panel shows the table with your column highlighted.
+63ce89a763 First prepare the attacks.\n\n[b]Do this:[/b] press [b]Go to movement[/b].
+4a945f9701 Stacking counters
+9b0068b4b8 Up to [b]3 counters[/b] fit in a hex and they attack together, adding their strength. Armies of Africa I and II are waiting next to Huelva.\n\n[b]Do this:[/b] take the [b]Sevilla Garrison[/b] to that hex to complete the stack.
+7ad68ba752 Closing in on Málaga
+1566fc30ad The [b]Army of Africa III[/b] and the [b]Regulares Tabor[/b] are together, near Málaga. In a stack, each tap picks the next counter.\n\n[b]Do this:[/b] move [b]both[/b] to the marked hex next to Málaga.
+21faae9649 [b]Do this:[/b] press [b]Go to combat[/b]. Each counter can attack a neighbouring hex once per turn.
+ba27f99889 First attack: the odds
+00e6ea7955 Tap the [b]Sevilla Column[/b]: the [b]Niebla Militia[/b] are marked in red with the label [b]2:1[/b]. It is 4 against 2 on plain, with no modifiers.\n\nIn the 2:1 column the die gives: 2 DE · 3 DR · 4 NE · 5 AR (3 and 4 come up twice as often). For this example the die is set up and will roll a [b]3[/b].\n\n[b]Do this:[/b] attack the militia.
+776d550125 No way back
+157459f748 [b]DR[/b] forces the defender to retreat 2 hexes away from the attacker. If it cannot (sea, border, full hexes or enemy zone of control), [b]it is eliminated[/b].\n\nThe militia had Portugal behind them and your stack next to Huelva: they had no way out.
+77fcdf8299 If the attacked hex is left empty, your attackers can [b]advance[/b] into it. It is optional, but that way you gain ground.\n\n[b]Do this:[/b] tap the freed hex to advance.
+88d626ebb5 Isolated defender
+4cae6b00d1 The [b]Osuna Militia[/b] have been left in your rear with no supply route: they carry the orange [b]½[/b] corner.\n\nAn isolated unit fights at [b]half strength[/b] (2 → 1) and whoever attacks it goes up [b]one column[/b]: your strength-2 garrison goes from 2:1 to [b]3:1[/b]. The die is set up: it will roll a [b]2[/b].\n\n[b]Do this:[/b] attack with the [b]Carmona Garrison[/b].
+9233e7f844 [b]DE[/b]: the defender is eliminated. You can advance into the empty hex or stay where you are.\n\nPress [b]Next[/b] to continue (or tap the hex to advance).
+38904d7aad Stack and terrain
+432a38a092 The stack next to Huelva adds up 4 + 4 + 2 = [b]10[/b] against 2: [b]5:1[/b]. But Huelva is a city.\n\n[b]City, mountain, crossing a river and fortification[/b] lower it one column each: here it stays at [b]4:1[/b].\n\nThe die is set up: it will roll a [b]5[/b].\n\n[b]Do this:[/b] select any counter in the stack and attack [b]Huelva[/b].
+5ec07b487d [b]EX[/b] is an exchange: the defender is eliminated, but you lose [b]at least as much strength as theirs[/b]. The game picks the smallest counter that covers it: the Sevilla Garrison (2) pays for the militia (2).\n\nThat is why it is worth putting a small counter in your stacks.
+10e9555a5a Occupying Huelva
+31db21e301 [b]Do this:[/b] tap [b]Huelva[/b] to occupy it with one of the armies.
+13b4208ba6 Aircraft and ships
+e819380ecc Select the stack next to Málaga. The label shows [b]air +5 vs +1[/b]: your two Ceuta squadrons are in range (range 6, dashed border when selected) and the [b]Málaga Fighters[/b] defend.\n\nBefore the attack there is an [b]air duel[/b]: 5 against 1 is 5:1, so you cannot lose it. Also, the [b]Cruiser Canarias[/b], at sea next to Málaga, adds its strength: that is [b]shore bombardment[/b].\n\n4 + 4 + 4 + 5 = 17 against 3 + 1 is 4:1; the city lowers it to 3:1. If you win the duel it will be 17 against 3: [b]4:1[/b].\n\nThis time the die is for real.\n\n[b]Do this:[/b] attack [b]Málaga[/b].
+1132feeffd Occupying Málaga
+0738850c2b Málaga is now empty.\n\n[b]Do this:[/b] tap it to occupy it.
+8a5583d480 Each aircraft, once
+85115a4797 Each aircraft supports [b]only one combat[/b] on your turn, the first one you make within its range. If you want to keep it, select it in the combat phase and press [b]Reserve aircraft[/b]: it will not support your attacks.\n\nOn the enemy turn your aircraft are ready again and [b]defend[/b] in the combats within their range.
+c98896774b [b]Do this:[/b] press [b]End turn[/b] and watch the Republican counterattack.
+f01c6fa4aa End of the challenge
+b3efa60be7 Purple plane in the corner: the army can fly with the airlift (Ceuta → Sevilla or Cádiz, turns 1 and 2).
+503b3211e6 Ship on the edge of a city, joined by a line: fleet moored in that port.
+ebfbce571e Show on the map
+1641d6a701 Land troops
+1815de2741 Aircraft
+7ea82df746 Fleet
+3957ebb0c4 Aircraft range
+3f3466455a Got it
+d3270bdb8d Save
+b46105abe4 Saves the game so you can continue it from the menu. It also saves itself at the start of each of your turns.
+1b2831460c Engineers (bridge) and artillery (three dots)
+a447d9838e Engineers: Bridges button during movement; they blow up or build a bridge next to them.
+0d5c364d65 Artillery and battleships/cruisers: bombard up to 2 hexes away (hit on 2, 4 or 5).
+e5a201cb0a «T»: transport. Only transport ships carry troops; transport planes carry one unit between airfields.
+201a702d3c Light blue: Portuguese army, neutral until the Republic enters Portugal.
+ea71b362e3 Portugal
+08c07d1059 Brown plank across a river: bridge. Rivers can only be crossed at bridges; red cross: blown bridge.
+e45475b045 %s (%s) at %s
+4fd53833e9  · now %s
+61786dfcf3 Turn %d
+ce2d73fe08 Your reinforcements:
+5b0c044edb The enemy has received:
+20b74bc3e4 They are marked on the map with a ring and the word «Reinforcement» during this turn.
+f7d74926e7 You can only save during your turn.
+335d4f7292 The game could not be saved.
+938c02fdee Game saved (turn %d). You can continue it from the menu.
+642b752c6f Game loaded: turn %d. 
+350519cb15 Move
+8209e5b4fc Bridges
+ae4db01737 Bombard
+4161c850dc Tap a hex marked in orange across the river: with a bridge you blow it up, without one you build it. The engineers cannot move or attack this turn.
+2cb39b8861 Tap a destination to move the engineers.
+1d716b6aa9 Tap an orange target 2 hexes away or less. It hits on 2, 4 or 5 and eliminates the weakest enemy counter.
+945ad33c26 Tap an adjacent enemy to attack.
+4c0981ed57 %s blows up the bridge near %s.
+776ca8c474 %s bombardment at %s
+22c195c1a1 Bombardment by %s at %s: die %d · %s
+3233a83b8f miss
+7824139f00 bridge destroyed
+5347cb7da1 %s eliminated
+55a448d6ef %s flies by transport plane to %s. It cannot move again this turn.
+a62a48bba6 %s blows up the bridge towards %s: nobody can cross the river there.
+4c8df521d6 %s builds a bridge towards %s.
+b26b670f42 Bombardment at %s
+b4f399c91c Portugal (at war)
+2c0a01925c Portugal (neutral)
+5c9e1748a5  (neutral)
+29d4686334 Reinforcement
+91b4561abe Blow bridge
+68ab90f8a3 Build bridge
+7ea2bac137 Bombard · 2/3
+d60145be69 Bombard bridge · 2/3
+3ca9e35f5a Continue game
+f58f2ce2e4 Turn %d · Playing: %s
+1cbf09fef4 New game
+77df56df7a You already have a saved game. If you start a new one, it will replace it when your first turn begins.\n\nStart a new game?
+d7998af4c8 Start new
+847607d75e Cancel
+890fa6e1d2 The Republic invades Portugal: the Portuguese army enters the war on the Nationalist side.
+d09387680a   ·  No bridge: you cannot advance across the river.
+ebbc5f0e10 bridge: you can advance
+524fd86fb2 no bridge: no advance
+a69c745243 You have conquered [b]Málaga[/b] and [b]Jaén[/b]. You now know how to move, attack, use aircraft and the fleet, land troops, handle bridges, recruit and fortify.\n\nThe full game has 17 turns, all of Spain and an opponent that thinks. Good luck!
+d950269d4a You now know how to work out the odds, use stacks, aircraft and ships, punish isolated units, cross rivers by bridges and read every result on the table.\n\nFrom the menu you can try the economy tutorial or play the full campaign.
+e3c19874c2 Artillery fire
+f4a3c1adad Bombarding before an assault weakens the defender without risking your troops.
+9638166b5d Blow the bridge
+5ed80a3901 August 1936. Yagüe's column is marching on [b]Badajoz[/b]. The Guadiana can only be crossed by two bridges: the city bridge and the Medellín bridge to the east.\n\nYou have [b]a single engineer team[/b]. Hold out for four turns. The Nationalist AI plays for real and brings [b]sappers[/b] that build bridges.
+82a872002d The dangerous bridge is Medellín: that is where the Nationalists cross without getting wet. Turn 1: move the engineers to the Mérida Column's hex, press Bridges and blow Medellín; put the column in Badajoz. Turn 2: go back to Badajoz and blow the city bridge. Turn 3: the Nationalist sappers will have built a bridge east of Badajoz; go to the north bank of that bridge and blow it. If their sappers cross, they cut the city's supply and its defence is halved.
+e698ccd35b A river without bridges is a wall: you can attack across it, but the winner cannot advance.
+b6f494958f Build a bridge
+988593c4e1 Order matters: the bridge is built before moving the troops that will use it.
+e0b6557bd5 The Alcázar of Toledo
+ed1302908b September 1936. Take [b]Toledo[/b] in four turns. Madrid will send relief columns, and the Tagus surrounds the city to the south and east: it can only be entered from the north and west.
+8881c1fc57 Cross by the Talavera bridges. Put a stack on the Madrid road, north-east of Toledo: it holds back the reinforcements and cuts supply. Bombard with the artillery and assault from the north once the defender is isolated.
+58f8489fab Isolating the city before the assault is worth more than getting there first.
+0ebf9a1a80 In five turns take [b]Huelva, Málaga, Jaén and Almería[/b] without losing [b]Granada[/b]. A Republican column is advancing from the east and the AI defends.
+6ee8f0c9a7 Attack without neglecting the rear: a city without a garrison is lost in one turn.
+3e7b9b6116 They shall not pass
+1ea20d03af November 1936. Four African columns and the Condor Legion attack [b]Madrid[/b]. In the north, another column is heading down to [b]Guadalajara[/b], your route to Valencia.\n\nHold out for four turns without losing either. The International Brigades are arriving.
+22ba4df093 Fortify Madrid with the first turn's PP and put three strong counters inside. Do not leave loose counters outside: the AI only attacks when it has good odds. Send the XI Brigade to Guadalajara when it arrives and use the Chatos to defend.
+7076e6813f In defence, concentrated strength on good terrain holds; isolated counters fall one by one.
+43a253cdbe The Jarama
+5c1dd0d11c February 1937. The Nationalists want to cross the [b]Jarama[/b] and cut the Valencia road. There are three bridges: one south of Madrid and two near Guadalajara.\n\nYou have two engineer teams and four turns. Keep Madrid and Guadalajara.
+80f02f0252 Each engineer blows one bridge per turn, but the Nationalists also bring sappers who can build new bridges: watch their counter. The Madrid Sappers blow theirs on turn 1; the Guadalajara ones have two, so protect their hex with the XV Brigade while they blow the second. If a bridge falls into Nationalist hands, counter-attack before more troops cross.
+7d058fd190 Choosing which bridge to blow first is choosing where you want the enemy to attack.
+82932d9ab7 Guadalajara
+4f622d8226 March 1937. The Italian divisions of the [b]CTV[/b] advance in the rain towards Guadalajara. Their aircraft are stuck in the mud; yours take off from Madrid.\n\nIn four turns, destroy the two Blackshirt divisions and keep Guadalajara.
+12ab93a377 The Fiamme Nere and Penne Nere have strength 2. Gather both International Brigades and the Líster Division against one of them and add both fighter squadrons. A DR is not enough: surround the hex so they cannot retreat.
+b5e207678f With air superiority on your side, a concentrated counter-attack crushes an advancing enemy.
+21e7bf612e The Iron Belt
+83f2c8b0a3 June 1937. [b]Bilbao[/b] is fortified and well defended. You have six turns, the Navarrese Brigades, the Condor Legion and the fleet.\n\nA direct assault would come out at 1:1 or worse. Think about how to weaken the city first.
+1914483445 Bilbao is supplied from Santander in the west. Send two brigades round the south to cut the coast west of the city: isolated, its defence is halved and you gain a column. Bring the Cervera close to bombard from the sea and attack with everything once it is surrounded.
+e383057b34 A fortress surrenders to hunger sooner than to assault.
+3fb2764c59 The Northern Front
+9d0748a581 Santander first, with the CTV and two brigades from the south and the cruiser on the coast. Meanwhile, the Galician columns from Oviedo pin down the Asturians. For Gijón, go round the mountains along the coast: do not attack in the mountains if you can avoid it.
+c2d1810439 In a long campaign every turn counts: decide which troops advance and which protect what you have conquered.
+ea3b014194 Belchite
+0f9efc785a August 1937. Offensive on [b]Zaragoza[/b]. The Ebro protects it to the north and east; from the south you arrive dry-shod, but first comes [b]Belchite[/b], a fortified position.\n\nYou have four turns. The Nationalists will bring reinforcements.
+6eb0d8d508 Do not get stuck at Belchite: bombard it with the artillery, surround it with one counter and carry on with the rest towards Zaragoza from the south. Attack Zaragoza from the south-west, with no river, and before the turn 2 reinforcements arrive.
+9c10feb28c A fortified obstacle can be left behind if you leave it isolated.
+d30b2ef525 Teruel
+d23347a2d8 December 1937. Take [b]Teruel[/b], a city in the heart of the mountains, and [b]hold it[/b] until the end of the fifth turn. The Nationalist counter-offensive will come from Zaragoza.
+144702a916 Conquering is half the job: you have to reach the end with enough strength to keep it.
+068033fb93 To the Mediterranean
+907eba85c5 A breakthrough concentrated at one point pays off more than pressing the whole front.
+15daf9efe7 The Battle of the Ebro
+6ab3027637 July 1938. The Army of the Ebro will cross the river by surprise. The Tortosa bridge has been blown. Take [b]Tortosa[/b] and hold it until the end of the fifth turn.
+bdd8ffd5a8 Engineers build one bridge per turn. Build it north of Tortosa, cross with the divisions and attack the city from there, with no river. Use the second team to open another crossing: if the Nationalists bombard or counter-attack the first, your troops will not be trapped.
+d9ef85bb30 A bridgehead needs more than one bridge: if the only one falls, everything on the other side is cut off.
+2d87aa20c3 Catalonia
+0ca1f9cbe0 Advance in two stacks that cover each other: one via Lérida to the north-east and another along the coast towards Tarragona. Take Tarragona so the fleet can support you and isolate Barcelona from the north before the final assault with artillery, Condor and cruiser.
+899f88fa8c Big cities fall when you surround them; storming them head-on is very costly.
+bd98160c4f Conquer Madrid
+8b8e5054bc Madrid is supplied from Guadalajara and Cuenca. Send one stack via Sigüenza to take Guadalajara and another to cross the Jarama bridge in the south. Once Madrid is isolated, bombard it every turn with the artillery and the Condor, and assault it with three strength-4 counters from a hex with no river.
+8f349c2565 Congratulations! You have mastered the game's strategy. The full campaign awaits.
+5ab894efe2 You will play the [b]Nationalist[/b] side in a short campaign in Andalusia, in the summer of 1936.\n\n[b]Objective:[/b] conquer [b]Málaga[/b] and [b]Jaén[/b] before the end of turn 4.\n\nAlong the way you will move troops, fight, use aircraft, the fleet and the airlift, build, blow up and bombard bridges, recruit and fortify. The opponent will only act when the tutorial says so.
+50936acaf6 Each hexagon is a space. The border of the counters shows the side: [color=#f0c419]yellow[/color] Nationalist (you) and [color=#d8485f]red[/color] Republic. The dot on each city shows who controls it.\n\nBlue lines are rivers; the brown planks over them, bridges; and brown lines, roads (they open on turn 4).\n\nZoom with the wheel, with [b]+/−[/b] or by pinching, and drag the map to move around.
+8be58c27e4 Rivers and bridges
+bcfeac0f31 Look at Seville: the [b]Guadalquivir[/b] (blue line) surrounds it to the south and east, and two [b]bridges[/b] cross it (the brown planks).\n\nA river [b]can only be crossed by a bridge[/b]: when moving, retreating and advancing after combat. You can attack across any river (−1 column), but without a bridge the winner cannot advance.\n\nThree counters have arrived for practice: two [b]engineer[/b] units (bridge pictogram) and one [b]artillery[/b] unit (three dots).
+42d52b2162 A river without a bridge
+6f05a47c65 The [b]Sevilla Engineers[/b] are on the riverbank, south-west of the city. There is no bridge opposite: if you select them you will see that the hex on the other side is not green, even though it is next to them.\n\n[b]Do this:[/b] tap the engineers.
+40b26c04b8 Engineers can [b]build a bridge[/b] to a neighbouring hex across the river, or [b]blow up[/b] an existing one. Doing so uses their whole turn: they neither move nor attack.\n\n[b]Do this:[/b] with the engineers selected, press [b]Bridges[/b] (below) and tap the marked orange hex on the other side of the river.
+f8d0bf2877 Cross the new bridge
+e2dbb8bb15 The new bridge is now drawn and works from this very moment, for you and for the enemy.\n\n[b]Do this:[/b] select the [b]Column[/b] you recruited in Seville and take it to the other bank over the new bridge.
+c834c123bc Blow up a bridge
+7d0f7b6b58 Blowing up a bridge closes the crossing: it is the best defence behind a river. A blown bridge is marked with a [b]red cross[/b] and other engineers can rebuild it.\n\n[b]Do this:[/b] select the [b]Legion Sappers[/b], south of Seville, press [b]Bridges[/b] and tap Seville to blow the bridge that joins them. You already have the new bridge to cross.
+ae93e74832 [b]Do this:[/b] press [b]Go to combat[/b].
+359c1cffe9 Bombard a bridge
+0464c0328d If the enemy holds the other bank, you cannot send engineers. [b]Artillery[/b] (and also battleships, cruisers and bombers) destroys bridges from a distance: in the combat phase it fires at 2 hexes or less and hits on a [b]2, 4 or 5[/b].\n\n[b]Do this:[/b] select the [b]Sevilla Artillery[/b], press [b]Bombard[/b] and tap the marked hex to the east, on the other side of the bridge. The die is set: it will come up 2.
+6387af54ac Bridges: summary
+280a511397 Now you know all about bridges:\n\n· Rivers can only be crossed by bridges (moving, retreating and advancing).\n· Attacking across a river costs one column; without a bridge, the winner does not advance.\n· Engineers build or blow one bridge per turn in the movement phase.\n· Artillery, large ships and bombers destroy them from a distance in the combat phase.\n\nThe [b]combat[/b] tutorial has a lesson comparing an attack with a bridge and one without.
+79cc48c8ea This time there is no need to attack: let the Republic crash into your fortification.\n\n[b]Do this:[/b] press [b]End turn[/b].
+4a6ac421c9 You now know all the essentials. [b]Objective:[/b] conquer [b]Jaén[/b] (and Málaga, if it has not fallen) before the end of turn 4.\n\nTips: take [b]Africa I[/b] next to Jaén. Jaén is a city (−1 column) and your squadron cannot reach that far, so Africa I alone would attack at 3:1, with some risk. If you also bring the [b]Córdoba Garrison[/b] to the same hex, stacked counters attack together (up to 3) and the odds rise to 5:1: a sure win. The target label confirms it. After winning, advance to occupy the city.\n\nBeware of the river north of Jaén: attack from the west or south, with no river in between, or even if you win you will not be able to enter.\n\nOn turn 4 the roads open: +2 MP along the road.
+c4160e4b46 Next to Seville two of your columns have appeared and, on the other side of the [b]Guadalquivir[/b], two militias.\n\nAttacking across a river always costs [b]one column[/b], bridge or no bridge. The difference is what happens next:\n• [b]With a bridge[/b] (the brown plank at Seville), if you win you can [b]advance[/b] to the other side.\n• [b]Without a bridge[/b], you can attack, but even if you win [b]you cannot enter[/b]: the river cannot be crossed.\n\nEach target's label tells you: «bridge: you can advance» or «no bridge: no advance».
+9219690c82 Attack over the bridge
+7234da533f The [b]Utrera Column[/b], in Seville, attacks the [b]Dos Hermanas Militia[/b] over the bridge: 4 against 1 is 4:1, and the river brings it down to [b]3:1[/b]. The die is set: it will come up [b]2[/b] (DE).\n\n[b]Do this:[/b] select the Utrera Column and attack.
+8b61e8d772 Cross the bridge
+90f0b99f02 The hex is now empty and marked in green: the bridge lets you through.\n\n[b]Do this:[/b] tap it to advance to the other side of the river.
+2c294f6a61 Attack without a bridge
+bc304e1499 The [b]Écija Column[/b] attacks the [b]Coria Militia[/b] across the river where there is no bridge. The odds are the same, [b]3:1[/b], and the die will again come up [b]2[/b] (DE).\n\n[b]Do this:[/b] select the Écija Column and attack.
+6e395c3ad2 No bridge, no advance
+d5761cf163 The militia has fallen, but the hex [b]is not marked in green[/b]: without a bridge nobody crosses the river, not even after a victory.\n\nTo get through here you would need [b]engineers[/b] to build a bridge, or a detour to another bridge. And the other way round: if the enemy [b]blows up[/b] your bridges, your attack stays on the bank. A river without bridges is a wall.
+5d0b03803c Die
+57d1f77548 Result
+94c4f09579 hit
+074e106458 Hits on 2, 4 or 5: eliminates the weakest enemy counter or the bridge.
+981ddf3d1a Die %d · %s
+8ab8014151 Attack %s · Defence %s
+e42298f6f4 you cannot win: only NE, AR or AE
+ded0ba8f27 mountain -1
+708103b5ff city -1
+5a3746b604 fortification -1
+f860c60698 river -1
+50bb8724eb amphibious %d
+4644cb0d03 out of supply +1
+0c6f02086a A ship cannot assault cities or troops: if it is at sea next to the target, it adds its strength to your land counters' attack. Attack with them.
+ca1e87d4b1 %d ships
+6898dfc243 %d air
+ca1a7a7d01 It can also bombard targets up to 2 hexes away (hits on 2, 4 or 5), but it is %d away: move it closer in the movement phase.
+519e6b2a44 It has already fired this turn.
+6e52d45984 Bombardment leaves %s empty, but it does not allow an advance: you only advance after winning an attack. Move in during next turn's movement phase.
+13a94fdfe1 Save my challenge games to train an AI
+40c7a1ce48 Every move is saved as JSON in the project's dataset folder.
+d4e1ac60a0 Air transport: %s flies to %s.
+eb7cca3a2c %s lands next to %s
+b27164679d Capture [b]%s[/b] and hold it until the end
+cf64ddd90e Militia defend [b]Huelva[/b] and a Republican column is coming down from Aracena to relieve them. Take the city and hold it until the end of the second turn.
+50924fe04c Gather both Army of Africa units and the garrison on the hex next to Huelva: they attack together, 4 + 4 + 2 = 10 against 2, which the city lowers to 4:1. Advance with a strength-4 army, not the garrison, and leave the Seville Column covering the north.
+9fbfa6b5b6 Up to 3 counters per hex, and stacked counters add up their strength. Whoever advances after combat will defend the hex.
+f0068b55b9 Capture [b]Jaén[/b] in two turns. The Guadalquivir runs north of the city and a relief column is coming from Úbeda. The Republic has fighters in Cartagena.
+1c24ffad0f Attacking across a river lowers one column, and without a bridge you could not enter the city. Take the stack west of Jaén over the Córdoba bridge: there is no river there. The Condor Legion supports the attack, but first it has to win the duel with the fighters.
+f7c0829616 You play the [b]Republic[/b]. A Nationalist stack of strength 10 is west of Jaén and the AI will attack when it sees good odds. Hold for two turns. You have 3 PP and a column nearby.
+77a0753037 Move the Úbeda Column into Jaén and fortify it with the 3 PP: 10 against 4 is 2:1, and the city and fortification lower it to 1:2, where the attacker cannot win. The Cartagena fighters can take away its air support.
+8122cc8422 Your stack is next to [b]Málaga[/b], but your two squadrons are in Ceuta, out of range, and Republican fighters are waiting in Málaga. You have two turns.
+c1582205d5 In the movement phase rebase each squadron to Cádiz: from there they reach Málaga. Before combat, both sides' aircraft fight a duel: with 6 against 2 your planes will usually add their strength to the attack.
+978d849d64 A plane can rebase once per turn, to a friendly city with an airfield or worth 2 PP or more. If both sides have planes in range, there is an air duel first.
+fd3aee356d July 1936. Three African units are waiting in Ceuta. Take [b]Huelva[/b] and [b]Málaga[/b] in three turns.\n\nThe special airlift carries [b]two armies[/b] per turn to Seville or Cádiz. For the third unit you have a [b]Junkers Ju 52[/b] transport.
+e58235b876 Movement: select each army in Ceuta and tap Seville (in purple). The Tabor flies with the Ju 52: select it and tap Seville, which has an airfield. After the special airlift they can still march; with the Ju 52 they arrive with no MP. One stack against Huelva and another against Málaga.
+eb8db7ea12 A transport plane carries a land counter from one friendly air base to another within its range; the counter arrives with no MP and the plane uses up its rebase.
+8e8dd6628c The Córdoba offensive
+0dbfafcb16 August 1936. Miaja's column comes down from Sierra Morena towards [b]Córdoba[/b]. Take it in three turns.\n\nThe Nationalists will send relief from Seville along the south bank of the Guadalquivir, which can only be crossed at the bridges.
+985c0b6c38 Turn 1: in the combat phase select the Katiuskas, press Bombard and tap the hex on the far bank, south-west of Córdoba: that destroys that bridge (tapping Córdoba would destroy the eastern one). Without it, the relief from Seville will have to go around or attack across the river. Attack from the north, where there is no river, and let the fighters contest the sky with the Seville squadron.
+277401126a A bomber does not attack troops: it destroys bridges anywhere within its flying range. Cutting the reinforcements' route isolates the battlefield.
+df993ae603 A Republican cruiser and some destroyers are guarding Málaga. If your convoy passes next to them, they will intercept it. Take [b]Málaga[/b] in three turns.
+5430e558ac The sea first: put the cruiser and the destroyers on the same hex next to an enemy ship and attack it; the Cádiz squadron helps too. With the sea clear, embark the army at Algeciras, sail next to Málaga and land with the warships alongside.
+70e8876e41 Landing at Almería
+6903ba6342 Málaga is already Nationalist. By land, [b]Almería[/b] is far away, beyond the sierras. Take two armies by sea and capture the city in three turns.\n\nRepublican destroyers are patrolling off the harbour.
+4128bc92b7 Turn 1: embark both armies on the transport and sail east with the cruiser ahead. Sink or drive off the destroyers before passing next to them. Next to Almería, the cruiser bombards the city (up to 2 hexes) and then you assault from the transport: adjacent ships add their strength.
+46cd1ff100 An amphibious landing lowers one column. Prior bombardment and supporting ships make up for it.
+7ebc81717c The Strait blockade
+6c74d0f022 You play the [b]Republic[/b]. Three African armies are waiting in Ceuta to cross the Strait and attack [b]Málaga[/b]. The airlift no longer works: they can only cross by sea.\n\nHold Málaga for three turns.
+9f47363fb0 Your ships intercept any convoy that enters a neighbouring hex. Put the cruiser and the destroyers together between Ceuta and the coast, away from the cruiser Canarias, and attack the transport if you can. On land, move the Ronda column into Málaga.
+b7ba0cf7b5 Control of the sea decides whether the enemy can move troops. A single sunk transport is worth two armies.
+39f8c084ac The Republicans have blown the Badajoz bridge. Even if you win a combat across the river, [b]you will not be able to enter[/b] the city. Your engineers can build a new bridge, but the Republican sappers will try to blow it.\n\nTake Badajoz in three turns.
+7ae5070bbe Engineers first: press Bridges and build the bridge northwards, east of Badajoz. Then cross with the columns to that hex and attack from there, without a river. On the far bank you cut the city's supply and its defence is halved. If the bridge falls, build it again.
+44ba2ad62a Jaén is defended by two counters totalling 5 and the Republic has artillery in the city. Your stack of 11 only gets 1:1 against it. You have three turns and the AI plays at its highest level.\n\nThe [b]Heavy artillery[/b] fires at 2 hexes or less in the combat phase.
+ea53c016fa In combat, select the artillery, press Bombard and tap Jaén: a 2, 4 or 5 eliminates the weakest counter. Then attack with the stack. Careful: their artillery can also bombard your stack. If it misses, bombard again next turn before the Úbeda column arrives.
+e7a36a894d The tanks of Seseña
+29bc2f0ed5 October 1936. The first [b]Soviet tanks[/b] arrive. The African columns are at the gates of Madrid and have already taken Toledo.\n\nRetake [b]Toledo[/b] in four turns without losing [b]Madrid[/b]. From turn 4 the roads are open.
+fe40f19733 The Madrid–Toledo road gives +2 MP to a unit that starts with all its MP and follows it. First break the Seseña stack with the tanks, the Brigade and artillery support. Toledo is fortified and has the Tagus to the south and east: attack it from the north or west, preferably once you have isolated it. Always keep two counters in Madrid.
+e75902010b Tanks follow the army rules, but they cannot be flown by plane. Roads multiply their reach.
+22eddaaa7b The Granada sierra
+dc281dbb7b August 1936. [b]Granada[/b] has ended up Nationalist, surrounded by Republican sierras. Take it in four turns before Varela's relief column arrives.\n\nGranada lies right in the mountains.
+d8e499ebbe Garrisons cannot enter mountains and a mountain costs 2 MP: the militia are no use for the assault. First cut the western route with a column and bombard with the artillery. Assault with the columns from the plain hexes to the south, by the Motril coast.
+9b1954047f Mountain: costs 2 MP, forbidden to garrisons and lowers one column for anyone attacking into it.
+0445b82854 Jaén is fortified, a strength-4 column defends it and the AI, at its highest level, will send reinforcements from Úbeda. Attacking right away is risky. You have three turns.
+8504f1ebfb Turn 1: cut its supply with a stack to the west (Córdoba Column and Garrison) and the Granada Column to the east. Turn 2: isolated, it fights at half strength and you gain a column. Do not let the Úbeda column break the encirclement.
+4201508dc4 You play the [b]Republic[/b]. The Nationalists will attack Jaén and Málaga at the same time, and the AI plays at its highest level. You only have 3 PP: one fortification. Hold for three turns.
+8e1d8ba018 The Úbeda Column can reach Jaén; nobody can reach Málaga. Fortify Málaga and move Úbeda into Jaén. Use the fighters to contest the sky wherever the Condor Legion attacks.
+e62061b330 Take [b]Málaga[/b] and [b]Almería[/b] in three turns. Málaga is fortified and has fighters; Almería will receive a reinforcing column and has the sea next to it.
+a40244c50d August 1937. Bilbao is already yours. Take [b]Santander[/b] and [b]Gijón[/b] in six turns. Santander is fortified. Between the two cities lie the Picos de Europa: mountains cost 2 MP and protect the defender.
+e1c951ac1a Teruel is in the mountains, which lowers one column for the attacker: first surround Teruel from the east and south to isolate it, and take it on turn 2 or 3. Then leave three counters inside and fortify it with the PP: attacking a fortified mountain city will cost the AI two columns, and it will come with three army corps and artillery.
+f2b8878242 April 1938. Break the Aragon front and reach the sea: take [b]Tortosa[/b] and [b]Castellón[/b] in five turns to split the Republic in two.
+4db5f37c32 Concentrate the CTV and the Navarrese on a single point of the front, south of the Ebro, instead of attacking everywhere. Tortosa is 5 hexes away: reach it in two turns and leave a garrison. Then head down the coast towards Castellón with the cruiser in support. From Palma, the transport can land the Balearic Column next to Castellón if the destroyers do not intercept it.
+1f2bcd9b49 December 1938. Last offensive in the east: take [b]Barcelona[/b] in five turns. It is fortified and the Republic still has reserves. Lérida and Tortosa are already yours.
+57e87925da The final challenge. Take [b]Madrid[/b] in six turns. It is fortified, defended by the Republic's best troops, and reinforcements will arrive along the Valencia road. The Jarama can only be crossed at its bridges.\n\nA direct assault will not work: you will have to cut its supply.
+060ea77274 PP ?
+9bec482c88 How production points (PP) are earned and spent
+652aa9bc65 Production points (PP)
+d209b57d93 Your situation
+b4c1c411c3 You have %d PP. At the start of this turn you earned %d PP.
+0107c602cc Your reserve still has %d columns and %d garrisons to recruit.
+3017fd8275 Losses you can rebuild: %s.
+231d175a6f none
+b617c9e656 Fortifications: %d of %d left.
+fddab82f24 PP cannot be spent on turn 1: they are kept for the next turn.
+e0ba47d94c How they are earned
+3e1a449451 At the start of your turn you collect the production of every city that was already yours at the start of the turn and is in supply; hover over a city to see how many PP it gives. Whatever you do not spend is kept for later.
+c6b5eff1bb From turn 6, if Bilbao has fallen, the Republic earns 3 PP less. From turn 8, if the Nationalists hold Bilbao, Santander and Gijón, they earn 2 PP more.
+927ef18c16 How they are spent
+f1c1bbca1a Only in the Reinforcements phase and from turn 2. Choose an option in the drop-down that appears next to the advance button and tap a city (or the hex to fortify).
+7ae9dfef97 • Column 2-4: 3 PP. Garrison 2-3: 2 PP. Only while the side's reserve still has them; in many challenges the reserve is empty.
+0b731c29fb • Rebuild loss: a land unit eliminated on an earlier turn comes back for 5 PP if it had strength 4 or more, 3 PP if less, and 2 PP if it is a garrison. Planes and ships are not rebuilt.
+bb824deead • Fortification: 3 PP, on a hex with one of your counters. It lowers one column for anyone attacking it. At most 2 per side in the whole game.
+94b1bfd232 Where they appear
+9ef13a32f7 In a city that has been yours since the start of the turn, outside the enemy zone of control and with free room (3 counters per hex). They can move and fight that same turn.
+1139e97251 Historical reinforcements from the calendar arrive for free on their turn: they cost no PP.

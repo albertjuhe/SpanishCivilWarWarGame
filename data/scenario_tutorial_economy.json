@@ -1,0 +1,135 @@
+{
+	"note": "Tutorial de economía: los puntos de producción (PP) en Andalucía, verano de 1936. Solo cuentan las ciudades del sur.",
+	"cities": [
+		"SEV",
+		"CAD",
+		"ALG",
+		"CDB",
+		"GRA",
+		"CEU",
+		"HUV",
+		"JAE",
+		"MAL",
+		"ALM"
+	],
+	"units": [
+		{
+			"id": "ECO_SEV",
+			"name": "Columna de Sevilla",
+			"faction": "NATIONALIST",
+			"category": "LAND",
+			"sub": "REGULAR",
+			"combat_strength": 4,
+			"type": "ARMY",
+			"movement_allowance": 4,
+			"position": "SEV"
+		},
+		{
+			"id": "ECO_CDB",
+			"name": "Columna de Córdoba",
+			"faction": "NATIONALIST",
+			"category": "LAND",
+			"sub": "REGULAR",
+			"combat_strength": 4,
+			"type": "ARMY",
+			"movement_allowance": 4,
+			"position": "CDB"
+		},
+		{
+			"id": "ECO_GRA",
+			"name": "Columna de Granada",
+			"faction": "NATIONALIST",
+			"category": "LAND",
+			"sub": "REGULAR",
+			"combat_strength": 3,
+			"type": "ARMY",
+			"movement_allowance": 4,
+			"position": "GRA"
+		},
+		{
+			"id": "ECO_GAR",
+			"name": "Guarnición de Córdoba",
+			"faction": "NATIONALIST",
+			"category": "LAND",
+			"sub": "REGULAR",
+			"combat_strength": 2,
+			"type": "GARRISON",
+			"movement_allowance": 3,
+			"position": "CDB"
+		},
+		{
+			"id": "ECO_ANT",
+			"name": "Milicias de Antequera",
+			"faction": "NATIONALIST",
+			"category": "LAND",
+			"sub": "REGULAR",
+			"combat_strength": 1,
+			"type": "GARRISON",
+			"movement_allowance": 3,
+			"position": [
+				-5,
+				28
+			]
+		},
+		{
+			"id": "ECO_AIR",
+			"name": "Escuadrilla de Tablada",
+			"faction": "NATIONALIST",
+			"category": "AIR",
+			"sub": "REGULAR",
+			"combat_strength": 2,
+			"type": "AIR",
+			"movement_allowance": 0,
+			"range": 4,
+			"position": "CDB"
+		},
+		{
+			"id": "ECO_R_JAE",
+			"name": "Milicias de Jaén",
+			"faction": "REPUBLICAN",
+			"category": "LAND",
+			"sub": "REGULAR",
+			"combat_strength": 2,
+			"type": "GARRISON",
+			"movement_allowance": 3,
+			"position": "JAE"
+		},
+		{
+			"id": "ECO_R_MAL",
+			"name": "Columna de Málaga",
+			"faction": "REPUBLICAN",
+			"category": "LAND",
+			"sub": "REGULAR",
+			"combat_strength": 3,
+			"type": "ARMY",
+			"movement_allowance": 4,
+			"position": [
+				-4,
+				28
+			]
+		},
+		{
+			"id": "ECO_R_GAR",
+			"name": "Guarnición de Málaga",
+			"faction": "REPUBLICAN",
+			"category": "LAND",
+			"sub": "REGULAR",
+			"combat_strength": 2,
+			"type": "GARRISON",
+			"movement_allowance": 3,
+			"position": "MAL"
+		}
+	],
+	"reserve": [],
+	"recruit_pool": {
+		"NATIONALIST": {
+			"ARMY": 0,
+			"GARRISON": 0
+		},
+		"REPUBLICAN": {
+			"ARMY": 0,
+			"GARRISON": 0
+		}
+	},
+	"fortifications": {}
+}

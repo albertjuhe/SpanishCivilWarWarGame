@@ -1,0 +1,141 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://board.gd" id="1"]
+
+[node name="Board" type="Control"]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Legend" type="Button" parent="."]
+layout_mode = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -738.0
+offset_top = 14.0
+offset_right = -660.0
+offset_bottom = 54.0
+text = "Fichas"
+
+[node name="Side" type="OptionButton" parent="."]
+layout_mode = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -652.0
+offset_top = 14.0
+offset_right = -484.0
+offset_bottom = 54.0
+
+[node name="Calendar" type="Button" parent="."]
+layout_mode = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -476.0
+offset_top = 14.0
+offset_right = -374.0
+offset_bottom = 54.0
+text = "Calendario"
+
+[node name="Fit" type="Button" parent="."]
+layout_mode = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -366.0
+offset_top = 14.0
+offset_right = -264.0
+offset_bottom = 54.0
+text = "Encuadrar"
+
+[node name="Difficulty" type="OptionButton" parent="."]
+layout_mode = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -255.0
+offset_top = 14.0
+offset_right = -127.0
+offset_bottom = 54.0
+
+[node name="Restart" type="Button" parent="."]
+layout_mode = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -118.0
+offset_top = 14.0
+offset_right = -22.0
+offset_bottom = 54.0
+text = "Reiniciar"
+
+[node name="RecruitKind" type="OptionButton" parent="."]
+layout_mode = 1
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -432.0
+offset_top = -58.0
+offset_right = -192.0
+offset_bottom = -16.0
+
+[node name="EndTurn" type="Button" parent="."]
+layout_mode = 1
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -182.0
+offset_top = -58.0
+offset_right = -22.0
+offset_bottom = -16.0
+text = "Ir a movimiento"
+
+[node name="Action" type="Button" parent="."]
+visible = false
+layout_mode = 1
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -352.0
+offset_top = -58.0
+offset_right = -192.0
+offset_bottom = -16.0
+text = "Embarcar"
+
+[node name="ZoomIn" type="Button" parent="."]
+layout_mode = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -86.0
+offset_top = 84.0
+offset_right = -22.0
+offset_bottom = 148.0
+tooltip_text = "Ampliar"
+theme_override_font_sizes/font_size = 36
+text = "+"
+
+[node name="ZoomOut" type="Button" parent="."]
+layout_mode = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -86.0
+offset_top = 156.0
+offset_right = -22.0
+offset_bottom = 220.0
+tooltip_text = "Reducir"
+theme_override_font_sizes/font_size = 36
+text = "−"
+
+[node name="CalendarDialog" type="AcceptDialog" parent="."]
+title = "Calendario de campaña"
+ok_button_text = "Cerrar"
+
+[node name="Schedule" type="RichTextLabel" parent="CalendarDialog"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+bbcode_enabled = true

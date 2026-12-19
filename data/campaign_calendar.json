@@ -1,0 +1,99 @@
+[
+ {
+  "date": "Jul–Ago 1936",
+  "event": "Despliegue inicial. Puente aéreo del Estrecho y bloqueo naval republicano.",
+  "nationalist": "Fuerzas iniciales.",
+  "republican": "Fuerzas iniciales."
+ },
+ {
+  "date": "Sep–Oct 1936",
+  "event": "Sigue activo el puente aéreo del Estrecho.",
+  "nationalist": "Crucero Canarias (A Coruña / El Ferrol); Voluntarios Italianos (Cádiz o Sevilla).",
+  "republican": "XI y XII Brigadas Internacionales (Alicante y Cartagena); T-26 y Cazas Chatos (Valencia o Cartagena)."
+ },
+ {
+  "date": "Nov–Dic 1936",
+  "event": "Termina el puente aéreo; el cruce pasa a requerir transporte naval.",
+  "nationalist": "Legión Cóndor (Sevilla o Cádiz); Frecce Nere (Cádiz).",
+  "republican": "XIII, XIV y XV Brigadas Internacionales (Valencia y Alicante); 1.ª y 2.ª Divisiones del Ejército Popular (Madrid y Barcelona)."
+ },
+ {
+  "date": "Ene–Feb 1937",
+  "event": "Bonificación de carretera (+2 PM); marcha estratégica de hasta 10 hexágonos por territorio amigo.",
+  "nationalist": "División Littorio (Cádiz); Flechas Azules (Sevilla).",
+  "republican": "Blindados BT-5 (Cartagena); Escuadrilla Moscas (Valencia)."
+ },
+ {
+  "date": "Mar–Abr 1937",
+  "nationalist": "Crucero Baleares (A Coruña / El Ferrol); Brigada Navarra III (Pamplona o Burgos).",
+  "republican": "División Vasca (Bilbao); División Santanderina (Santander)."
+ },
+ {
+  "date": "May–Jun 1937",
+  "event": "La caída de Bilbao resta 3 puntos de producción permanentes a la República.",
+  "nationalist": "Legión Cóndor II (Burgos o Vitoria); Cuerpo de Ejército de Castilla (Valladolid).",
+  "republican": "V Cuerpo de Ejército (Madrid); División Asturiana (Gijón)."
+ },
+ {
+  "date": "Jul–Ago 1937",
+  "nationalist": "Cuerpo de Ejército de Galicia (León o A Coruña) y de Navarra (Burgos).",
+  "republican": "XVIII Cuerpo de Ejército (Madrid); XII Cuerpo de Ejército (Zaragoza o Barcelona)."
+ },
+ {
+  "date": "Sep–Oct 1937",
+  "event": "Si el bando Nacional controla Bilbao, Santander y Gijón, obtiene +2 PP y libera tropas del norte.",
+  "nationalist": "División Marroquí (Oviedo o Burgos).",
+  "republican": "Ejército de Maniobra (Valencia)."
+ },
+ {
+  "date": "Nov–Dic 1937",
+  "event": "Invierno sin cambios de terreno.",
+  "nationalist": "Cuerpo de Ejército de Aragón (Zaragoza).",
+  "republican": "XXII Cuerpo de Ejército (Valencia o Teruel)."
+ },
+ {
+  "date": "Ene–Feb 1938",
+  "nationalist": "Refuerzos Aéreos Hispano-Alemanes (Zaragoza).",
+  "republican": "Ejército del Este (Barcelona o Lleida)."
+ },
+ {
+  "date": "Mar–Abr 1938",
+  "event": "Un avance nacional a la costa entre Tarragona y Castellón separa Cataluña del Centro-Sur por tierra.",
+  "nationalist": "Agrupación de Divisiones (Zaragoza).",
+  "republican": "Ejército de Levante (Valencia)."
+ },
+ {
+  "date": "May–Jun 1938",
+  "nationalist": "Cuerpo de Ejército del Maestrazgo (Teruel o Zaragoza).",
+  "republican": "Ejército del Ebro, Quinta del Biberón (Barcelona o Tarragona)."
+ },
+ {
+  "date": "Jul–Ago 1938",
+  "event": "El último envío soviético requiere que la República controle puertos catalanes.",
+  "nationalist": "Reemplazos ordinarios.",
+  "republican": "Refuerzos Soviéticos Finales (Barcelona), si se cumple la condición."
+ },
+ {
+  "date": "Sep–Oct 1938",
+  "event": "Retirada de Brigadas Internacionales y reducción del CTV italiano en una unidad.",
+  "nationalist": "Reemplazos ordinarios.",
+  "republican": "Reemplazos ordinarios."
+ },
+ {
+  "date": "Nov–Dic 1938",
+  "nationalist": "Cuerpo de Ejército de Urgel (Lleida o Huesca).",
+  "republican": "Guarniciones de Defensa de Cataluña (Barcelona y Girona)."
+ },
+ {
+  "date": "Ene–Feb 1939",
+  "event": "Si cae Barcelona/Cataluña, se eliminan las unidades republicanas que queden en la región.",
+  "nationalist": "Reemplazos ordinarios.",
+  "republican": "Últimas Reservas Centro-Sur (Madrid y Valencia)."
+ },
+ {
+  "date": "Mar–Abr 1939",
+  "event": "Fin de campaña. Victoria total por eliminación o superioridad 10:1. Si no, recuento de ciudades y provincias al terminar el turno republicano.",
+  "nationalist": "Sin refuerzos históricos externos.",
+  "republican": "Sin refuerzos históricos externos."
+ }
+]

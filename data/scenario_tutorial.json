@@ -1,0 +1,241 @@
+{
+	"note": "Escenario del tutorial: Campaña de Andalucía, verano de 1936. Despliegue simplificado para aprender a jugar.",
+	"units": [
+		{
+			"id": "TUT_SEV",
+			"name": "Columna de Sevilla",
+			"faction": "NATIONALIST",
+			"category": "LAND",
+			"sub": "REGULAR",
+			"combat_strength": 4,
+			"type": "ARMY",
+			"movement_allowance": 4,
+			"position": "SEV"
+		},
+		{
+			"id": "TUT_CDB",
+			"name": "Guarnición de Córdoba",
+			"faction": "NATIONALIST",
+			"category": "LAND",
+			"sub": "REGULAR",
+			"combat_strength": 2,
+			"type": "GARRISON",
+			"movement_allowance": 3,
+			"position": "CDB"
+		},
+		{
+			"id": "TUT_AFR1",
+			"name": "Ejército de África I",
+			"faction": "NATIONALIST",
+			"category": "LAND",
+			"sub": "AFRICA",
+			"combat_strength": 4,
+			"type": "ARMY",
+			"movement_allowance": 4,
+			"position": "CEU"
+		},
+		{
+			"id": "TUT_AFR2",
+			"name": "Ejército de África II",
+			"faction": "NATIONALIST",
+			"category": "LAND",
+			"sub": "AFRICA",
+			"combat_strength": 4,
+			"type": "ARMY",
+			"movement_allowance": 4,
+			"position": "CEU"
+		},
+		{
+			"id": "TUT_AFR3",
+			"name": "Ejército de África III",
+			"faction": "NATIONALIST",
+			"category": "LAND",
+			"sub": "AFRICA",
+			"combat_strength": 4,
+			"type": "ARMY",
+			"movement_allowance": 4,
+			"position": "CEU"
+		},
+		{
+			"id": "TUT_AIR",
+			"name": "Escuadrilla de Tablada",
+			"faction": "NATIONALIST",
+			"category": "AIR",
+			"sub": "REGULAR",
+			"combat_strength": 2,
+			"type": "AIR",
+			"movement_allowance": 0,
+			"range": 6,
+			"position": "CAD"
+		},
+		{
+			"id": "TUT_FLEET",
+			"name": "Flotilla del Estrecho",
+			"faction": "NATIONALIST",
+			"category": "NAVAL",
+			"sub": "REGULAR",
+			"combat_strength": 1,
+			"type": "NAVAL",
+			"movement_allowance": 3,
+			"position": "CEU",
+			"class": "TRANSPORT",
+			"air_surface": 1
+		},
+		{
+			"id": "TUT_CRUISER",
+			"name": "Crucero Almirante Cervera",
+			"faction": "NATIONALIST",
+			"category": "NAVAL",
+			"sub": "REGULAR",
+			"combat_strength": 3,
+			"type": "NAVAL",
+			"movement_allowance": 4,
+			"position": "ALG",
+			"class": "CRUISER",
+			"air_surface": 3
+		},
+		{
+			"id": "TUT_ESCORT",
+			"name": "Destructores Huesca",
+			"faction": "NATIONALIST",
+			"category": "NAVAL",
+			"sub": "REGULAR",
+			"combat_strength": 2,
+			"type": "NAVAL",
+			"movement_allowance": 4,
+			"position": [
+				-4,
+				32
+			],
+			"class": "DESTROYER",
+			"air_surface": 2
+		},
+		{
+			"id": "TUT_R_HUV",
+			"name": "Milicias de Huelva",
+			"faction": "REPUBLICAN",
+			"category": "LAND",
+			"sub": "REGULAR",
+			"combat_strength": 1,
+			"type": "GARRISON",
+			"movement_allowance": 3,
+			"position": "HUV"
+		},
+		{
+			"id": "TUT_R_MAL",
+			"name": "Guarnición de Málaga",
+			"faction": "REPUBLICAN",
+			"category": "LAND",
+			"sub": "REGULAR",
+			"combat_strength": 2,
+			"type": "GARRISON",
+			"movement_allowance": 3,
+			"position": "MAL"
+		},
+		{
+			"id": "TUT_R_JAE",
+			"name": "Columna de Jaén",
+			"faction": "REPUBLICAN",
+			"category": "LAND",
+			"sub": "REGULAR",
+			"combat_strength": 2,
+			"type": "ARMY",
+			"movement_allowance": 4,
+			"position": "JAE"
+		},
+		{
+			"id": "TUT_R_FLEET",
+			"name": "Destructores republicanos",
+			"faction": "REPUBLICAN",
+			"category": "NAVAL",
+			"sub": "REGULAR",
+			"combat_strength": 2,
+			"type": "NAVAL",
+			"movement_allowance": 4,
+			"position": [
+				-3,
+				31
+			],
+			"class": "DESTROYER",
+			"air_surface": 2
+		},
+		{
+			"id": "TUT_R_MAD",
+			"name": "Guarnición de Madrid",
+			"faction": "REPUBLICAN",
+			"category": "LAND",
+			"sub": "REGULAR",
+			"combat_strength": 3,
+			"type": "GARRISON",
+			"movement_allowance": 3,
+			"position": "MAD"
+		}
+	],
+	"reserve": [
+		{
+			"id": "TUT_R_JAE2",
+			"name": "Milicias de Jaén",
+			"faction": "REPUBLICAN",
+			"category": "LAND",
+			"sub": "REGULAR",
+			"combat_strength": 1,
+			"type": "GARRISON",
+			"movement_allowance": 3,
+			"entry_turn": 2,
+			"spawn": [
+				"JAE"
+			]
+		},
+		{
+			"id": "TUT_BRIDGE_COL",
+			"name": "Columna de Refuerzo",
+			"faction": "NATIONALIST",
+			"category": "LAND",
+			"sub": "REGULAR",
+			"combat_strength": 4,
+			"type": "ARMY",
+			"movement_allowance": 4
+		},
+		{
+			"id": "TUT_ENG1",
+			"name": "Ingenieros de Sevilla",
+			"faction": "NATIONALIST",
+			"category": "LAND",
+			"sub": "REGULAR",
+			"combat_strength": 1,
+			"type": "ENGINEER",
+			"movement_allowance": 2
+		},
+		{
+			"id": "TUT_ENG2",
+			"name": "Zapadores de la Legión",
+			"faction": "NATIONALIST",
+			"category": "LAND",
+			"sub": "REGULAR",
+			"combat_strength": 1,
+			"type": "ENGINEER",
+			"movement_allowance": 2
+		},
+		{
+			"id": "TUT_ART",
+			"name": "Artillería de Sevilla",
+			"faction": "NATIONALIST",
+			"category": "LAND",
+			"sub": "REGULAR",
+			"combat_strength": 4,
+			"type": "ARTILLERY",
+			"movement_allowance": 2
+		}
+	],
+	"recruit_pool": {
+		"NATIONALIST": {
+			"ARMY": 0,
+			"GARRISON": 0
+		},
+		"REPUBLICAN": {
+			"ARMY": 0,
+			"GARRISON": 0
+		}
+	},
+	"fortifications": {}
+}

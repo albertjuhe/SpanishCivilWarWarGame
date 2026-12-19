@@ -1,0 +1,393 @@
+{
+ "unit_names": [
+  [
+   "Transporte Ju 52",
+   "Ju 52 Transport"
+  ],
+  [
+   "Transportes de Mallorca",
+   "Mallorca Transports"
+  ],
+  [
+   "Transporte Ciudad de ",
+   "Transport Ciudad de "
+  ],
+  [
+   "Bombarderos Katiuska",
+   "Katiuska Bombers"
+  ],
+  [
+   "Blindados soviéticos",
+   "Soviet Tanks"
+  ],
+  [
+   "Blindados del CTV",
+   "CTV Tanks"
+  ],
+  [
+   "Destructores Lepanto",
+   "Lepanto Destroyers"
+  ],
+  [
+   "Destructores de Cartagena",
+   "Cartagena Destroyers"
+  ],
+  [
+   "Bandera de reserva",
+   "Reserve Bandera"
+  ],
+  [
+   "Columna de Baleares",
+   "Balearic Column"
+  ],
+  [
+   "Últimas reservas de Cataluña",
+   "Last Catalan Reserves"
+  ],
+  [
+   "Artillería de costa",
+   "Coastal Artillery"
+  ],
+  [
+   "Zapadores de la Legión",
+   "Legion Sappers"
+  ],
+  [
+   "Ingenieros de ",
+   " Engineers",
+   "suffix"
+  ],
+  [
+   "Zapadores de ",
+   " Sappers",
+   "suffix"
+  ],
+  [
+   "Pontoneros del ",
+   " Pontoneers",
+   "suffix"
+  ],
+  [
+   "Pontoneros de ",
+   " Pontoneers",
+   "suffix"
+  ],
+  [
+   "Artillería pesada de ",
+   " Heavy Artillery",
+   "suffix"
+  ],
+  [
+   "Artillería pesada",
+   "Heavy artillery"
+  ],
+  [
+   "Artillería del ",
+   " Artillery",
+   "suffix"
+  ],
+  [
+   "Artillería de ",
+   " Artillery",
+   "suffix"
+  ],
+  [
+   "Columna de ",
+   " Column",
+   "suffix"
+  ],
+  [
+   "Guarnición de ",
+   " Garrison",
+   "suffix"
+  ],
+  [
+   "Milicias de ",
+   " Militia",
+   "suffix"
+  ],
+  [
+   "Escuadrilla Dragón",
+   "Dragón Squadron"
+  ],
+  [
+   "Escuadrilla de ",
+   " Squadron",
+   "suffix"
+  ],
+  [
+   "Cazas de ",
+   " Fighters",
+   "suffix"
+  ],
+  [
+   "Falange de ",
+   " Falange",
+   "suffix"
+  ],
+  [
+   "Cuerpo de Ejército del ",
+   " Army Corps",
+   "suffix"
+  ],
+  [
+   "Cuerpo de Ejército de ",
+   " Army Corps",
+   "suffix"
+  ],
+  [
+   " Cuerpo de Ejército",
+   " Army Corps"
+  ],
+  [
+   "Ejército de África",
+   "Army of Africa"
+  ],
+  [
+   "Ejército del Este",
+   "Army of the East"
+  ],
+  [
+   "Ejército de Levante",
+   "Army of the Levant"
+  ],
+  [
+   "Ejército de Maniobra",
+   "Army of Manoeuvre"
+  ],
+  [
+   "Ejército del ",
+   "Army of the "
+  ],
+  [
+   "Ejército de ",
+   "Army of "
+  ],
+  [
+   "1.ª División del Ejército Popular",
+   "1st Popular Army Division"
+  ],
+  [
+   "2.ª División del Ejército Popular",
+   "2nd Popular Army Division"
+  ],
+  [
+   "División Asturiana",
+   "Asturian Division"
+  ],
+  [
+   "División Littorio",
+   "Littorio Division"
+  ],
+  [
+   "División Marroquí",
+   "Moroccan Division"
+  ],
+  [
+   "División Santanderina",
+   "Santander Division"
+  ],
+  [
+   "División Vasca",
+   "Basque Division"
+  ],
+  [
+   "Agrupación de Divisiones de Enlace",
+   "Liaison Divisions Group"
+  ],
+  [
+   "Aviación hispano-alemana",
+   "Spanish-German Air Force"
+  ],
+  [
+   "Bandera de la Legión",
+   "Legion Bandera"
+  ],
+  [
+   "Blindados T-26",
+   "T-26 Tanks"
+  ],
+  [
+   "Brigada Blindada BT-5",
+   "BT-5 Armoured Brigade"
+  ],
+  [
+   "Cazas Chatos",
+   "Chato Fighters"
+  ],
+  [
+   "Cazas Moscas",
+   "Mosca Fighters"
+  ],
+  [
+   "Crucero ",
+   "Cruiser "
+  ],
+  [
+   "Cruceros",
+   "Cruisers"
+  ],
+  [
+   "Acorazado ",
+   "Battleship "
+  ],
+  [
+   "Destructores Velasco",
+   "Velasco Destroyers"
+  ],
+  [
+   "Destructores republicanos",
+   "Republican Destroyers"
+  ],
+  [
+   "Flotilla de destructores",
+   "Destroyer Flotilla"
+  ],
+  [
+   "Flotilla del Estrecho",
+   "Strait Flotilla"
+  ],
+  [
+   "Submarinos",
+   "Submarines"
+  ],
+  [
+   "Flechas Azules",
+   "Blue Arrows"
+  ],
+  [
+   "Legión Cóndor",
+   "Condor Legion"
+  ],
+  [
+   "Tabor de Regulares",
+   "Regulares Tabor"
+  ],
+  [
+   "Voluntarios Italianos",
+   "Italian Volunteers"
+  ],
+  [
+   "Brigada Internacional",
+   "International Brigade"
+  ],
+  [
+   "Brigada de Navarra",
+   "Navarre Brigade"
+  ],
+  [
+   "Últimas reservas Centro-Sur",
+   "Last Centre-South Reserves"
+  ],
+  [
+   "Últimos refuerzos soviéticos",
+   "Last Soviet Reinforcements"
+  ],
+  [
+   "Columna",
+   "Column"
+  ],
+  [
+   "Guarnición",
+   "Garrison"
+  ]
+ ],
+ "short_names": [
+  [
+   "Republican Destroyers",
+   "Destroyers"
+  ],
+  [
+   "Army of the ",
+   ""
+  ],
+  [
+   "Army of ",
+   ""
+  ],
+  [
+   " Army Corps",
+   " Corps"
+  ],
+  [
+   "Popular Army Division",
+   "PA Div."
+  ],
+  [
+   "Liaison Divisions Group",
+   "Liaison Gp."
+  ],
+  [
+   "Destroyer Flotilla",
+   "Destroyers"
+  ],
+  [
+   "Last Soviet Reinforcements",
+   "Soviet Rfts."
+  ],
+  [
+   "Spanish-German Air Force",
+   "Spanish-German"
+  ],
+  [
+   "Italian Volunteers",
+   "Ital. Vol."
+  ],
+  [
+   "International Brigade",
+   "IB"
+  ],
+  [
+   "Navarre Brigade",
+   "Navarre Br."
+  ],
+  [
+   "Last Centre-South Reserves",
+   "C-S Res."
+  ],
+  [
+   " Garrison",
+   ""
+  ],
+  [
+   " Squadron",
+   ""
+  ],
+  [
+   "Battleship ",
+   ""
+  ],
+  [
+   "Cruiser ",
+   ""
+  ],
+  [
+   "Almirante ",
+   "Alm. "
+  ],
+  [
+   " Flotilla",
+   ""
+  ],
+  [
+   " Armoured Brigade",
+   ""
+  ],
+  [
+   " Tanks",
+   ""
+  ],
+  [
+   " Fighters",
+   ""
+  ],
+  [
+   " Division",
+   " Div."
+  ],
+  [
+   " Column",
+   " Col."
+  ]
+ ]
+}

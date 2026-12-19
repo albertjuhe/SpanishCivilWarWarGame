@@ -1,0 +1,6363 @@
+{
+ "challenges": [
+  {
+   "title": "La pila",
+   "text": "Unas milicias defienden [b]Huelva[/b] y una columna republicana baja desde Aracena para socorrerlas. Toma la ciudad y consérvala hasta el final del segundo turno.",
+   "hint": "Reúne los dos ejércitos de África y la guarnición en la casilla junto a Huelva: atacan juntos, 4 + 4 + 2 = 10 contra 2, que con la ciudad queda en 4:1. Avanza con un ejército de 4, no con la guarnición, y deja la Columna de Sevilla cubriendo el norte.",
+   "lesson": "Hasta 3 fichas por casilla, y las fichas apiladas suman su fuerza. Quien avanza tras el combate es quien defenderá la casilla.",
+   "rounds": 2,
+   "ai": true,
+   "level": 1,
+   "enemy_rebuild": false,
+   "enemy_forts": false,
+   "recruit_pool": {
+    "NATIONALIST": {
+     "ARMY": 0,
+     "GARRISON": 0
+    },
+    "REPUBLICAN": {
+     "ARMY": 0,
+     "GARRISON": 0
+    }
+   },
+   "units": [
+    {
+     "id": "AFR1",
+     "name": "Ejército de África I",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      -7,
+      26
+     ]
+    },
+    {
+     "id": "AFR2",
+     "name": "Ejército de África II",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      -6,
+      25
+     ]
+    },
+    {
+     "id": "GAR",
+     "name": "Guarnición de Sevilla",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "SEV"
+    },
+    {
+     "id": "SEV",
+     "name": "Columna de Sevilla",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "SEV"
+    },
+    {
+     "id": "R_HUV",
+     "name": "Milicias de Huelva",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "HUV",
+     "no_rebuild": true
+    },
+    {
+     "id": "R_ARA",
+     "name": "Columna de Aracena",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      -6,
+      23
+     ],
+     "no_rebuild": true
+    }
+   ],
+   "goals": [
+    {
+     "type": "hold",
+     "city": "HUV"
+    }
+   ],
+   "id": "R01",
+   "tier": 1
+  },
+  {
+   "title": "Sin mojarse",
+   "text": "Conquista [b]Jaén[/b] en dos turnos. Al norte de la ciudad corre el Guadalquivir y desde Úbeda llega una columna de socorro. La República tiene cazas en Cartagena.",
+   "hint": "Atacar cruzando un río baja una columna, y sin puente no podrías entrar en la ciudad. Lleva la pila al oeste de Jaén cruzando el puente de Córdoba: allí no hay río. La Legión Cóndor apoya el ataque, pero antes tendrá que ganar el duelo con los cazas.",
+   "lesson": "Ciudad, montaña, río y fortificación bajan una columna cada uno. Elige bien desde dónde atacas.",
+   "rounds": 2,
+   "ai": true,
+   "level": 1,
+   "enemy_rebuild": false,
+   "enemy_forts": false,
+   "recruit_pool": {
+    "NATIONALIST": {
+     "ARMY": 0,
+     "GARRISON": 0
+    },
+    "REPUBLICAN": {
+     "ARMY": 0,
+     "GARRISON": 0
+    }
+   },
+   "units": [
+    {
+     "id": "AFR1",
+     "name": "Ejército de África I",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      1,
+      23
+     ]
+    },
+    {
+     "id": "AFR2",
+     "name": "Ejército de África II",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      1,
+      23
+     ]
+    },
+    {
+     "id": "AFR3",
+     "name": "Ejército de África III",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      1,
+      23
+     ]
+    },
+    {
+     "id": "AIR",
+     "name": "Legión Cóndor",
+     "faction": "NATIONALIST",
+     "category": "AIR",
+     "sub": "CONDOR",
+     "combat_strength": 4,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 4,
+     "position": "GRA",
+     "air_role": "FIGHTER",
+     "air_surface": 2
+    },
+    {
+     "id": "R_JAE",
+     "name": "Columna de Jaén",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "JAE",
+     "no_rebuild": true
+    },
+    {
+     "id": "R_UBE",
+     "name": "Columna de Úbeda",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      6,
+      24
+     ],
+     "no_rebuild": true
+    },
+    {
+     "id": "R_AIR",
+     "name": "Cazas de Cartagena",
+     "faction": "REPUBLICAN",
+     "category": "AIR",
+     "sub": "REGULAR",
+     "combat_strength": 1,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 8,
+     "position": "CAR",
+     "air_role": "FIGHTER",
+     "air_surface": 2,
+     "no_rebuild": true
+    }
+   ],
+   "cities": [
+    "SEV",
+    "CAD",
+    "ALG",
+    "CDB",
+    "GRA",
+    "CEU",
+    "MEL",
+    "HUV",
+    "JAE",
+    "MAL",
+    "ALM",
+    "CAR"
+   ],
+   "goals": [
+    {
+     "type": "own",
+     "city": "JAE"
+    }
+   ],
+   "id": "R02",
+   "tier": 1
+  },
+  {
+   "title": "Resistir en Jaén",
+   "side": "REPUBLICAN",
+   "text": "Juegas con la [b]República[/b]. Una pila nacional de fuerza 10 está al oeste de Jaén y la IA atacará cuando vea buena proporción. Resiste dos turnos. Tienes 3 PP y una columna cerca.",
+   "hint": "Mete la Columna de Úbeda en Jaén y fortifícala con los 3 PP: 10 contra 4 es 2:1, la ciudad y la fortificación lo bajan a 1:2, donde el atacante no puede ganar. Los cazas de Cartagena pueden quitarle el apoyo aéreo.",
+   "lesson": "Defender bien es sumar fuerza en la casilla y aprovechar el terreno: ciudad, río y fortificación.",
+   "start_round": 2,
+   "rounds": 2,
+   "points": 3,
+   "ai": true,
+   "level": 1,
+   "enemy_rebuild": false,
+   "enemy_forts": false,
+   "recruit_pool": {
+    "NATIONALIST": {
+     "ARMY": 0,
+     "GARRISON": 0
+    },
+    "REPUBLICAN": {
+     "ARMY": 0,
+     "GARRISON": 0
+    }
+   },
+   "cities": [
+    "SEV",
+    "CAD",
+    "ALG",
+    "CDB",
+    "GRA",
+    "CEU",
+    "MEL",
+    "HUV",
+    "JAE",
+    "MAL",
+    "ALM",
+    "CAR"
+   ],
+   "units": [
+    {
+     "id": "R_JAE",
+     "name": "Milicias de Jaén",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "JAE"
+    },
+    {
+     "id": "R_UBE",
+     "name": "Columna de Úbeda",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      5,
+      24
+     ]
+    },
+    {
+     "id": "R_AIR",
+     "name": "Cazas de Cartagena",
+     "faction": "REPUBLICAN",
+     "category": "AIR",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 8,
+     "position": "CAR",
+     "air_role": "FIGHTER",
+     "air_surface": 2
+    },
+    {
+     "id": "N_COL",
+     "name": "Columna de Córdoba",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      2,
+      24
+     ],
+     "no_rebuild": true
+    },
+    {
+     "id": "N_GAR",
+     "name": "Guarnición de Córdoba",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": [
+      2,
+      24
+     ],
+     "no_rebuild": true
+    },
+    {
+     "id": "N_AFR",
+     "name": "Ejército de África I",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      2,
+      24
+     ],
+     "no_rebuild": true
+    },
+    {
+     "id": "N_AIR",
+     "name": "Escuadrilla de Tablada",
+     "faction": "NATIONALIST",
+     "category": "AIR",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 4,
+     "position": "GRA",
+     "air_role": "FIGHTER",
+     "air_surface": 2,
+     "no_rebuild": true
+    }
+   ],
+   "goals": [
+    {
+     "type": "hold",
+     "city": "JAE"
+    }
+   ],
+   "id": "R03",
+   "tier": 1
+  },
+  {
+   "title": "Apoyo aéreo",
+   "text": "Tu pila está junto a [b]Málaga[/b], pero tus dos escuadrillas están en Ceuta, fuera de alcance, y en Málaga esperan cazas y una antiaérea republicanos. Tienes dos turnos.",
+   "hint": "En la fase de movimiento cambia cada escuadrilla a Cádiz: desde allí llegan a Málaga. Puedes bombardear la antiaérea con un avión en la fase de combate (dado 2/4/5), o aceptar el riesgo: su factor 4 puede derribar al avión que ataque. Antes del combate terrestre los aviones de los dos bandos se enfrentan en un duelo.",
+   "lesson": "Un avión cambia de base una vez por turno, a una ciudad propia con aeródromo o de 2 PP o más. Si los dos bandos tienen aviones al alcance, primero hay duelo aéreo. Las antiaéreas solo disparan a aviones.",
+   "rounds": 2,
+   "ai": true,
+   "level": 1,
+   "enemy_rebuild": false,
+   "enemy_forts": false,
+   "recruit_pool": {
+    "NATIONALIST": {
+     "ARMY": 0,
+     "GARRISON": 0
+    },
+    "REPUBLICAN": {
+     "ARMY": 0,
+     "GARRISON": 0
+    }
+   },
+   "territory": {
+    "NATIONALIST": [
+     [
+      -4,
+      29
+     ],
+     [
+      -5,
+      29
+     ]
+    ]
+   },
+   "units": [
+    {
+     "id": "AFR1",
+     "name": "Ejército de África I",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      -4,
+      29
+     ]
+    },
+    {
+     "id": "AFR2",
+     "name": "Ejército de África II",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      -4,
+      29
+     ]
+    },
+    {
+     "id": "TAB",
+     "name": "Tabor de Regulares",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      -4,
+      29
+     ]
+    },
+    {
+     "id": "AIR1",
+     "name": "Escuadrilla de Tablada",
+     "faction": "NATIONALIST",
+     "category": "AIR",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 5,
+     "position": "CEU",
+     "air_role": "FIGHTER_BOMBER",
+     "air_surface": 3
+    },
+    {
+     "id": "AIR2",
+     "name": "Escuadrilla Dragón",
+     "faction": "NATIONALIST",
+     "category": "AIR",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 5,
+     "position": "CEU",
+     "air_role": "FIGHTER",
+     "air_surface": 2
+    },
+    {
+     "id": "R_AA",
+     "name": "Antiaérea de Málaga",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "ANTIAIR",
+     "movement_allowance": 2,
+     "position": "MAL",
+     "no_rebuild": true
+    },
+    {
+     "id": "R_MAL",
+     "name": "Columna de Málaga",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "MAL",
+     "no_rebuild": true
+    },
+    {
+     "id": "R_MIL",
+     "name": "Milicias de Málaga",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "MAL",
+     "no_rebuild": true
+    },
+    {
+     "id": "R_AIR",
+     "name": "Cazas de Málaga",
+     "faction": "REPUBLICAN",
+     "category": "AIR",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 4,
+     "position": "MAL",
+     "air_role": "FIGHTER",
+     "air_surface": 2,
+     "no_rebuild": true
+    }
+   ],
+   "goals": [
+    {
+     "type": "own",
+     "city": "MAL"
+    }
+   ],
+   "id": "R04",
+   "tier": 2
+  },
+  {
+   "title": "Puente aéreo",
+   "text": "Julio de 1936. Tres unidades de África esperan en Ceuta. Toma [b]Huelva[/b] y [b]Málaga[/b] en tres turnos.\n\nEl puente aéreo especial lleva [b]dos ejércitos[/b] por turno a Sevilla o Cádiz. Para la tercera unidad tienes un [b]Junkers Ju 52[/b] de transporte.",
+   "hint": "Movimiento: selecciona cada ejército de Ceuta y toca Sevilla (en morado). El Tabor vuela con el Ju 52: selecciónalo y toca Sevilla, que tiene aeródromo. Tras el puente aéreo especial aún pueden andar; con el Ju 52 llegan sin PM. Una pila contra Huelva y otra contra Málaga.",
+   "lesson": "Un avión de transporte lleva una ficha de tierra de una base aérea propia a otra dentro de su alcance; la ficha llega sin PM y el avión gasta su cambio de base.",
+   "rounds": 3,
+   "ai": true,
+   "level": 1,
+   "enemy_rebuild": false,
+   "enemy_forts": false,
+   "recruit_pool": {
+    "NATIONALIST": {
+     "ARMY": 0,
+     "GARRISON": 0
+    },
+    "REPUBLICAN": {
+     "ARMY": 0,
+     "GARRISON": 0
+    }
+   },
+   "units": [
+    {
+     "id": "AFR1",
+     "name": "Ejército de África I",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "CEU"
+    },
+    {
+     "id": "AFR2",
+     "name": "Ejército de África II",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "CEU"
+    },
+    {
+     "id": "TAB",
+     "name": "Tabor de Regulares",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "CEU"
+    },
+    {
+     "id": "JU52",
+     "name": "Transporte Ju 52",
+     "faction": "NATIONALIST",
+     "category": "AIR",
+     "sub": "CONDOR",
+     "combat_strength": 1,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 8,
+     "position": "CEU",
+     "class": "TRANSPORT",
+     "air_role": "TRANSPORT",
+     "air_surface": 0
+    },
+    {
+     "id": "SEV",
+     "name": "Columna de Sevilla",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "SEV"
+    },
+    {
+     "id": "R_HUV",
+     "name": "Milicias de Huelva",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "HUV",
+     "no_rebuild": true
+    },
+    {
+     "id": "R_ARA",
+     "name": "Columna de Aracena",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      -6,
+      23
+     ],
+     "no_rebuild": true
+    },
+    {
+     "id": "R_MAL",
+     "name": "Columna de Málaga",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "MAL",
+     "no_rebuild": true
+    },
+    {
+     "id": "R_MIL",
+     "name": "Milicias de Málaga",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 1,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "MAL",
+     "no_rebuild": true
+    }
+   ],
+   "goals": [
+    {
+     "type": "own",
+     "city": "HUV"
+    },
+    {
+     "type": "own",
+     "city": "MAL"
+    }
+   ],
+   "id": "R05",
+   "tier": 2
+  },
+  {
+   "title": "La ofensiva de Córdoba",
+   "side": "REPUBLICAN",
+   "text": "Agosto de 1936. La columna de Miaja baja de Sierra Morena hacia [b]Córdoba[/b]. Tómala en tres turnos.\n\nLos nacionales mandarán socorro desde Sevilla por la orilla sur del Guadalquivir, que solo se cruza por los puentes.",
+   "hint": "Turno 1: en la fase de combate selecciona los Katiuskas, pulsa Bombardear y toca la casilla de la otra orilla, al suroeste de Córdoba: vuela ese puente (si tocas Córdoba volarías el del este). Sin él, el socorro de Sevilla tendrá que dar un rodeo o atacar cruzando el río. Córdoba tiene una antiaérea: puedes bombardearla primero o atacar desde el norte, donde no hay río, y dejar que los cazas disputen el cielo.",
+   "lesson": "Un bombardero puede volar puentes o atacar tropas, barcos y aviones a distancia, pero las antiaéreas disparan solo a aviones y su factor aire-superficie las hace peligrosas. Cortar el camino de los refuerzos aísla el campo de batalla.",
+   "start_round": 2,
+   "rounds": 3,
+   "ai": true,
+   "level": 1,
+   "enemy_rebuild": false,
+   "enemy_forts": false,
+   "cities": [
+    "SEV",
+    "CAD",
+    "ALG",
+    "CDB",
+    "GRA",
+    "CEU",
+    "MEL",
+    "HUV",
+    "JAE",
+    "MAL",
+    "ALM",
+    "CAR"
+   ],
+   "recruit_pool": {
+    "NATIONALIST": {
+     "ARMY": 0,
+     "GARRISON": 0
+    },
+    "REPUBLICAN": {
+     "ARMY": 0,
+     "GARRISON": 0
+    }
+   },
+   "units": [
+    {
+     "id": "R_MIA",
+     "name": "Columna Miaja",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      1,
+      22
+     ]
+    },
+    {
+     "id": "R_ALC",
+     "name": "Columna de Alcoy",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      1,
+      22
+     ]
+    },
+    {
+     "id": "R_MON",
+     "name": "Columna de Montoro",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      -1,
+      23
+     ]
+    },
+    {
+     "id": "R_AND",
+     "name": "Columna de Andújar",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      -1,
+      23
+     ]
+    },
+    {
+     "id": "R_BOM",
+     "name": "Bombarderos Katiuska",
+     "faction": "REPUBLICAN",
+     "category": "AIR",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 11,
+     "position": "CAR",
+     "air_role": "BOMBER",
+     "air_surface": 4
+    },
+    {
+     "id": "R_CAZ",
+     "name": "Cazas de Cartagena",
+     "faction": "REPUBLICAN",
+     "category": "AIR",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 11,
+     "position": "CAR",
+     "air_role": "FIGHTER",
+     "air_surface": 2
+    },
+    {
+     "id": "N_GAR",
+     "name": "Guarnición de Córdoba",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "CDB",
+     "no_rebuild": true
+    },
+    {
+     "id": "N_COL",
+     "name": "Columna de Córdoba",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "CDB",
+     "no_rebuild": true
+    },
+    {
+     "id": "N_VAR",
+     "name": "Columna Varela",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "SEV",
+     "no_rebuild": true
+    },
+    {
+     "id": "N_SEV",
+     "name": "Columna de Sevilla",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      -6,
+      26
+     ],
+     "no_rebuild": true
+    },
+    {
+     "id": "N_AA",
+     "name": "Antiaérea de Córdoba",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "ANTIAIR",
+     "movement_allowance": 2,
+     "position": "CDB",
+     "no_rebuild": true
+    },
+    {
+     "id": "N_AIR",
+     "name": "Escuadrilla de Tablada",
+     "faction": "NATIONALIST",
+     "category": "AIR",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 6,
+     "position": "SEV",
+     "air_role": "FIGHTER",
+     "air_surface": 2,
+     "no_rebuild": true
+    }
+   ],
+   "goals": [
+    {
+     "type": "own",
+     "city": "CDB"
+    }
+   ],
+   "id": "R06",
+   "tier": 2
+  },
+  {
+   "title": "Escolta",
+   "text": "Un crucero y unos destructores republicanos vigilan Málaga. Si tu convoy pasa a su lado, lo interceptarán. Toma [b]Málaga[/b] en tres turnos.",
+   "hint": "Primero el mar: junta el crucero y los destructores en la misma casilla junto a un barco enemigo y atácalo; la escuadrilla de Cádiz también ayuda. Con el mar limpio, embarca el ejército en Algeciras, navega junto a Málaga y desembarca con los barcos de guerra al lado.",
+   "lesson": "Primero se gana el mar y después se desembarca. Un convoy interceptado puede hundirse con sus tropas.",
+   "rounds": 3,
+   "ai": true,
+   "level": 1,
+   "enemy_rebuild": false,
+   "enemy_forts": false,
+   "recruit_pool": {
+    "NATIONALIST": {
+     "ARMY": 0,
+     "GARRISON": 0
+    },
+    "REPUBLICAN": {
+     "ARMY": 0,
+     "GARRISON": 0
+    }
+   },
+   "units": [
+    {
+     "id": "AFR1",
+     "name": "Ejército de África I",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "ALG"
+    },
+    {
+     "id": "AFR2",
+     "name": "Ejército de África II",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "ALG"
+    },
+    {
+     "id": "FLT",
+     "name": "Flotilla del Estrecho",
+     "faction": "NATIONALIST",
+     "category": "NAVAL",
+     "sub": "REGULAR",
+     "combat_strength": 1,
+     "type": "NAVAL",
+     "movement_allowance": 3,
+     "position": "ALG",
+     "class": "TRANSPORT",
+     "air_surface": 1
+    },
+    {
+     "id": "CRU",
+     "name": "Crucero Canarias",
+     "faction": "NATIONALIST",
+     "category": "NAVAL",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "NAVAL",
+     "movement_allowance": 4,
+     "position": "ALG",
+     "class": "CRUISER",
+     "air_surface": 3
+    },
+    {
+     "id": "DES",
+     "name": "Destructores Velasco",
+     "faction": "NATIONALIST",
+     "category": "NAVAL",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "NAVAL",
+     "movement_allowance": 4,
+     "position": "ALG",
+     "class": "DESTROYER",
+     "air_surface": 2
+    },
+    {
+     "id": "AIR",
+     "name": "Escuadrilla de Tablada",
+     "faction": "NATIONALIST",
+     "category": "AIR",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 6,
+     "position": "CAD",
+     "air_role": "FIGHTER",
+     "air_surface": 2
+    },
+    {
+     "id": "R_CRU",
+     "name": "Crucero Libertad",
+     "faction": "REPUBLICAN",
+     "category": "NAVAL",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "NAVAL",
+     "movement_allowance": 4,
+     "position": [
+      -4,
+      31
+     ],
+     "class": "CRUISER",
+     "air_surface": 3,
+     "no_rebuild": true
+    },
+    {
+     "id": "R_DES",
+     "name": "Destructores Lepanto",
+     "faction": "REPUBLICAN",
+     "category": "NAVAL",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "NAVAL",
+     "movement_allowance": 4,
+     "position": [
+      -2,
+      30
+     ],
+     "class": "DESTROYER",
+     "air_surface": 2,
+     "no_rebuild": true
+    },
+    {
+     "id": "R_MAL",
+     "name": "Guarnición de Málaga",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "MAL",
+     "no_rebuild": true
+    },
+    {
+     "id": "R_COL",
+     "name": "Columna de Málaga",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "MAL",
+     "no_rebuild": true
+    }
+   ],
+   "goals": [
+    {
+     "type": "own",
+     "city": "MAL"
+    }
+   ],
+   "id": "R07",
+   "tier": 3
+  },
+  {
+   "title": "Desembarco en Almería",
+   "text": "Málaga ya es nacional. Por tierra, [b]Almería[/b] queda lejos, tras las sierras. Llévate dos ejércitos por mar y toma la ciudad en tres turnos.\n\nUnos destructores republicanos patrullan delante del puerto.",
+   "hint": "Turno 1: embarca los dos ejércitos en el transporte y navega hacia el este con el crucero delante. Hunde o aparta a los destructores antes de pasar a su lado. Junto a Almería, el crucero bombardea la ciudad (hasta 2 casillas) y luego asalta desde el transporte: los barcos al lado suman su fuerza.",
+   "lesson": "El desembarco anfibio baja una columna. El bombardeo previo y los barcos de apoyo lo compensan.",
+   "rounds": 3,
+   "ai": true,
+   "level": 1,
+   "enemy_rebuild": false,
+   "enemy_forts": false,
+   "recruit_pool": {
+    "NATIONALIST": {
+     "ARMY": 0,
+     "GARRISON": 0
+    },
+    "REPUBLICAN": {
+     "ARMY": 0,
+     "GARRISON": 0
+    }
+   },
+   "control": {
+    "MAL": "NATIONALIST"
+   },
+   "units": [
+    {
+     "id": "AFR1",
+     "name": "Ejército de África I",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "MAL"
+    },
+    {
+     "id": "AFR2",
+     "name": "Ejército de África II",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "MAL"
+    },
+    {
+     "id": "TRA",
+     "name": "Transporte Ciudad de Ceuta",
+     "faction": "NATIONALIST",
+     "category": "NAVAL",
+     "sub": "REGULAR",
+     "combat_strength": 1,
+     "type": "NAVAL",
+     "movement_allowance": 3,
+     "position": "MAL",
+     "class": "TRANSPORT",
+     "air_surface": 1
+    },
+    {
+     "id": "CRU",
+     "name": "Crucero Canarias",
+     "faction": "NATIONALIST",
+     "category": "NAVAL",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "NAVAL",
+     "movement_allowance": 4,
+     "position": [
+      -2,
+      30
+     ],
+     "class": "CRUISER",
+     "air_surface": 3
+    },
+    {
+     "id": "N_GAR",
+     "name": "Guarnición de Málaga",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "MAL"
+    },
+    {
+     "id": "R_ALM",
+     "name": "Milicias de Almería",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "ALM",
+     "no_rebuild": true
+    },
+    {
+     "id": "R_COL",
+     "name": "Columna de Almería",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "ALM",
+     "no_rebuild": true
+    },
+    {
+     "id": "R_GUA",
+     "name": "Columna de Guadix",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      4,
+      27
+     ],
+     "no_rebuild": true
+    },
+    {
+     "id": "R_DES",
+     "name": "Destructores Lepanto",
+     "faction": "REPUBLICAN",
+     "category": "NAVAL",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "NAVAL",
+     "movement_allowance": 4,
+     "position": [
+      3,
+      30
+     ],
+     "class": "DESTROYER",
+     "air_surface": 2,
+     "no_rebuild": true
+    }
+   ],
+   "goals": [
+    {
+     "type": "own",
+     "city": "ALM"
+    }
+   ],
+   "id": "R08",
+   "tier": 3
+  },
+  {
+   "title": "El bloqueo del Estrecho",
+   "side": "REPUBLICAN",
+   "text": "Juegas con la [b]República[/b]. Tres ejércitos de África esperan en Ceuta para cruzar el Estrecho y atacar [b]Málaga[/b]. El puente aéreo ya no funciona: solo pueden pasar por mar.\n\nConserva Málaga tres turnos.",
+   "hint": "Tus barcos interceptan a todo convoy que entre en una casilla vecina. Pon el crucero y los destructores juntos entre Ceuta y la costa, lejos del Crucero Canarias, y ataca el transporte si puedes. En tierra, mete la columna de Ronda en Málaga.",
+   "lesson": "El dominio del mar decide si el enemigo puede trasladar tropas. Un solo transporte hundido vale por dos ejércitos.",
+   "start_round": 3,
+   "rounds": 3,
+   "ai": true,
+   "level": 1,
+   "enemy_rebuild": false,
+   "enemy_forts": false,
+   "recruit_pool": {
+    "NATIONALIST": {
+     "ARMY": 0,
+     "GARRISON": 0
+    },
+    "REPUBLICAN": {
+     "ARMY": 0,
+     "GARRISON": 0
+    }
+   },
+   "units": [
+    {
+     "id": "R_CRU",
+     "name": "Crucero Libertad",
+     "faction": "REPUBLICAN",
+     "category": "NAVAL",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "NAVAL",
+     "movement_allowance": 4,
+     "position": [
+      -4,
+      31
+     ],
+     "class": "CRUISER",
+     "air_surface": 3
+    },
+    {
+     "id": "R_DES",
+     "name": "Destructores Lepanto",
+     "faction": "REPUBLICAN",
+     "category": "NAVAL",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "NAVAL",
+     "movement_allowance": 4,
+     "position": [
+      -5,
+      31
+     ],
+     "class": "DESTROYER",
+     "air_surface": 2
+    },
+    {
+     "id": "R_SUB",
+     "name": "Submarino B-1",
+     "faction": "REPUBLICAN",
+     "category": "NAVAL",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "NAVAL",
+     "movement_allowance": 4,
+     "position": [
+      -2,
+      32
+     ],
+     "class": "SUBMARINE",
+     "air_surface": 2
+    },
+    {
+     "id": "R_MAL",
+     "name": "Columna de Málaga",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "MAL"
+    },
+    {
+     "id": "R_MIL",
+     "name": "Milicias de Málaga",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "MAL"
+    },
+    {
+     "id": "R_RON",
+     "name": "Columna de Ronda",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      -4,
+      28
+     ]
+    },
+    {
+     "id": "N_AFR1",
+     "name": "Ejército de África I",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "CEU",
+     "no_rebuild": true
+    },
+    {
+     "id": "N_AFR2",
+     "name": "Ejército de África II",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "CEU",
+     "no_rebuild": true
+    },
+    {
+     "id": "N_AFR3",
+     "name": "Ejército de África III",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "CEU",
+     "no_rebuild": true
+    },
+    {
+     "id": "N_TRA",
+     "name": "Flotilla del Estrecho",
+     "faction": "NATIONALIST",
+     "category": "NAVAL",
+     "sub": "REGULAR",
+     "combat_strength": 1,
+     "type": "NAVAL",
+     "movement_allowance": 3,
+     "position": "CEU",
+     "class": "TRANSPORT",
+     "air_surface": 1,
+     "no_rebuild": true
+    },
+    {
+     "id": "N_TR2",
+     "name": "Transporte Ciudad de Cádiz",
+     "faction": "NATIONALIST",
+     "category": "NAVAL",
+     "sub": "REGULAR",
+     "combat_strength": 1,
+     "type": "NAVAL",
+     "movement_allowance": 3,
+     "position": "CEU",
+     "class": "TRANSPORT",
+     "air_surface": 1,
+     "no_rebuild": true
+    },
+    {
+     "id": "N_CAN",
+     "name": "Crucero Canarias",
+     "faction": "NATIONALIST",
+     "category": "NAVAL",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "NAVAL",
+     "movement_allowance": 4,
+     "position": "CAD",
+     "class": "CRUISER",
+     "air_surface": 3,
+     "no_rebuild": true
+    },
+    {
+     "id": "N_COL",
+     "name": "Columna de Algeciras",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "ALG",
+     "no_rebuild": true
+    }
+   ],
+   "goals": [
+    {
+     "type": "hold",
+     "city": "MAL"
+    }
+   ],
+   "id": "R09",
+   "tier": 3
+  },
+  {
+   "title": "Volar el puente",
+   "side": "REPUBLICAN",
+   "text": "Agosto de 1936. La columna de Yagüe sube hacia [b]Badajoz[/b]. El Guadiana solo se cruza por dos puentes: el de la ciudad y el de Medellín, al este.\n\nTienes [b]un solo equipo de ingenieros[/b]. Resiste cuatro turnos. La IA nacional juega de verdad y trae [b]zapadores[/b] que tienden puentes.",
+   "hint": "El puente peligroso es el de Medellín: por ahí los nacionales cruzan sin mojarse. Turno 1: lleva los ingenieros a la casilla de la Columna de Mérida, pulsa Puentes y vuela Medellín; mete la columna en Badajoz. Turno 2: vuelve a Badajoz y vuela el puente de la ciudad. Turno 3: los zapadores nacionales habrán tendido un puente al este de Badajoz; ve a la orilla norte de ese puente y vuélalo. Si sus zapadores cruzan, cortan el suministro de la ciudad y su defensa cae a la mitad.",
+   "lesson": "Un río sin puentes es una muralla: se puede atacar a través de él, pero el vencedor no puede avanzar.",
+   "rounds": 4,
+   "ai": true,
+   "level": 1,
+   "enemy_rebuild": false,
+   "cities": [
+    "BAD",
+    "CAC",
+    "SEV",
+    "CIU",
+    "HUV",
+    "MAD",
+    "TOL"
+   ],
+   "territory": {
+    "REPUBLICAN": [
+     [
+      -1,
+      19
+     ],
+     [
+      0,
+      19
+     ],
+     [
+      1,
+      19
+     ]
+    ]
+   },
+   "extra_bridges": [
+    [
+     -1,
+     19,
+     -1,
+     20
+    ]
+   ],
+   "marks": [
+    [
+     -1,
+     19
+    ],
+    [
+     -3,
+     20
+    ]
+   ],
+   "units": [
+    {
+     "id": "R_ENG",
+     "name": "Zapadores de Badajoz",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 1,
+     "type": "ENGINEER",
+     "movement_allowance": 2,
+     "position": "BAD"
+    },
+    {
+     "id": "R_MIL",
+     "name": "Milicias de Badajoz",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "BAD"
+    },
+    {
+     "id": "R_MER",
+     "name": "Columna de Mérida",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      -1,
+      19
+     ]
+    },
+    {
+     "id": "N_ASE",
+     "name": "Columna Asensio",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      -3,
+      21
+     ],
+     "no_rebuild": true
+    },
+    {
+     "id": "N_CAS",
+     "name": "Columna Castejón",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      -1,
+      21
+     ],
+     "no_rebuild": true
+    },
+    {
+     "id": "N_TEL",
+     "name": "Columna Tella",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      -2,
+      21
+     ],
+     "no_rebuild": true
+    },
+    {
+     "id": "N_ENG",
+     "name": "Zapadores de Yagüe",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 1,
+     "type": "ENGINEER",
+     "movement_allowance": 2,
+     "position": [
+      -2,
+      23
+     ],
+     "no_rebuild": true
+    },
+    {
+     "id": "N_AIR",
+     "name": "Escuadrilla de Tablada",
+     "faction": "NATIONALIST",
+     "category": "AIR",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 8,
+     "position": "SEV",
+     "air_role": "FIGHTER",
+     "air_surface": 2,
+     "no_rebuild": true
+    }
+   ],
+   "goals": [
+    {
+     "type": "hold",
+     "city": "BAD"
+    }
+   ],
+   "id": "R10",
+   "tier": 4
+  },
+  {
+   "title": "Tender un puente",
+   "text": "Los republicanos han volado el puente de Badajoz. Aunque ganes un combate a través del río, [b]no podrás entrar[/b] en la ciudad. Tus ingenieros pueden tender un puente nuevo, pero los zapadores republicanos intentarán volarlo.\n\nToma Badajoz en tres turnos.",
+   "hint": "Primero los ingenieros: pulsa Puentes y tiende el puente hacia el norte, al este de Badajoz. Luego cruza con las columnas a esa casilla y ataca desde allí, sin río. Al otro lado del río cortas el suministro de la ciudad y su defensa queda a la mitad. Si el puente cae, tiéndelo otra vez.",
+   "lesson": "El orden importa: el puente se tiende antes de mover a las tropas que lo usarán.",
+   "rounds": 3,
+   "ai": true,
+   "level": 1,
+   "enemy_rebuild": false,
+   "cities": [
+    "BAD",
+    "CAC",
+    "SEV",
+    "CIU",
+    "HUV"
+   ],
+   "territory": {
+    "REPUBLICAN": [
+     [
+      -1,
+      19
+     ],
+     [
+      0,
+      19
+     ],
+     [
+      1,
+      19
+     ]
+    ]
+   },
+   "destroyed_bridges": [
+    [
+     -3,
+     19,
+     -3,
+     20
+    ]
+   ],
+   "units": [
+    {
+     "id": "ENG",
+     "name": "Zapadores de la Legión",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 1,
+     "type": "ENGINEER",
+     "movement_allowance": 2,
+     "position": [
+      -2,
+      20
+     ]
+    },
+    {
+     "id": "AFR1",
+     "name": "Columna Asensio",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      -2,
+      21
+     ]
+    },
+    {
+     "id": "AFR2",
+     "name": "Columna Castejón",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      -1,
+      21
+     ]
+    },
+    {
+     "id": "TAB",
+     "name": "Columna Tella",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      -3,
+      21
+     ]
+    },
+    {
+     "id": "AIR",
+     "name": "Escuadrilla de Tablada",
+     "faction": "NATIONALIST",
+     "category": "AIR",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 8,
+     "position": "SEV",
+     "air_role": "FIGHTER",
+     "air_surface": 2
+    },
+    {
+     "id": "R_MIL",
+     "name": "Milicias de Badajoz",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "BAD",
+     "no_rebuild": true
+    },
+    {
+     "id": "R_ASA",
+     "name": "Guardia de Asalto",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "BAD",
+     "no_rebuild": true
+    },
+    {
+     "id": "R_CAR",
+     "name": "Carabineros de Badajoz",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "BAD",
+     "no_rebuild": true
+    },
+    {
+     "id": "R_ENG",
+     "name": "Zapadores de Badajoz",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 1,
+     "type": "ENGINEER",
+     "movement_allowance": 2,
+     "position": [
+      0,
+      19
+     ],
+     "no_rebuild": true
+    }
+   ],
+   "reserve": [
+    {
+     "id": "R_MER",
+     "name": "Columna de Mérida",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "entry_turn": 2,
+     "spawn": [
+      "BAD"
+     ]
+    }
+   ],
+   "goals": [
+    {
+     "type": "own",
+     "city": "BAD"
+    }
+   ],
+   "id": "R11",
+   "tier": 4
+  },
+  {
+   "title": "El Alcázar de Toledo",
+   "text": "Septiembre de 1936. Toma [b]Toledo[/b] en cuatro turnos. Madrid enviará columnas de socorro, y el Tajo rodea la ciudad por el sur y el este: solo se entra desde el norte y el oeste.",
+   "hint": "Cruza por los puentes de Talavera. Pon una pila en la carretera de Madrid, al nordeste de Toledo: frena los refuerzos y corta el suministro. Bombardea con la artillería y asalta desde el norte cuando el defensor esté aislado.",
+   "lesson": "Aislar la ciudad antes del asalto vale más que llegar el primero.",
+   "rounds": 4,
+   "ai": true,
+   "level": 1,
+   "points": 3,
+   "enemy_rebuild": false,
+   "cities": [
+    "MAD",
+    "TOL",
+    "GUA",
+    "TAL",
+    "AVI",
+    "SEG",
+    "CUE",
+    "SAL",
+    "VAL",
+    "CIU",
+    "ALB",
+    "CAC"
+   ],
+   "control": {
+    "TAL": "NATIONALIST"
+   },
+   "recruit_pool": {
+    "NATIONALIST": {
+     "ARMY": 0,
+     "GARRISON": 0
+    },
+    "REPUBLICAN": {
+     "ARMY": 0,
+     "GARRISON": 0
+    }
+   },
+   "units": [
+    {
+     "id": "ASE",
+     "name": "Columna Asensio",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "TAL"
+    },
+    {
+     "id": "CAS",
+     "name": "Columna Castejón",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "TAL"
+    },
+    {
+     "id": "TEL",
+     "name": "Columna Tella",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      4,
+      15
+     ]
+    },
+    {
+     "id": "ART",
+     "name": "Artillería pesada",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARTILLERY",
+     "movement_allowance": 2,
+     "position": [
+      4,
+      15
+     ]
+    },
+    {
+     "id": "AVI",
+     "name": "Columna de Ávila",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "AVI"
+    },
+    {
+     "id": "AIR",
+     "name": "Escuadrilla de Tablada",
+     "faction": "NATIONALIST",
+     "category": "AIR",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 6,
+     "position": "SAL",
+     "air_role": "BOMBER",
+     "air_surface": 4
+    },
+    {
+     "id": "R_TOL",
+     "name": "Columna de Toledo",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "TOL",
+     "no_rebuild": true
+    },
+    {
+     "id": "R_MIL",
+     "name": "Milicias de Toledo",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "TOL",
+     "no_rebuild": true
+    },
+    {
+     "id": "R_MAD",
+     "name": "Milicias de Madrid",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "MAD",
+     "no_rebuild": true
+    },
+    {
+     "id": "R_MAN",
+     "name": "Columna Mangada",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      8,
+      14
+     ],
+     "no_rebuild": true
+    },
+    {
+     "id": "R_AIR",
+     "name": "Escuadrilla de Getafe",
+     "faction": "REPUBLICAN",
+     "category": "AIR",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 6,
+     "position": "MAD",
+     "air_role": "FIGHTER",
+     "air_surface": 2,
+     "no_rebuild": true
+    }
+   ],
+   "reserve": [
+    {
+     "id": "R_ROS",
+     "name": "Columna del Rosal",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "entry_turn": 2,
+     "spawn": [
+      "MAD"
+     ]
+    },
+    {
+     "id": "R_DUR",
+     "name": "Columna Durruti",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "entry_turn": 3,
+     "spawn": [
+      "MAD",
+      "GUA"
+     ]
+    }
+   ],
+   "goals": [
+    {
+     "type": "own",
+     "city": "TOL"
+    }
+   ],
+   "id": "R12",
+   "tier": 4
+  },
+  {
+   "title": "Fuego de artillería",
+   "text": "Jaén está defendida por dos fichas que suman 5 y la República tiene artillería en la ciudad. Tu pila de 11 solo saca 1:1 contra ella. Tienes tres turnos y la IA juega al máximo nivel.\n\nLa [b]Artillería pesada[/b] dispara a 2 casillas o menos en la fase de combate.",
+   "hint": "En combate, selecciona la artillería, pulsa Bombardear y toca Jaén: con 2, 4 o 5 elimina la ficha más débil. Después ataca con la pila. Cuidado: su artillería también puede bombardear tu pila. Si falla, bombardea otra vez el turno siguiente antes de que llegue la columna de Úbeda.",
+   "lesson": "Bombardear antes de asaltar debilita al defensor sin arriesgar tus tropas.",
+   "rounds": 3,
+   "ai": true,
+   "level": 2,
+   "units": [
+    {
+     "id": "ART",
+     "name": "Artillería pesada de Córdoba",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARTILLERY",
+     "movement_allowance": 2,
+     "position": [
+      1,
+      24
+     ]
+    },
+    {
+     "id": "AFR1",
+     "name": "Ejército de África I",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      2,
+      24
+     ]
+    },
+    {
+     "id": "CDB",
+     "name": "Columna de Córdoba",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      2,
+      24
+     ]
+    },
+    {
+     "id": "GRA",
+     "name": "Columna de Granada",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      2,
+      24
+     ]
+    },
+    {
+     "id": "R_JAE",
+     "name": "Columna de Jaén",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "JAE"
+    },
+    {
+     "id": "R_MIL",
+     "name": "Milicias de Jaén",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "JAE"
+    },
+    {
+     "id": "R_ART",
+     "name": "Artillería de Jaén",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "ARTILLERY",
+     "movement_allowance": 2,
+     "position": "JAE"
+    }
+   ],
+   "reserve": [
+    {
+     "id": "R_UBE",
+     "name": "Columna de Úbeda",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "entry_turn": 2,
+     "spawn": [
+      "JAE"
+     ]
+    }
+   ],
+   "goals": [
+    {
+     "type": "own",
+     "city": "JAE"
+    }
+   ],
+   "id": "R13",
+   "tier": 5
+  },
+  {
+   "title": "Los tanques de Seseña",
+   "side": "REPUBLICAN",
+   "text": "Octubre de 1936. Llegan los primeros [b]blindados soviéticos[/b]. Las columnas africanas están a las puertas de Madrid y ya han tomado Toledo.\n\nRecupera [b]Toledo[/b] en cuatro turnos sin perder [b]Madrid[/b]. Desde el turno 4 las carreteras están abiertas.",
+   "hint": "La carretera Madrid–Toledo da +2 PM a quien empieza con todos sus PM y la sigue. Rompe primero la pila de Seseña con los blindados, la Brigada y el apoyo de la artillería. Toledo está fortificada y tiene el Tajo al sur y al este: atácala desde el norte o el oeste, mejor cuando la hayas aislado. Deja siempre dos fichas en Madrid.",
+   "lesson": "Los blindados siguen las reglas de los ejércitos, pero no pueden volar en avión. Las carreteras multiplican su alcance.",
+   "start_round": 4,
+   "rounds": 4,
+   "ai": true,
+   "level": 2,
+   "points": 0,
+   "ai_attack_column": 2,
+   "cities": [
+    "MAD",
+    "TOL",
+    "GUA",
+    "TAL",
+    "AVI",
+    "SEG",
+    "CUE",
+    "SAL",
+    "VAL",
+    "CIU",
+    "ALB",
+    "CAC"
+   ],
+   "control": {
+    "TOL": "NATIONALIST",
+    "TAL": "NATIONALIST"
+   },
+   "fortifications": {
+    "TOL": "NATIONALIST"
+   },
+   "recruit_pool": {
+    "NATIONALIST": {
+     "ARMY": 0,
+     "GARRISON": 0
+    },
+    "REPUBLICAN": {
+     "ARMY": 0,
+     "GARRISON": 0
+    }
+   },
+   "units": [
+    {
+     "id": "R_BLI",
+     "name": "Blindados soviéticos",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "MAD",
+     "armored": true
+    },
+    {
+     "id": "R_LIS",
+     "name": "Columna Líster",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "MAD"
+    },
+    {
+     "id": "R_MIL",
+     "name": "Milicias de Madrid",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "MAD"
+    },
+    {
+     "id": "R_BI",
+     "name": "XI Brigada Internacional",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "BI",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      9,
+      15
+     ]
+    },
+    {
+     "id": "R_ART",
+     "name": "Artillería de Madrid",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARTILLERY",
+     "movement_allowance": 2,
+     "position": [
+      8,
+      14
+     ]
+    },
+    {
+     "id": "R_CHA",
+     "name": "Cazas Chatos",
+     "faction": "REPUBLICAN",
+     "category": "AIR",
+     "sub": "USSR",
+     "combat_strength": 3,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 7,
+     "position": "MAD",
+     "air_role": "FIGHTER_BOMBER",
+     "air_surface": 3
+    },
+    {
+     "id": "N_VAR",
+     "name": "Columna Varela",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      8,
+      15
+     ]
+    },
+    {
+     "id": "N_CAS",
+     "name": "Columna Castejón",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      8,
+      15
+     ]
+    },
+    {
+     "id": "N_ASE",
+     "name": "Columna Asensio",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      7,
+      15
+     ]
+    },
+    {
+     "id": "N_TEL",
+     "name": "Columna Tella",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "TOL"
+    },
+    {
+     "id": "N_GAR",
+     "name": "Guarnición de Toledo",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "TOL"
+    },
+    {
+     "id": "N_CON",
+     "name": "Legión Cóndor",
+     "faction": "NATIONALIST",
+     "category": "AIR",
+     "sub": "CONDOR",
+     "combat_strength": 3,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 8,
+     "position": "SAL",
+     "air_role": "BOMBER",
+     "air_surface": 4
+    }
+   ],
+   "reserve": [
+    {
+     "id": "N_BAR",
+     "name": "Columna Barrón",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "entry_turn": 5,
+     "spawn": [
+      "TAL",
+      "TOL"
+     ]
+    }
+   ],
+   "goals": [
+    {
+     "type": "own",
+     "city": "TOL"
+    },
+    {
+     "type": "hold",
+     "city": "MAD"
+    }
+   ],
+   "id": "R14",
+   "tier": 5
+  },
+  {
+   "title": "La sierra de Granada",
+   "side": "REPUBLICAN",
+   "text": "Agosto de 1936. [b]Granada[/b] ha quedado nacional, rodeada de sierras republicanas. Tómala en cuatro turnos antes de que llegue la columna de socorro de Varela.\n\nGranada está en plena montaña.",
+   "hint": "Las guarniciones no pueden entrar en montaña y la montaña cuesta 2 PM: las milicias no te sirven para el asalto. Corta primero el camino del oeste con una columna y bombardea con la artillería. Asalta con las columnas desde las casillas de llano del sur, junto a la costa de Motril.",
+   "lesson": "Montaña: cuesta 2 PM, prohibida para guarniciones y baja una columna a quien ataque allí.",
+   "start_round": 2,
+   "rounds": 4,
+   "ai": true,
+   "level": 2,
+   "ai_attack_column": 2,
+   "recruit_pool": {
+    "NATIONALIST": {
+     "ARMY": 0,
+     "GARRISON": 0
+    },
+    "REPUBLICAN": {
+     "ARMY": 0,
+     "GARRISON": 0
+    }
+   },
+   "units": [
+    {
+     "id": "R_MAR",
+     "name": "Columna Maroto",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      3,
+      28
+     ]
+    },
+    {
+     "id": "R_ALM",
+     "name": "Columna de Almería",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      4,
+      27
+     ]
+    },
+    {
+     "id": "R_JAE",
+     "name": "Columna de Jaén",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      4,
+      25
+     ]
+    },
+    {
+     "id": "R_GUA",
+     "name": "Milicias de Guadix",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": [
+      4,
+      27
+     ]
+    },
+    {
+     "id": "R_ART",
+     "name": "Artillería de Motril",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARTILLERY",
+     "movement_allowance": 2,
+     "position": [
+      3,
+      28
+     ]
+    },
+    {
+     "id": "R_AIR",
+     "name": "Escuadrilla de Málaga",
+     "faction": "REPUBLICAN",
+     "category": "AIR",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 6,
+     "position": "MAL",
+     "air_role": "FIGHTER",
+     "air_surface": 2
+    },
+    {
+     "id": "N_GAR",
+     "name": "Guarnición de Granada",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "GRA"
+    },
+    {
+     "id": "N_COL",
+     "name": "Columna de Granada",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "GRA"
+    },
+    {
+     "id": "N_VAR",
+     "name": "Columna Varela",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      -1,
+      26
+     ]
+    },
+    {
+     "id": "N_AIR",
+     "name": "Escuadrilla de Tablada",
+     "faction": "NATIONALIST",
+     "category": "AIR",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 8,
+     "position": "SEV",
+     "air_role": "FIGHTER",
+     "air_surface": 2
+    }
+   ],
+   "reserve": [
+    {
+     "id": "N_LOJ",
+     "name": "Columna de Loja",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "entry_turn": 3,
+     "spawn": [
+      "SEV",
+      "CDB"
+     ]
+    }
+   ],
+   "goals": [
+    {
+     "type": "own",
+     "city": "GRA"
+    }
+   ],
+   "id": "R15",
+   "tier": 5
+  },
+  {
+   "title": "Cerco y asalto",
+   "text": "Jaén está fortificada, la defiende una columna de fuerza 4 y la IA, al máximo nivel, mandará refuerzos desde Úbeda. Atacar ya es arriesgado. Tienes tres turnos.",
+   "hint": "Turno 1: corta su suministro con una pila al oeste (Columna y Guarnición de Córdoba) y la Columna de Granada al este. Turno 2: aislada combate a mitad de fuerza y tú subes una columna. No dejes que la columna de Úbeda rompa el cerco.",
+   "lesson": "Primero aislar y después atacar: el defensor pierde la mitad de su fuerza y tú ganas una columna.",
+   "rounds": 3,
+   "ai": true,
+   "level": 2,
+   "fortifications": {
+    "JAE": "REPUBLICAN"
+   },
+   "ai_attack_column": 2,
+   "recruit_pool": {
+    "NATIONALIST": {
+     "ARMY": 0,
+     "GARRISON": 0
+    },
+    "REPUBLICAN": {
+     "ARMY": 0,
+     "GARRISON": 0
+    }
+   },
+   "units": [
+    {
+     "id": "CDB",
+     "name": "Columna de Córdoba",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "CDB"
+    },
+    {
+     "id": "GAR",
+     "name": "Guarnición de Córdoba",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "CDB"
+    },
+    {
+     "id": "GRA",
+     "name": "Columna de Granada",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "GRA"
+    },
+    {
+     "id": "AIR",
+     "name": "Escuadrilla de Tablada",
+     "faction": "NATIONALIST",
+     "category": "AIR",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 4,
+     "position": "GRA",
+     "air_role": "FIGHTER",
+     "air_surface": 2
+    },
+    {
+     "id": "AFR",
+     "name": "Ejército de África I",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      1,
+      25
+     ]
+    },
+    {
+     "id": "R_JAE",
+     "name": "Columna de Jaén",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "JAE"
+    },
+    {
+     "id": "R_UBE",
+     "name": "Columna de Úbeda",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      7,
+      24
+     ]
+    }
+   ],
+   "goals": [
+    {
+     "type": "own",
+     "city": "JAE"
+    }
+   ],
+   "id": "R16",
+   "tier": 6
+  },
+  {
+   "title": "Dos frentes, una fortificación",
+   "side": "REPUBLICAN",
+   "text": "Juegas con la [b]República[/b]. Los nacionales atacarán Jaén y Málaga a la vez, y la IA juega al máximo nivel. Solo tienes 3 PP: una fortificación. Resiste tres turnos.",
+   "hint": "A Jaén puede llegar la Columna de Úbeda; a Málaga no llega nadie. Fortifica Málaga y mete Úbeda en Jaén. Usa los cazas para disputar el cielo donde ataque la Legión Cóndor.",
+   "lesson": "Con recursos escasos, refuerza donde puedas mover tropas y fortifica donde no.",
+   "start_round": 2,
+   "rounds": 3,
+   "points": 3,
+   "ai": true,
+   "level": 2,
+   "ai_attack_column": 2,
+   "recruit_pool": {
+    "NATIONALIST": {
+     "ARMY": 0,
+     "GARRISON": 0
+    },
+    "REPUBLICAN": {
+     "ARMY": 0,
+     "GARRISON": 0
+    }
+   },
+   "territory": {
+    "NATIONALIST": [
+     [
+      -4,
+      29
+     ],
+     [
+      -5,
+      29
+     ]
+    ]
+   },
+   "units": [
+    {
+     "id": "R_JAE",
+     "name": "Milicias de Jaén",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "JAE"
+    },
+    {
+     "id": "R_UBE",
+     "name": "Columna de Úbeda",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      5,
+      24
+     ]
+    },
+    {
+     "id": "R_MAL",
+     "name": "Guarnición de Málaga",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "MAL"
+    },
+    {
+     "id": "R_COL",
+     "name": "Columna de Málaga",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "MAL"
+    },
+    {
+     "id": "R_AIR",
+     "name": "Cazas de Málaga",
+     "faction": "REPUBLICAN",
+     "category": "AIR",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 4,
+     "position": "MAL",
+     "air_role": "FIGHTER",
+     "air_surface": 2
+    },
+    {
+     "id": "N_COL",
+     "name": "Columna de Córdoba",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      2,
+      24
+     ]
+    },
+    {
+     "id": "N_GAR",
+     "name": "Guarnición de Córdoba",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": [
+      2,
+      24
+     ]
+    },
+    {
+     "id": "N_AF4",
+     "name": "Columna Varela",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      2,
+      24
+     ]
+    },
+    {
+     "id": "N_AFR",
+     "name": "Ejército de África I",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      -4,
+      29
+     ]
+    },
+    {
+     "id": "N_LEG",
+     "name": "Bandera de la Legión",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 2,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      -4,
+      29
+     ]
+    },
+    {
+     "id": "N_AF2",
+     "name": "Ejército de África II",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      -5,
+      29
+     ]
+    },
+    {
+     "id": "N_CON",
+     "name": "Legión Cóndor",
+     "faction": "NATIONALIST",
+     "category": "AIR",
+     "sub": "CONDOR",
+     "combat_strength": 3,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 6,
+     "position": "CAD",
+     "air_role": "FIGHTER",
+     "air_surface": 2
+    }
+   ],
+   "reserve": [
+    {
+     "id": "N_AF3",
+     "name": "Ejército de África III",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "entry_turn": 3,
+     "spawn": [
+      "CDB"
+     ]
+    }
+   ],
+   "goals": [
+    {
+     "type": "hold",
+     "city": "JAE"
+    },
+    {
+     "type": "hold",
+     "city": "MAL"
+    }
+   ],
+   "id": "R17",
+   "tier": 6
+  },
+  {
+   "title": "Málaga y Almería",
+   "text": "Toma [b]Málaga[/b] y [b]Almería[/b] en tres turnos. Málaga está fortificada y tiene cazas; Almería recibirá una columna de refuerzo y tiene el mar al lado.",
+   "hint": "Málaga: África I y el Tabor junto a la ciudad, el crucero en el mar y la Legión Cóndor. Almería: la Columna de Granada y la Bandera al oeste de la ciudad y los destructores en el mar de al lado.",
+   "lesson": "Dos ofensivas a la vez obligan a repartir bien la aviación y la flota.",
+   "rounds": 3,
+   "ai": true,
+   "level": 2,
+   "fortifications": {
+    "MAL": "REPUBLICAN"
+   },
+   "ai_attack_column": 2,
+   "units": [
+    {
+     "id": "AFR1",
+     "name": "Ejército de África I",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      -6,
+      29
+     ]
+    },
+    {
+     "id": "TAB",
+     "name": "Tabor de Regulares",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      -6,
+      29
+     ]
+    },
+    {
+     "id": "CRU",
+     "name": "Crucero Canarias",
+     "faction": "NATIONALIST",
+     "category": "NAVAL",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "NAVAL",
+     "movement_allowance": 4,
+     "position": "ALG",
+     "class": "CRUISER",
+     "air_surface": 3
+    },
+    {
+     "id": "AIR",
+     "name": "Legión Cóndor",
+     "faction": "NATIONALIST",
+     "category": "AIR",
+     "sub": "CONDOR",
+     "combat_strength": 3,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 6,
+     "position": "CAD",
+     "air_role": "FIGHTER",
+     "air_surface": 2
+    },
+    {
+     "id": "GRA",
+     "name": "Columna de Granada",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "GRA"
+    },
+    {
+     "id": "LEG",
+     "name": "Bandera de la Legión",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 2,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "GRA"
+    },
+    {
+     "id": "DES",
+     "name": "Destructores Velasco",
+     "faction": "NATIONALIST",
+     "category": "NAVAL",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "NAVAL",
+     "movement_allowance": 4,
+     "position": [
+      2,
+      30
+     ],
+     "class": "DESTROYER",
+     "air_surface": 2
+    },
+    {
+     "id": "R_MAL",
+     "name": "Columna de Málaga",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "MAL"
+    },
+    {
+     "id": "R_AIR",
+     "name": "Cazas de Málaga",
+     "faction": "REPUBLICAN",
+     "category": "AIR",
+     "sub": "REGULAR",
+     "combat_strength": 1,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 3,
+     "position": "MAL",
+     "air_role": "FIGHTER",
+     "air_surface": 2
+    },
+    {
+     "id": "R_ALM",
+     "name": "Milicias de Almería",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "ALM"
+    }
+   ],
+   "reserve": [
+    {
+     "id": "R_GUA",
+     "name": "Columna de Guadix",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "entry_turn": 2,
+     "spawn": [
+      "ALM"
+     ]
+    }
+   ],
+   "goals": [
+    {
+     "type": "own",
+     "city": "MAL"
+    },
+    {
+     "type": "own",
+     "city": "ALM"
+    }
+   ],
+   "id": "R18",
+   "tier": 6
+  },
+  {
+   "title": "No pasarán",
+   "side": "REPUBLICAN",
+   "text": "Noviembre de 1936. Cuatro columnas africanas y la Legión Cóndor atacan [b]Madrid[/b]. Por el norte, otra columna baja hacia [b]Guadalajara[/b], tu salida hacia Valencia.\n\nResiste cuatro turnos sin perder ninguna de las dos. Llegan las Brigadas Internacionales.",
+   "hint": "Fortifica Madrid con los PP del primer turno y mete tres fichas fuertes. No dejes fichas sueltas fuera: la IA solo ataca cuando tiene buena proporción. Manda a Guadalajara la Brigada XI cuando llegue y usa los Chatos para defender.",
+   "lesson": "En defensa, la fuerza concentrada en buen terreno aguanta; las fichas aisladas caen una a una.",
+   "start_round": 2,
+   "rounds": 4,
+   "ai": true,
+   "level": 2,
+   "points": 3,
+   "ai_attack_column": 2,
+   "cities": [
+    "MAD",
+    "TOL",
+    "GUA",
+    "TAL",
+    "AVI",
+    "SEG",
+    "CUE",
+    "SAL",
+    "VAL",
+    "CIU",
+    "ALB",
+    "CAC"
+   ],
+   "control": {
+    "TOL": "NATIONALIST",
+    "TAL": "NATIONALIST"
+   },
+   "recruit_pool": {
+    "NATIONALIST": {
+     "ARMY": 0,
+     "GARRISON": 0
+    },
+    "REPUBLICAN": {
+     "ARMY": 0,
+     "GARRISON": 0
+    }
+   },
+   "units": [
+    {
+     "id": "R_MIL",
+     "name": "Milicias de Madrid",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "MAD"
+    },
+    {
+     "id": "R_LIS",
+     "name": "Columna Líster",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      8,
+      14
+     ]
+    },
+    {
+     "id": "R_ROS",
+     "name": "Columna del Rosal",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      8,
+      15
+     ]
+    },
+    {
+     "id": "R_ART",
+     "name": "Artillería de Madrid",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARTILLERY",
+     "movement_allowance": 2,
+     "position": "MAD"
+    },
+    {
+     "id": "R_GUA",
+     "name": "Milicias de Guadalajara",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "GUA"
+    },
+    {
+     "id": "R_AIR",
+     "name": "Escuadrilla de Getafe",
+     "faction": "REPUBLICAN",
+     "category": "AIR",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 6,
+     "position": "MAD",
+     "air_role": "FIGHTER",
+     "air_surface": 2
+    },
+    {
+     "id": "N_VAR",
+     "name": "Columna Varela",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "TOL"
+    },
+    {
+     "id": "N_ASE",
+     "name": "Columna Asensio",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      7,
+      15
+     ]
+    },
+    {
+     "id": "N_CAS",
+     "name": "Columna Castejón",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      6,
+      14
+     ]
+    },
+    {
+     "id": "N_BAR",
+     "name": "Columna Barrón",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      6,
+      15
+     ]
+    },
+    {
+     "id": "N_SEG",
+     "name": "Columna García Escámez",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "SEG"
+    },
+    {
+     "id": "N_ART",
+     "name": "Artillería pesada",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARTILLERY",
+     "movement_allowance": 2,
+     "position": [
+      6,
+      15
+     ]
+    },
+    {
+     "id": "N_CON",
+     "name": "Legión Cóndor",
+     "faction": "NATIONALIST",
+     "category": "AIR",
+     "sub": "CONDOR",
+     "combat_strength": 4,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 8,
+     "position": "SAL",
+     "air_role": "BOMBER",
+     "air_surface": 4
+    }
+   ],
+   "reserve": [
+    {
+     "id": "R_BI11",
+     "name": "XI Brigada Internacional",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "BI",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "entry_turn": 3,
+     "spawn": [
+      "MAD"
+     ]
+    },
+    {
+     "id": "R_DUR",
+     "name": "Columna Durruti",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "entry_turn": 3,
+     "spawn": [
+      "GUA",
+      "MAD"
+     ]
+    },
+    {
+     "id": "R_CHA",
+     "name": "Cazas Chatos",
+     "faction": "REPUBLICAN",
+     "category": "AIR",
+     "sub": "USSR",
+     "combat_strength": 3,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 7,
+     "air_role": "FIGHTER_BOMBER",
+     "air_surface": 3,
+     "entry_turn": 3,
+     "spawn": [
+      "MAD"
+     ]
+    },
+    {
+     "id": "N_YAG",
+     "name": "Columna Yagüe",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "entry_turn": 2,
+     "spawn": [
+      "TAL",
+      "TOL"
+     ]
+    },
+    {
+     "id": "N_DEL",
+     "name": "Columna Delgado Serrano",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "entry_turn": 3,
+     "spawn": [
+      "TAL",
+      "TOL"
+     ]
+    }
+   ],
+   "goals": [
+    {
+     "type": "hold",
+     "city": "MAD"
+    },
+    {
+     "type": "hold",
+     "city": "GUA"
+    }
+   ],
+   "id": "R19",
+   "tier": 7
+  },
+  {
+   "title": "El Jarama",
+   "side": "REPUBLICAN",
+   "text": "Febrero de 1937. Los nacionales quieren cruzar el [b]Jarama[/b] y cortar la carretera de Valencia. Hay tres puentes: uno al sur de Madrid y dos junto a Guadalajara.\n\nTienes dos equipos de ingenieros y cuatro turnos. Conserva Madrid y Guadalajara.",
+   "hint": "Cada ingeniero vuela un puente por turno, pero los nacionales también traen zapadores que pueden tender puentes nuevos: vigila su ficha. Los Zapadores de Madrid vuelan el suyo el turno 1; los de Guadalajara tienen dos, así que protege su casilla con la Brigada XV mientras vuelan el segundo. Si un puente cae en manos nacionales, contraataca antes de que crucen más tropas.",
+   "lesson": "Elegir qué puente volar primero es elegir dónde quieres que ataque el enemigo.",
+   "start_round": 4,
+   "rounds": 4,
+   "ai": true,
+   "level": 2,
+   "ai_attack_column": 2,
+   "cities": [
+    "MAD",
+    "TOL",
+    "GUA",
+    "TAL",
+    "AVI",
+    "SEG",
+    "CUE",
+    "SAL",
+    "VAL",
+    "CIU",
+    "ALB",
+    "CAC"
+   ],
+   "control": {
+    "TOL": "NATIONALIST",
+    "TAL": "NATIONALIST"
+   },
+   "recruit_pool": {
+    "NATIONALIST": {
+     "ARMY": 0,
+     "GARRISON": 0
+    },
+    "REPUBLICAN": {
+     "ARMY": 0,
+     "GARRISON": 0
+    }
+   },
+   "marks": [
+    [
+     9,
+     15
+    ],
+    [
+     11,
+     14
+    ]
+   ],
+   "units": [
+    {
+     "id": "R_EN1",
+     "name": "Zapadores de Madrid",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 1,
+     "type": "ENGINEER",
+     "movement_allowance": 2,
+     "position": [
+      9,
+      15
+     ]
+    },
+    {
+     "id": "R_EN2",
+     "name": "Zapadores de Guadalajara",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 1,
+     "type": "ENGINEER",
+     "movement_allowance": 2,
+     "position": [
+      11,
+      14
+     ]
+    },
+    {
+     "id": "R_BI15",
+     "name": "XV Brigada Internacional",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "BI",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      10,
+      14
+     ]
+    },
+    {
+     "id": "R_LIS",
+     "name": "División Líster",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "MAD"
+    },
+    {
+     "id": "R_MIL",
+     "name": "Milicias de Madrid",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "MAD"
+    },
+    {
+     "id": "R_GUA",
+     "name": "Milicias de Guadalajara",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "GUA"
+    },
+    {
+     "id": "R_CHA",
+     "name": "Cazas Chatos",
+     "faction": "REPUBLICAN",
+     "category": "AIR",
+     "sub": "USSR",
+     "combat_strength": 3,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 7,
+     "position": "MAD",
+     "air_role": "FIGHTER_BOMBER",
+     "air_surface": 3
+    },
+    {
+     "id": "N_1",
+     "name": "Brigada Rada",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      9,
+      16
+     ]
+    },
+    {
+     "id": "N_2",
+     "name": "Brigada Sáenz de Buruaga",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      10,
+      15
+     ]
+    },
+    {
+     "id": "N_3",
+     "name": "Brigada Barrón",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      11,
+      15
+     ]
+    },
+    {
+     "id": "N_4",
+     "name": "Brigada Asensio",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      12,
+      14
+     ]
+    },
+    {
+     "id": "N_ART",
+     "name": "Artillería pesada",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARTILLERY",
+     "movement_allowance": 2,
+     "position": [
+      10,
+      16
+     ]
+    },
+    {
+     "id": "N_ENG",
+     "name": "Zapadores de Varela",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 1,
+     "type": "ENGINEER",
+     "movement_allowance": 2,
+     "position": [
+      10,
+      16
+     ]
+    },
+    {
+     "id": "N_CON",
+     "name": "Legión Cóndor",
+     "faction": "NATIONALIST",
+     "category": "AIR",
+     "sub": "CONDOR",
+     "combat_strength": 4,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 8,
+     "position": "SAL",
+     "air_role": "BOMBER",
+     "air_surface": 4
+    }
+   ],
+   "goals": [
+    {
+     "type": "hold",
+     "city": "MAD"
+    },
+    {
+     "type": "hold",
+     "city": "GUA"
+    }
+   ],
+   "id": "R20",
+   "tier": 7
+  },
+  {
+   "title": "Guadalajara",
+   "side": "REPUBLICAN",
+   "text": "Marzo de 1937. Las divisiones italianas del [b]CTV[/b] avanzan bajo la lluvia hacia Guadalajara. Su aviación está en el barro; la tuya despega desde Madrid.\n\nEn cuatro turnos, destruye las dos divisiones de camisas negras y conserva Guadalajara.",
+   "hint": "Las Fiamme Nere y las Penne Nere tienen fuerza 2. Junta las dos brigadas internacionales y la División Líster contra una de ellas y suma los dos escuadrones de cazas. Un DR no basta: rodea la casilla para que no puedan retroceder.",
+   "lesson": "Con la superioridad aérea de tu lado, un contraataque concentrado destroza a un enemigo que avanza.",
+   "start_round": 5,
+   "rounds": 4,
+   "ai": true,
+   "level": 2,
+   "cities": [
+    "MAD",
+    "TOL",
+    "GUA",
+    "TAL",
+    "AVI",
+    "SEG",
+    "CUE",
+    "SAL",
+    "VAL",
+    "CIU",
+    "ALB",
+    "CAC"
+   ],
+   "recruit_pool": {
+    "NATIONALIST": {
+     "ARMY": 0,
+     "GARRISON": 0
+    },
+    "REPUBLICAN": {
+     "ARMY": 0,
+     "GARRISON": 0
+    }
+   },
+   "units": [
+    {
+     "id": "R_BI11",
+     "name": "XI Brigada Internacional",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "BI",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "GUA"
+    },
+    {
+     "id": "R_BI12",
+     "name": "XII Brigada Internacional",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "BI",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      11,
+      12
+     ]
+    },
+    {
+     "id": "R_LIS",
+     "name": "División Líster",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      10,
+      12
+     ]
+    },
+    {
+     "id": "R_MER",
+     "name": "División Mera",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      12,
+      13
+     ]
+    },
+    {
+     "id": "R_GUA",
+     "name": "Milicias de Guadalajara",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "GUA"
+    },
+    {
+     "id": "R_MAD",
+     "name": "Milicias de Madrid",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "MAD"
+    },
+    {
+     "id": "R_CHA",
+     "name": "Cazas Chatos",
+     "faction": "REPUBLICAN",
+     "category": "AIR",
+     "sub": "USSR",
+     "combat_strength": 3,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 7,
+     "position": "MAD",
+     "air_role": "FIGHTER_BOMBER",
+     "air_surface": 3
+    },
+    {
+     "id": "R_MOS",
+     "name": "Cazas Moscas",
+     "faction": "REPUBLICAN",
+     "category": "AIR",
+     "sub": "USSR",
+     "combat_strength": 3,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 7,
+     "position": "MAD",
+     "air_role": "FIGHTER",
+     "air_surface": 2
+    },
+    {
+     "id": "N_LIT",
+     "name": "División Littorio",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "CTV",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      12,
+      10
+     ]
+    },
+    {
+     "id": "N_DIO",
+     "name": "División Dio lo Vuole",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "CTV",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      13,
+      10
+     ]
+    },
+    {
+     "id": "N_FIA",
+     "name": "División Fiamme Nere",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "CTV",
+     "combat_strength": 2,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      12,
+      11
+     ],
+     "no_rebuild": true
+    },
+    {
+     "id": "N_PEN",
+     "name": "División Penne Nere",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "CTV",
+     "combat_strength": 2,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      13,
+      11
+     ],
+     "no_rebuild": true
+    },
+    {
+     "id": "N_MOS",
+     "name": "División Moscardó",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      10,
+      11
+     ]
+    },
+    {
+     "id": "N_BLI",
+     "name": "Blindados del CTV",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "CTV",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      13,
+      10
+     ],
+     "armored": true
+    }
+   ],
+   "goals": [
+    {
+     "type": "eliminate",
+     "units": [
+      "N_FIA",
+      "N_PEN"
+     ]
+    },
+    {
+     "type": "hold",
+     "city": "GUA"
+    }
+   ],
+   "id": "R21",
+   "tier": 7
+  },
+  {
+   "title": "La campaña del Sur",
+   "text": "En cinco turnos toma [b]Huelva, Málaga, Jaén y Almería[/b] sin perder [b]Granada[/b]. Una columna republicana avanza desde el este y la IA defiende.",
+   "hint": "Lleva la Columna de Sevilla a Huelva. Cerca Jaén con la pila de Córdoba al oeste y la Columna de Granada al este, y atácala al turno siguiente. Málaga necesita crucero y aviación, y Almería, los destructores. Deja siempre una ficha en Granada. Los PP solo sirven para fortificar.",
+   "lesson": "Atacar sin descuidar la retaguardia: una ciudad sin guarnición se pierde en un turno.",
+   "start_round": 2,
+   "rounds": 5,
+   "points": 6,
+   "ai": true,
+   "level": 2,
+   "ai_attack_column": 2,
+   "recruit_pool": {
+    "NATIONALIST": {
+     "ARMY": 0,
+     "GARRISON": 0
+    },
+    "REPUBLICAN": {
+     "ARMY": 0,
+     "GARRISON": 0
+    }
+   },
+   "units": [
+    {
+     "id": "SEV",
+     "name": "Columna de Sevilla",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "SEV"
+    },
+    {
+     "id": "GAR",
+     "name": "Guarnición de Sevilla",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "SEV"
+    },
+    {
+     "id": "AFR1",
+     "name": "Ejército de África I",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      -6,
+      29
+     ]
+    },
+    {
+     "id": "TAB",
+     "name": "Tabor de Regulares",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      -6,
+      29
+     ]
+    },
+    {
+     "id": "CRU",
+     "name": "Crucero Canarias",
+     "faction": "NATIONALIST",
+     "category": "NAVAL",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "NAVAL",
+     "movement_allowance": 4,
+     "position": "ALG",
+     "class": "CRUISER",
+     "air_surface": 3
+    },
+    {
+     "id": "AIR",
+     "name": "Legión Cóndor",
+     "faction": "NATIONALIST",
+     "category": "AIR",
+     "sub": "CONDOR",
+     "combat_strength": 3,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 6,
+     "position": "CAD",
+     "air_role": "FIGHTER",
+     "air_surface": 2
+    },
+    {
+     "id": "CDB",
+     "name": "Columna de Córdoba",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "CDB"
+    },
+    {
+     "id": "GCO",
+     "name": "Guarnición de Córdoba",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "CDB"
+    },
+    {
+     "id": "GRA",
+     "name": "Columna de Granada",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "GRA"
+    },
+    {
+     "id": "GGA",
+     "name": "Guarnición de Granada",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "GRA"
+    },
+    {
+     "id": "LEG",
+     "name": "Bandera de la Legión",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 2,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "GRA"
+    },
+    {
+     "id": "DES",
+     "name": "Destructores Velasco",
+     "faction": "NATIONALIST",
+     "category": "NAVAL",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "NAVAL",
+     "movement_allowance": 4,
+     "position": [
+      2,
+      30
+     ],
+     "class": "DESTROYER",
+     "air_surface": 2
+    },
+    {
+     "id": "R_HUV",
+     "name": "Milicias de Huelva",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "HUV"
+    },
+    {
+     "id": "R_MAL",
+     "name": "Columna de Málaga",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "MAL"
+    },
+    {
+     "id": "R_JAE",
+     "name": "Milicias de Jaén",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "JAE"
+    },
+    {
+     "id": "R_ALM",
+     "name": "Milicias de Almería",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "ALM"
+    },
+    {
+     "id": "R_UBE",
+     "name": "Columna de Úbeda",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      7,
+      25
+     ]
+    }
+   ],
+   "goals": [
+    {
+     "type": "own",
+     "city": "HUV"
+    },
+    {
+     "type": "own",
+     "city": "MAL"
+    },
+    {
+     "type": "own",
+     "city": "JAE"
+    },
+    {
+     "type": "own",
+     "city": "ALM"
+    },
+    {
+     "type": "hold",
+     "city": "GRA"
+    }
+   ],
+   "id": "R22",
+   "tier": 8
+  },
+  {
+   "title": "El Cinturón de Hierro",
+   "text": "Junio de 1937. [b]Bilbao[/b] está fortificada y bien defendida. Tienes seis turnos, las Brigadas Navarras, la Legión Cóndor y la flota.\n\nUn asalto directo saldría a 1:1 o peor. Piensa cómo debilitar la ciudad antes.",
+   "hint": "Bilbao se abastece desde Santander por el oeste. Envía dos brigadas por el sur a cortar la costa al oeste de la ciudad: aislada, su defensa baja a la mitad y tú ganas una columna. Acerca el Cervera para bombardear desde el mar y ataca con todo cuando esté cercada.",
+   "lesson": "Una fortaleza se rinde antes por hambre que por asalto.",
+   "start_round": 6,
+   "rounds": 6,
+   "ai": true,
+   "level": 2,
+   "ai_attack_column": 2,
+   "cities": [
+    "BIL",
+    "SAN",
+    "GIJ",
+    "OVI",
+    "VIT",
+    "BUR",
+    "SSB",
+    "LEO",
+    "PAL",
+    "LOG",
+    "PAM"
+   ],
+   "control": {
+    "SSB": "NATIONALIST"
+   },
+   "fortifications": {
+    "BIL": "REPUBLICAN"
+   },
+   "recruit_pool": {
+    "NATIONALIST": {
+     "ARMY": 0,
+     "GARRISON": 0
+    },
+    "REPUBLICAN": {
+     "ARMY": 0,
+     "GARRISON": 0
+    }
+   },
+   "units": [
+    {
+     "id": "N_BN1",
+     "name": "I Brigada Navarra",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      18,
+      4
+     ]
+    },
+    {
+     "id": "N_BN2",
+     "name": "II Brigada Navarra",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      18,
+      5
+     ]
+    },
+    {
+     "id": "N_BN3",
+     "name": "III Brigada Navarra",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "VIT"
+    },
+    {
+     "id": "N_BN4",
+     "name": "IV Brigada Navarra",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      16,
+      6
+     ]
+    },
+    {
+     "id": "N_ART",
+     "name": "Artillería pesada",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARTILLERY",
+     "movement_allowance": 2,
+     "position": [
+      18,
+      4
+     ]
+    },
+    {
+     "id": "N_CON",
+     "name": "Legión Cóndor",
+     "faction": "NATIONALIST",
+     "category": "AIR",
+     "sub": "CONDOR",
+     "combat_strength": 4,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 8,
+     "position": "VIT",
+     "air_role": "BOMBER",
+     "air_surface": 4
+    },
+    {
+     "id": "N_CER",
+     "name": "Crucero Almirante Cervera",
+     "faction": "NATIONALIST",
+     "category": "NAVAL",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "NAVAL",
+     "movement_allowance": 4,
+     "position": [
+      18,
+      3
+     ],
+     "class": "CRUISER",
+     "air_surface": 3
+    },
+    {
+     "id": "R_BAT",
+     "name": "Batallones vascos",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "BIL"
+    },
+    {
+     "id": "R_MIL",
+     "name": "Milicias de Bilbao",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "BIL"
+    },
+    {
+     "id": "R_ENG",
+     "name": "Zapadores vascos",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 1,
+     "type": "ENGINEER",
+     "movement_allowance": 2,
+     "position": "BIL"
+    },
+    {
+     "id": "R_EUS",
+     "name": "Ejército de Euskadi",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      15,
+      5
+     ]
+    },
+    {
+     "id": "R_SAN",
+     "name": "Columna de Santander",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "SAN"
+    },
+    {
+     "id": "R_GAR",
+     "name": "Milicias de Santander",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "SAN"
+    }
+   ],
+   "reserve": [
+    {
+     "id": "R_AST",
+     "name": "Columna asturiana",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "entry_turn": 8,
+     "spawn": [
+      "SAN"
+     ]
+    }
+   ],
+   "goals": [
+    {
+     "type": "own",
+     "city": "BIL"
+    }
+   ],
+   "id": "R23",
+   "tier": 8
+  },
+  {
+   "title": "El Frente Norte",
+   "text": "Agosto de 1937. Bilbao ya es tuya. Toma [b]Santander[/b] y [b]Gijón[/b] en seis turnos. Santander está fortificada. Entre las dos ciudades están los Picos de Europa: la montaña cuesta 2 PM y protege al defensor.",
+   "hint": "Santander primero, con el CTV y dos brigadas por el sur y el crucero en la costa. Mientras, las columnas gallegas de Oviedo fijan a los asturianos. Para Gijón, rodea las montañas por la costa: no ataques en montaña si puedes evitarlo.",
+   "lesson": "En una campaña larga, cada turno cuenta: decide qué tropas avanzan y cuáles protegen lo conquistado.",
+   "start_round": 8,
+   "rounds": 6,
+   "ai": true,
+   "level": 2,
+   "ai_attack_column": 2,
+   "cities": [
+    "BIL",
+    "SAN",
+    "GIJ",
+    "OVI",
+    "VIT",
+    "BUR",
+    "SSB",
+    "LEO",
+    "PAL",
+    "LOG",
+    "PAM"
+   ],
+   "control": {
+    "SSB": "NATIONALIST",
+    "BIL": "NATIONALIST"
+   },
+   "fortifications": {
+    "SAN": "REPUBLICAN"
+   },
+   "recruit_pool": {
+    "NATIONALIST": {
+     "ARMY": 0,
+     "GARRISON": 0
+    },
+    "REPUBLICAN": {
+     "ARMY": 0,
+     "GARRISON": 0
+    }
+   },
+   "units": [
+    {
+     "id": "N_BN1",
+     "name": "I Brigada Navarra",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      15,
+      4
+     ]
+    },
+    {
+     "id": "N_BN2",
+     "name": "II Brigada Navarra",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      15,
+      5
+     ]
+    },
+    {
+     "id": "N_LIT",
+     "name": "División Littorio",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "CTV",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      14,
+      6
+     ]
+    },
+    {
+     "id": "N_BN4",
+     "name": "IV Brigada Navarra",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      13,
+      6
+     ]
+    },
+    {
+     "id": "N_GAL",
+     "name": "Columnas gallegas",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      8,
+      3
+     ]
+    },
+    {
+     "id": "N_OVI",
+     "name": "Guarnición de Oviedo",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "OVI"
+    },
+    {
+     "id": "N_GA2",
+     "name": "Columna Aranda",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "OVI"
+    },
+    {
+     "id": "N_CON",
+     "name": "Legión Cóndor",
+     "faction": "NATIONALIST",
+     "category": "AIR",
+     "sub": "CONDOR",
+     "combat_strength": 4,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 8,
+     "position": "BIL",
+     "air_role": "BOMBER",
+     "air_surface": 4
+    },
+    {
+     "id": "N_CER",
+     "name": "Crucero Almirante Cervera",
+     "faction": "NATIONALIST",
+     "category": "NAVAL",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "NAVAL",
+     "movement_allowance": 4,
+     "position": [
+      15,
+      3
+     ],
+     "class": "CRUISER",
+     "air_surface": 3
+    },
+    {
+     "id": "R_SAN",
+     "name": "Ejército de Santander",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "SAN"
+    },
+    {
+     "id": "R_GAR",
+     "name": "Milicias de Santander",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "SAN"
+    },
+    {
+     "id": "R_VAS",
+     "name": "Batallones vascos",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      13,
+      4
+     ]
+    },
+    {
+     "id": "R_MIN",
+     "name": "Mineros asturianos",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      10,
+      4
+     ]
+    },
+    {
+     "id": "R_AST",
+     "name": "Columna asturiana",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      11,
+      3
+     ]
+    },
+    {
+     "id": "R_GIJ",
+     "name": "Milicias de Gijón",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "GIJ"
+    },
+    {
+     "id": "R_CIS",
+     "name": "Destructor Císcar",
+     "faction": "REPUBLICAN",
+     "category": "NAVAL",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "NAVAL",
+     "movement_allowance": 4,
+     "position": "GIJ",
+     "class": "DESTROYER",
+     "air_surface": 2
+    }
+   ],
+   "goals": [
+    {
+     "type": "own",
+     "city": "SAN"
+    },
+    {
+     "type": "own",
+     "city": "GIJ"
+    }
+   ],
+   "id": "R24",
+   "tier": 8
+  },
+  {
+   "title": "Belchite",
+   "side": "REPUBLICAN",
+   "text": "Agosto de 1937. Ofensiva sobre [b]Zaragoza[/b]. El Ebro la protege por el norte y el este; por el sur se llega en seco, pero antes está [b]Belchite[/b], una posición fortificada.\n\nTienes cuatro turnos. Los nacionales traerán refuerzos.",
+   "hint": "No te quedes atascado en Belchite: bombardéala con la artillería, rodéala con una ficha y sigue con el resto hacia Zaragoza por el sur. Ataca Zaragoza desde el suroeste, sin río, y antes de que lleguen los refuerzos del turno 2.",
+   "lesson": "Un obstáculo fortificado se puede dejar atrás si lo dejas aislado.",
+   "start_round": 8,
+   "rounds": 4,
+   "ai": true,
+   "level": 2,
+   "ai_attack_column": 2,
+   "cities": [
+    "ZAR",
+    "HUE",
+    "TER",
+    "LLE",
+    "TAR",
+    "TOR",
+    "BCN",
+    "GIR",
+    "CAS",
+    "VLC",
+    "SOR",
+    "CUE"
+   ],
+   "fortifications": {
+    "ZAR": "NATIONALIST"
+   },
+   "recruit_pool": {
+    "NATIONALIST": {
+     "ARMY": 0,
+     "GARRISON": 0
+    },
+    "REPUBLICAN": {
+     "ARMY": 0,
+     "GARRISON": 0
+    }
+   },
+   "units": [
+    {
+     "id": "R_BI15",
+     "name": "XV Brigada Internacional",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "BI",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      20,
+      12
+     ]
+    },
+    {
+     "id": "R_BI11",
+     "name": "XI Brigada Internacional",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "BI",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      21,
+      12
+     ]
+    },
+    {
+     "id": "R_LIS",
+     "name": "División Líster",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      20,
+      13
+     ]
+    },
+    {
+     "id": "R_KM",
+     "name": "División Karl Marx",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      21,
+      11
+     ]
+    },
+    {
+     "id": "R_ART",
+     "name": "Artillería del Ejército del Este",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARTILLERY",
+     "movement_allowance": 2,
+     "position": [
+      21,
+      12
+     ]
+    },
+    {
+     "id": "R_CHA",
+     "name": "Cazas Chatos",
+     "faction": "REPUBLICAN",
+     "category": "AIR",
+     "sub": "USSR",
+     "combat_strength": 3,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 8,
+     "position": "BCN",
+     "air_role": "FIGHTER",
+     "air_surface": 2
+    },
+    {
+     "id": "N_ZAR",
+     "name": "Guarnición de Zaragoza",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "ZAR"
+    },
+    {
+     "id": "N_52",
+     "name": "División 52",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "ZAR"
+    },
+    {
+     "id": "N_BEL",
+     "name": "Guarnición de Belchite",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": [
+      19,
+      12
+     ]
+    },
+    {
+     "id": "N_105",
+     "name": "División 105",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      18,
+      11
+     ]
+    },
+    {
+     "id": "N_AIR",
+     "name": "Escuadrilla de Zaragoza",
+     "faction": "NATIONALIST",
+     "category": "AIR",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 6,
+     "position": "ZAR",
+     "air_role": "FIGHTER",
+     "air_surface": 2
+    }
+   ],
+   "reserve": [
+    {
+     "id": "N_13",
+     "name": "División 13",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "entry_turn": 9,
+     "spawn": [
+      "ZAR",
+      "HUE"
+     ]
+    },
+    {
+     "id": "N_150",
+     "name": "División 150",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "entry_turn": 10,
+     "spawn": [
+      "ZAR",
+      "HUE"
+     ]
+    }
+   ],
+   "goals": [
+    {
+     "type": "own",
+     "city": "ZAR"
+    }
+   ],
+   "id": "R25",
+   "tier": 9
+  },
+  {
+   "title": "Teruel",
+   "side": "REPUBLICAN",
+   "text": "Diciembre de 1937. Toma [b]Teruel[/b], una ciudad en plena montaña, y [b]consérvala[/b] hasta el final del quinto turno. La contraofensiva nacional llegará desde Zaragoza.",
+   "hint": "Teruel está en montaña, que baja una columna al atacante: rodea primero Teruel por el este y el sur para aislarla y tómala el turno 2 o 3. Después deja dentro tres fichas y fortifícala con los PP: atacar una ciudad fortificada en montaña le costará dos columnas a la IA, que llegará con tres cuerpos de ejército y artillería.",
+   "lesson": "Conquistar es la mitad del trabajo: hay que llegar al final con fuerzas para conservarlo.",
+   "start_round": 9,
+   "rounds": 5,
+   "ai": true,
+   "level": 2,
+   "points": 2,
+   "ai_attack_column": 2,
+   "cities": [
+    "ZAR",
+    "HUE",
+    "TER",
+    "LLE",
+    "TAR",
+    "TOR",
+    "BCN",
+    "GIR",
+    "CAS",
+    "VLC",
+    "SOR",
+    "CUE"
+   ],
+   "recruit_pool": {
+    "NATIONALIST": {
+     "ARMY": 0,
+     "GARRISON": 0
+    },
+    "REPUBLICAN": {
+     "ARMY": 0,
+     "GARRISON": 0
+    }
+   },
+   "units": [
+    {
+     "id": "R_LIS",
+     "name": "División Líster",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      17,
+      15
+     ]
+    },
+    {
+     "id": "R_EI",
+     "name": "Ejército de Levante",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      16,
+      16
+     ]
+    },
+    {
+     "id": "R_CAM",
+     "name": "División El Campesino",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      15,
+      16
+     ]
+    },
+    {
+     "id": "R_XX",
+     "name": "XX Cuerpo de Ejército",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      18,
+      14
+     ]
+    },
+    {
+     "id": "R_ART",
+     "name": "Artillería de Levante",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARTILLERY",
+     "movement_allowance": 2,
+     "position": [
+      17,
+      16
+     ]
+    },
+    {
+     "id": "R_CHA",
+     "name": "Cazas Chatos",
+     "faction": "REPUBLICAN",
+     "category": "AIR",
+     "sub": "USSR",
+     "combat_strength": 3,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 7,
+     "position": "VLC",
+     "air_role": "FIGHTER",
+     "air_surface": 2
+    },
+    {
+     "id": "N_TER",
+     "name": "Guarnición de Teruel",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "TER"
+    },
+    {
+     "id": "N_REY",
+     "name": "Columna Rey d'Harcourt",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "TER"
+    },
+    {
+     "id": "N_CAL",
+     "name": "Columna de Calatayud",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      17,
+      12
+     ]
+    }
+   ],
+   "reserve": [
+    {
+     "id": "N_GN",
+     "name": "Cuerpo de Galicia",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "entry_turn": 10,
+     "spawn": [
+      "ZAR"
+     ]
+    },
+    {
+     "id": "N_CC",
+     "name": "Cuerpo de Castilla",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "entry_turn": 10,
+     "spawn": [
+      "ZAR"
+     ]
+    },
+    {
+     "id": "N_ART",
+     "name": "Artillería pesada",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARTILLERY",
+     "movement_allowance": 2,
+     "entry_turn": 11,
+     "spawn": [
+      "ZAR"
+     ]
+    },
+    {
+     "id": "N_MAR",
+     "name": "Cuerpo Marroquí",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "entry_turn": 12,
+     "spawn": [
+      "ZAR"
+     ]
+    },
+    {
+     "id": "N_CON",
+     "name": "Legión Cóndor",
+     "faction": "NATIONALIST",
+     "category": "AIR",
+     "sub": "CONDOR",
+     "combat_strength": 4,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 8,
+     "air_role": "BOMBER",
+     "air_surface": 4,
+     "entry_turn": 11,
+     "spawn": [
+      "ZAR"
+     ]
+    }
+   ],
+   "goals": [
+    {
+     "type": "hold",
+     "city": "TER"
+    }
+   ],
+   "id": "R26",
+   "tier": 9
+  },
+  {
+   "title": "La batalla del Ebro",
+   "side": "REPUBLICAN",
+   "text": "Julio de 1938. El Ejército del Ebro cruzará el río por sorpresa. El puente de Tortosa está volado. Toma [b]Tortosa[/b] y consérvala hasta el final del quinto turno.",
+   "hint": "Los ingenieros tienden un puente por turno. Tiéndelo al norte de Tortosa, cruza con las divisiones y ataca la ciudad desde allí, sin río. Usa el segundo equipo para abrir otro paso: si los nacionales bombardean o contraatacan el primero, tus tropas no quedarán atrapadas.",
+   "lesson": "Una cabeza de puente necesita más de un puente: si cae el único, todo lo que está al otro lado queda aislado.",
+   "start_round": 13,
+   "rounds": 5,
+   "ai": true,
+   "level": 2,
+   "points": 2,
+   "cities": [
+    "ZAR",
+    "HUE",
+    "TER",
+    "LLE",
+    "TAR",
+    "TOR",
+    "BCN",
+    "GIR",
+    "CAS",
+    "VLC",
+    "SOR",
+    "CUE"
+   ],
+   "control": {
+    "TOR": "NATIONALIST",
+    "LLE": "NATIONALIST",
+    "CAS": "NATIONALIST",
+    "TER": "NATIONALIST"
+   },
+   "destroyed_bridges": [
+    [
+     22,
+     12,
+     23,
+     12
+    ]
+   ],
+   "recruit_pool": {
+    "NATIONALIST": {
+     "ARMY": 0,
+     "GARRISON": 0
+    },
+    "REPUBLICAN": {
+     "ARMY": 0,
+     "GARRISON": 0
+    }
+   },
+   "units": [
+    {
+     "id": "R_EN1",
+     "name": "Pontoneros del Ebro",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 1,
+     "type": "ENGINEER",
+     "movement_allowance": 2,
+     "position": [
+      23,
+      11
+     ]
+    },
+    {
+     "id": "R_EN2",
+     "name": "Pontoneros de Mora",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 1,
+     "type": "ENGINEER",
+     "movement_allowance": 2,
+     "position": [
+      23,
+      10
+     ]
+    },
+    {
+     "id": "R_V",
+     "name": "V Cuerpo de Ejército",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      23,
+      11
+     ]
+    },
+    {
+     "id": "R_XV",
+     "name": "XV Cuerpo de Ejército",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      23,
+      10
+     ]
+    },
+    {
+     "id": "R_35",
+     "name": "35 División Internacional",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "BI",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      24,
+      10
+     ]
+    },
+    {
+     "id": "R_LIS",
+     "name": "División Líster",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      23,
+      12
+     ]
+    },
+    {
+     "id": "R_ART",
+     "name": "Artillería del Ebro",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARTILLERY",
+     "movement_allowance": 2,
+     "position": [
+      24,
+      10
+     ]
+    },
+    {
+     "id": "N_50",
+     "name": "División 50",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "TOR"
+    },
+    {
+     "id": "N_GAR",
+     "name": "Guarnición de Tortosa",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "TOR"
+    },
+    {
+     "id": "N_105",
+     "name": "División 105",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      21,
+      11
+     ]
+    },
+    {
+     "id": "N_ART",
+     "name": "Artillería pesada",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARTILLERY",
+     "movement_allowance": 2,
+     "position": [
+      21,
+      12
+     ]
+    },
+    {
+     "id": "N_CON",
+     "name": "Legión Cóndor",
+     "faction": "NATIONALIST",
+     "category": "AIR",
+     "sub": "CONDOR",
+     "combat_strength": 4,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 8,
+     "position": "ZAR",
+     "air_role": "BOMBER",
+     "air_surface": 4
+    }
+   ],
+   "reserve": [
+    {
+     "id": "N_MAR",
+     "name": "Cuerpo Marroquí",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "entry_turn": 15,
+     "spawn": [
+      "CAS",
+      "TER"
+     ]
+    },
+    {
+     "id": "N_NAV",
+     "name": "Cuerpo de Navarra",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "entry_turn": 15,
+     "spawn": [
+      "CAS",
+      "TER"
+     ]
+    },
+    {
+     "id": "N_CTV",
+     "name": "Cuerpo de Tropas Voluntarias",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "CTV",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "entry_turn": 16,
+     "spawn": [
+      "CAS",
+      "TER"
+     ]
+    }
+   ],
+   "goals": [
+    {
+     "type": "hold",
+     "city": "TOR"
+    }
+   ],
+   "id": "R27",
+   "tier": 9
+  },
+  {
+   "title": "Al Mediterráneo",
+   "text": "Abril de 1938. Rompe el frente de Aragón y llega al mar: toma [b]Tortosa[/b] y [b]Castellón[/b] en cinco turnos para partir en dos la República.",
+   "hint": "Concentra el CTV y los navarros en un solo punto del frente, al sur del Ebro, en vez de atacar en todas partes. Tortosa está a 5 hexágonos: llega en dos turnos y deja una guarnición. Después baja por la costa hacia Castellón con el crucero apoyando. Desde Palma, el transporte puede desembarcar la Columna de Baleares junto a Castellón si los destructores no lo interceptan.",
+   "lesson": "Una ruptura concentrada en un punto rinde más que presionar todo el frente.",
+   "start_round": 11,
+   "rounds": 5,
+   "ai": true,
+   "level": 2,
+   "points": 2,
+   "ai_attack_column": 2,
+   "cities": [
+    "ZAR",
+    "HUE",
+    "TER",
+    "LLE",
+    "TAR",
+    "TOR",
+    "BCN",
+    "GIR",
+    "CAS",
+    "VLC",
+    "SOR",
+    "CUE",
+    "PMA"
+   ],
+   "control": {
+    "TER": "NATIONALIST"
+   },
+   "fortifications": {
+    "TOR": "REPUBLICAN"
+   },
+   "recruit_pool": {
+    "NATIONALIST": {
+     "ARMY": 0,
+     "GARRISON": 0
+    },
+    "REPUBLICAN": {
+     "ARMY": 0,
+     "GARRISON": 0
+    }
+   },
+   "units": [
+    {
+     "id": "N_CTV",
+     "name": "Cuerpo de Tropas Voluntarias",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "CTV",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      19,
+      11
+     ]
+    },
+    {
+     "id": "N_NAV",
+     "name": "Cuerpo de Navarra",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      19,
+      11
+     ]
+    },
+    {
+     "id": "N_MAR",
+     "name": "Cuerpo Marroquí",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      18,
+      11
+     ]
+    },
+    {
+     "id": "N_GAL",
+     "name": "Cuerpo de Galicia",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      17,
+      13
+     ]
+    },
+    {
+     "id": "N_CAS",
+     "name": "Cuerpo de Castilla",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "TER"
+    },
+    {
+     "id": "N_ART",
+     "name": "Artillería pesada",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARTILLERY",
+     "movement_allowance": 2,
+     "position": [
+      18,
+      11
+     ]
+    },
+    {
+     "id": "N_CON",
+     "name": "Legión Cóndor",
+     "faction": "NATIONALIST",
+     "category": "AIR",
+     "sub": "CONDOR",
+     "combat_strength": 4,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 8,
+     "position": "ZAR",
+     "air_role": "BOMBER",
+     "air_surface": 4
+    },
+    {
+     "id": "N_CAN",
+     "name": "Crucero Canarias",
+     "faction": "NATIONALIST",
+     "category": "NAVAL",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "NAVAL",
+     "movement_allowance": 4,
+     "position": [
+      24,
+      14
+     ],
+     "class": "CRUISER",
+     "air_surface": 3
+    },
+    {
+     "id": "N_TRA",
+     "name": "Transportes de Mallorca",
+     "faction": "NATIONALIST",
+     "category": "NAVAL",
+     "sub": "REGULAR",
+     "combat_strength": 1,
+     "type": "NAVAL",
+     "movement_allowance": 3,
+     "position": "PMA",
+     "class": "TRANSPORT",
+     "air_surface": 1
+    },
+    {
+     "id": "N_BAL",
+     "name": "Columna de Baleares",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "PMA"
+    },
+    {
+     "id": "R_XII",
+     "name": "XII Cuerpo de Ejército",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      20,
+      12
+     ]
+    },
+    {
+     "id": "R_XV",
+     "name": "XV Cuerpo de Ejército",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      19,
+      13
+     ]
+    },
+    {
+     "id": "R_TOR",
+     "name": "Guarnición de Tortosa",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "TOR"
+    },
+    {
+     "id": "R_TOC",
+     "name": "Columna de Tortosa",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "TOR"
+    },
+    {
+     "id": "R_CAS",
+     "name": "Guarnición de Castellón",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "CAS"
+    },
+    {
+     "id": "R_LEV",
+     "name": "Ejército de Levante",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      17,
+      15
+     ]
+    },
+    {
+     "id": "R_LLE",
+     "name": "Guarnición de Lérida",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "LLE"
+    },
+    {
+     "id": "R_CHA",
+     "name": "Cazas Chatos",
+     "faction": "REPUBLICAN",
+     "category": "AIR",
+     "sub": "USSR",
+     "combat_strength": 3,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 7,
+     "position": "VLC",
+     "air_role": "FIGHTER",
+     "air_surface": 2
+    },
+    {
+     "id": "R_LIB",
+     "name": "Destructores de Cartagena",
+     "faction": "REPUBLICAN",
+     "category": "NAVAL",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "NAVAL",
+     "movement_allowance": 4,
+     "position": [
+      20,
+      15
+     ],
+     "class": "DESTROYER",
+     "air_surface": 2
+    }
+   ],
+   "goals": [
+    {
+     "type": "own",
+     "city": "TOR"
+    },
+    {
+     "type": "own",
+     "city": "CAS"
+    }
+   ],
+   "id": "R28",
+   "tier": 10
+  },
+  {
+   "title": "Cataluña",
+   "text": "Diciembre de 1938. Última ofensiva en el este: toma [b]Barcelona[/b] en cinco turnos. Está fortificada y la República aún tiene reservas. Lérida y Tortosa ya son tuyas.",
+   "hint": "Avanza en dos pilas que se cubran entre sí: una por Lérida hacia el nordeste y otra por la costa hacia Tarragona. Toma Tarragona para que la flota apoye y aísla Barcelona por el norte antes del asalto final con artillería, Cóndor y crucero.",
+   "lesson": "Las ciudades grandes caen cuando las rodeas; asaltarlas de frente sale carísimo.",
+   "start_round": 15,
+   "rounds": 5,
+   "ai": true,
+   "level": 2,
+   "points": 3,
+   "ai_attack_column": 2,
+   "cities": [
+    "ZAR",
+    "HUE",
+    "TER",
+    "LLE",
+    "TAR",
+    "TOR",
+    "BCN",
+    "GIR",
+    "CAS",
+    "VLC",
+    "SOR",
+    "CUE"
+   ],
+   "control": {
+    "TOR": "NATIONALIST",
+    "LLE": "NATIONALIST",
+    "CAS": "NATIONALIST",
+    "TER": "NATIONALIST"
+   },
+   "fortifications": {
+    "BCN": "REPUBLICAN"
+   },
+   "recruit_pool": {
+    "NATIONALIST": {
+     "ARMY": 0,
+     "GARRISON": 0
+    },
+    "REPUBLICAN": {
+     "ARMY": 0,
+     "GARRISON": 0
+    }
+   },
+   "units": [
+    {
+     "id": "N_NAV",
+     "name": "Cuerpo de Navarra",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "LLE"
+    },
+    {
+     "id": "N_CTV",
+     "name": "Cuerpo de Tropas Voluntarias",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "CTV",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      24,
+      8
+     ]
+    },
+    {
+     "id": "N_MAR",
+     "name": "Cuerpo Marroquí",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "TOR"
+    },
+    {
+     "id": "N_BLI",
+     "name": "Blindados del CTV",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "CTV",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      24,
+      8
+     ],
+     "armored": true
+    },
+    {
+     "id": "N_MAE",
+     "name": "Cuerpo del Maestrazgo",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      23,
+      12
+     ]
+    },
+    {
+     "id": "N_ARA",
+     "name": "Cuerpo de Aragón",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "LLE"
+    },
+    {
+     "id": "N_ART",
+     "name": "Artillería pesada",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARTILLERY",
+     "movement_allowance": 2,
+     "position": [
+      23,
+      10
+     ]
+    },
+    {
+     "id": "N_CON",
+     "name": "Legión Cóndor",
+     "faction": "NATIONALIST",
+     "category": "AIR",
+     "sub": "CONDOR",
+     "combat_strength": 4,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 8,
+     "position": "ZAR",
+     "air_role": "BOMBER",
+     "air_surface": 4
+    },
+    {
+     "id": "N_CAN",
+     "name": "Crucero Canarias",
+     "faction": "NATIONALIST",
+     "category": "NAVAL",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "NAVAL",
+     "movement_allowance": 4,
+     "position": [
+      25,
+      12
+     ],
+     "class": "CRUISER",
+     "air_surface": 3
+    },
+    {
+     "id": "R_TAR",
+     "name": "Guarnición de Tarragona",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "TAR"
+    },
+    {
+     "id": "R_V",
+     "name": "V Cuerpo de Ejército",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      24,
+      10
+     ]
+    },
+    {
+     "id": "R_XV",
+     "name": "XV Cuerpo de Ejército",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      25,
+      9
+     ]
+    },
+    {
+     "id": "R_BCN",
+     "name": "Milicias de Barcelona",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "BCN"
+    },
+    {
+     "id": "R_CAR",
+     "name": "Carabineros",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "BCN"
+    },
+    {
+     "id": "R_GIR",
+     "name": "Guarnición de Gerona",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "GIR"
+    },
+    {
+     "id": "R_MOS",
+     "name": "Cazas Moscas",
+     "faction": "REPUBLICAN",
+     "category": "AIR",
+     "sub": "USSR",
+     "combat_strength": 3,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 7,
+     "position": "BCN",
+     "air_role": "FIGHTER",
+     "air_surface": 2
+    },
+    {
+     "id": "R_EBR",
+     "name": "Ejército del Ebro",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      25,
+      10
+     ]
+    },
+    {
+     "id": "R_ART",
+     "name": "Artillería de costa",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARTILLERY",
+     "movement_allowance": 2,
+     "position": "BCN"
+    }
+   ],
+   "reserve": [
+    {
+     "id": "R_ULT",
+     "name": "Últimas reservas de Cataluña",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "entry_turn": 17,
+     "spawn": [
+      "BCN",
+      "GIR"
+     ]
+    }
+   ],
+   "goals": [
+    {
+     "type": "own",
+     "city": "BCN"
+    }
+   ],
+   "id": "R29",
+   "tier": 10
+  },
+  {
+   "title": "Conquista Madrid",
+   "text": "El reto final. Toma [b]Madrid[/b] en seis turnos. Está fortificada, la defienden las mejores tropas de la República y llegarán refuerzos por la carretera de Valencia. El Jarama solo se cruza por sus puentes.\n\nUn asalto directo no funcionará: tendrás que cortar el suministro.",
+   "hint": "Madrid se abastece desde Guadalajara y Cuenca. Envía una pila por Sigüenza a tomar Guadalajara y otra a cruzar el puente del Jarama al sur. Cuando Madrid quede aislada, bombardéala cada turno con la artillería y la Cóndor, y asáltala con tres fichas de 4 desde un hexágono sin río.",
+   "lesson": "¡Enhorabuena! Has dominado la estrategia del juego. La campaña completa te espera.",
+   "start_round": 5,
+   "rounds": 6,
+   "ai": true,
+   "level": 2,
+   "points": 6,
+   "ai_attack_column": 2,
+   "cities": [
+    "MAD",
+    "TOL",
+    "GUA",
+    "TAL",
+    "AVI",
+    "SEG",
+    "CUE",
+    "SAL",
+    "VAL",
+    "CIU",
+    "ALB",
+    "CAC"
+   ],
+   "control": {
+    "TOL": "NATIONALIST",
+    "TAL": "NATIONALIST"
+   },
+   "fortifications": {
+    "MAD": "REPUBLICAN"
+   },
+   "recruit_pool": {
+    "NATIONALIST": {
+     "ARMY": 0,
+     "GARRISON": 0
+    },
+    "REPUBLICAN": {
+     "ARMY": 0,
+     "GARRISON": 0
+    }
+   },
+   "units": [
+    {
+     "id": "N_VAR",
+     "name": "Columna Varela",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "TOL"
+    },
+    {
+     "id": "N_YAG",
+     "name": "Cuerpo de Yagüe",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      8,
+      16
+     ]
+    },
+    {
+     "id": "N_BAR",
+     "name": "Columna Barrón",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      7,
+      15
+     ]
+    },
+    {
+     "id": "N_ORG",
+     "name": "División Orgaz",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      6,
+      14
+     ]
+    },
+    {
+     "id": "N_LIT",
+     "name": "División Littorio",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "CTV",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      12,
+      10
+     ]
+    },
+    {
+     "id": "N_MOS",
+     "name": "División Moscardó",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "SEG"
+    },
+    {
+     "id": "N_ART",
+     "name": "Artillería pesada",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARTILLERY",
+     "movement_allowance": 2,
+     "position": [
+      7,
+      15
+     ]
+    },
+    {
+     "id": "N_ENG",
+     "name": "Zapadores de Varela",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 1,
+     "type": "ENGINEER",
+     "movement_allowance": 2,
+     "position": [
+      8,
+      16
+     ]
+    },
+    {
+     "id": "N_CON",
+     "name": "Legión Cóndor",
+     "faction": "NATIONALIST",
+     "category": "AIR",
+     "sub": "CONDOR",
+     "combat_strength": 4,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 8,
+     "position": "SAL",
+     "air_role": "BOMBER",
+     "air_surface": 4
+    },
+    {
+     "id": "N_JU",
+     "name": "Transporte Ju 52",
+     "faction": "NATIONALIST",
+     "category": "AIR",
+     "sub": "CONDOR",
+     "combat_strength": 1,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 8,
+     "position": "SAL",
+     "class": "TRANSPORT",
+     "air_role": "TRANSPORT",
+     "air_surface": 0
+    },
+    {
+     "id": "N_RES",
+     "name": "Bandera de reserva",
+     "faction": "NATIONALIST",
+     "category": "LAND",
+     "sub": "AFRICA",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "SAL"
+    },
+    {
+     "id": "R_MIL",
+     "name": "Milicias de Madrid",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "MAD"
+    },
+    {
+     "id": "R_BLI",
+     "name": "Blindados soviéticos",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      10,
+      14
+     ],
+     "armored": true
+    },
+    {
+     "id": "R_LIS",
+     "name": "División Líster",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "MAD"
+    },
+    {
+     "id": "R_BI11",
+     "name": "XI Brigada Internacional",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "BI",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      8,
+      14
+     ]
+    },
+    {
+     "id": "R_BI12",
+     "name": "XII Brigada Internacional",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "BI",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      10,
+      13
+     ]
+    },
+    {
+     "id": "R_MER",
+     "name": "División Mera",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": "GUA"
+    },
+    {
+     "id": "R_CAM",
+     "name": "División El Campesino",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 3,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "position": [
+      9,
+      15
+     ]
+    },
+    {
+     "id": "R_ART",
+     "name": "Artillería de Madrid",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 4,
+     "type": "ARTILLERY",
+     "movement_allowance": 2,
+     "position": "MAD"
+    },
+    {
+     "id": "R_ENG",
+     "name": "Zapadores de Madrid",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 1,
+     "type": "ENGINEER",
+     "movement_allowance": 2,
+     "position": [
+      10,
+      14
+     ]
+    },
+    {
+     "id": "R_CHA",
+     "name": "Cazas Chatos",
+     "faction": "REPUBLICAN",
+     "category": "AIR",
+     "sub": "USSR",
+     "combat_strength": 3,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 7,
+     "position": "MAD",
+     "air_role": "FIGHTER_BOMBER",
+     "air_surface": 3
+    },
+    {
+     "id": "R_CUE",
+     "name": "Milicias de Cuenca",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "REGULAR",
+     "combat_strength": 2,
+     "type": "GARRISON",
+     "movement_allowance": 3,
+     "position": "CUE"
+    }
+   ],
+   "reserve": [
+    {
+     "id": "R_BI14",
+     "name": "XIV Brigada Internacional",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "BI",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "entry_turn": 6,
+     "spawn": [
+      "CUE",
+      "GUA",
+      "MAD"
+     ]
+    },
+    {
+     "id": "R_BI15",
+     "name": "XV Brigada Internacional",
+     "faction": "REPUBLICAN",
+     "category": "LAND",
+     "sub": "BI",
+     "combat_strength": 4,
+     "type": "ARMY",
+     "movement_allowance": 4,
+     "entry_turn": 7,
+     "spawn": [
+      "CUE",
+      "GUA",
+      "MAD"
+     ]
+    },
+    {
+     "id": "R_MOSC",
+     "name": "Cazas Moscas",
+     "faction": "REPUBLICAN",
+     "category": "AIR",
+     "sub": "USSR",
+     "combat_strength": 3,
+     "type": "AIR",
+     "movement_allowance": 0,
+     "range": 7,
+     "air_role": "FIGHTER",
+     "air_surface": 2,
+     "entry_turn": 8,
+     "spawn": [
+      "MAD",
+      "ALB"
+     ]
+    }
+   ],
+   "goals": [
+    {
+     "type": "own",
+     "city": "MAD"
+    }
+   ],
+   "id": "R30",
+   "tier": 10
+  }
+ ]
+}
