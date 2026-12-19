@@ -1826,3 +1826,13 @@ func load_state(state: Dictionary) -> void:
 			current.assign(state[name])
 		else:
 			set(name, state[name])
+	for unit in units:
+		if unit.get("category", "") != "NAVAL" or int(unit.get("movement_allowance", 0)) > 0:
+			continue
+		var naval_kind: String = unit.get("class", "")
+		if naval_kind.is_empty():
+			naval_kind = _class_from_unit(unit)
+			unit["class"] = naval_kind
+		unit.movement_allowance = NAVAL_MOVEMENT.get(naval_kind, 4)
+		if int(unit.get("remaining_movement", 0)) <= 0:
+			unit.remaining_movement = int(unit.movement_allowance)
