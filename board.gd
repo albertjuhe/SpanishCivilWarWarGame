@@ -401,7 +401,7 @@ func _draw_legend() -> void:
 			tr("Acorazado 4-3 (4 rallitas): buque insignia; crucero 3-4 (3); destructor 2-4 (2); submarino 2-4 (2); transporte 1-3 (1)."),
 			tr("Primer número: fuerza de combate. Segundo: hexágonos que puede navegar por turno."),
 			tr("Destructor: +1 contra submarinos y único barco que puede atacarlos."),
-			tr("Submarino: solo lo atacan destructores o aviones; él ataca barcos salvo destructores."),
+			tr("Submarino: solo lo atacan destructores o aviones; hunde transportes y, contra cruceros o acorazados, lanza torpedos."),
 			tr("Rallitas: factor aire-superficie (4 el acorazado, 3 el crucero, 2 el destructor)."),
 			tr("Cada barco usa su propio factor de movimiento; «+1»: tropas embarcadas (máx. 2).")]],
 		[{"category": "LAND", "type": "ANTIAIR", "faction": REPUBLIC, "sub": "REGULAR", "name": Lang.unit_name("Artillería antiaérea"), "source_name": "Artillería antiaérea",
@@ -1145,6 +1145,8 @@ func _preview_attack(index: int, target: Vector2i) -> Dictionary:
 			return {}
 		var air := rules.air_support(target, faction, rules.units[defenders[0]].faction, false)
 		var naval := Vector2i(rules.naval_battle_strength(attackers, defenders) + air.x, rules.naval_battle_strength(defenders, attackers) + air.y)
+		if rules.torpedo_only(attackers, defenders):
+			return {"torpedo": true, "column": -2, "air": air, "values": naval, "raw": -2}
 		var naval_column := rules.odds_column(naval.x, naval.y)
 		return {"column": naval_column, "air": air, "values": naval, "raw": naval_column}
 	var defenders := rules.land_stack(target)
@@ -1417,13 +1419,17 @@ func _click_cell(cell: Vector2i) -> void:
 		var roll := _throw()
 		var result: String
 		var kind := tr("Ataque")
+		var dice_kind := "CRT"
 		var naval: bool = rules.is_naval(selected) and rules.enemy_fleet_at(cell, player)
 		if naval:
 			kind = tr("Combate naval")
+			if rules.is_torpedo_attack(origin, cell, player):
+				kind = tr("Ataque de torpedo")
+				dice_kind = "TORPEDO"
 		elif rules.is_naval(selected):
 			kind = tr("Desembarco anfibio")
 		dice_focus = screen_center(cell)
-		if not await _roll_dice(roll, tr("%s en %s") % [kind, place_name(cell)]):
+		if not await _roll_dice(roll, tr("%s en %s") % [kind, place_name(cell)], dice_kind):
 			return
 		if naval:
 			result = rules.naval_attack(origin, cell, player, roll)
@@ -1596,6 +1602,9 @@ func _draw_dice(font: Font) -> void:
 	if dice_kind == "BOMBARD":
 		_draw_bombard_table(font, panel, table_origin, cell_size)
 		return
+	if dice_kind == "TORPEDO":
+		_draw_torpedo_table(font, panel, table_origin, cell_size)
+		return
 	var column := clampi(dice_column, 0, Rules.ODDS.size() - 1)
 	var settled := not dice_rolling and not dice_result.is_empty()
 	var in_table := settled and dice_column == column
@@ -1659,6 +1668,34 @@ func _draw_bombard_table(font: Font, panel: Rect2, table_origin: Vector2, cell_s
 			or dice_result in ["DUEL_DE", "DUEL_EX", "DUEL_DR"]
 		draw_string(font, panel.position + Vector2(14, 52), tr("Dado %d · %s") % [dice_value, bombard_text(dice_result)],
 			HORIZONTAL_ALIGNMENT_LEFT, panel.size.x - 28, 15, _result_color("DE" if hit_now else "NE").lightened(0.35))
+	else:
+		draw_string(font, panel.position + Vector2(14, 52), tr("Tirando el dado…"), HORIZONTAL_ALIGNMENT_LEFT, -1, 15, Color(INK, 0.7))
+
+
+func _draw_torpedo_table(font: Font, panel: Rect2, table_origin: Vector2, cell_size: Vector2) -> void:
+	var settled := not dice_rolling and not dice_result.is_empty()
+	var start := panel.position + table_origin
+	var wide := Vector2((panel.size.x - table_origin.x - 12) / 5.0, cell_size.y)
+	_center_text(font, start + Vector2(wide.x / 2.0, cell_size.y + 5), tr("Dado"), 13, INK)
+	_center_text(font, start + Vector2(wide.x / 2.0, cell_size.y * 2 + 5), tr("Resultado"), 13, INK)
+	var outcomes := {Rules.TORPEDO_HIT: ["DE", tr("hunde")], Rules.TORPEDO_MISS: ["NE", tr("falla")],
+		Rules.TORPEDO_RETREAT: ["AR", tr("se retira")], Rules.TORPEDO_CAUGHT: ["AE", tr("lo hunden")]}
+	for index in range(Rules.DIE_MIN, Rules.DIE_MAX + 1):
+		var offset := Vector2(wide.x * (index - Rules.DIE_MIN + 1), cell_size.y * 0.5)
+		var outcome: Array = outcomes.get(index, ["NE", tr("falla")])
+		var rolled := settled and index == dice_value
+		var box := Rect2(start + offset + Vector2(0, cell_size.y), wide)
+		if rolled:
+			draw_rect(Rect2(start + offset, wide).grow(-1), Color(INK, 0.25))
+			draw_rect(box.grow(-1), _result_color(outcome[0]))
+		_center_text(font, start + offset + Vector2(wide.x / 2.0, 17), str(index), 13, INK)
+		_center_text(font, box.get_center() + Vector2(0, 5), outcome[1], 13,
+			Color.WHITE if rolled else Color(INK, 0.75))
+	draw_string(font, panel.position + Vector2(14, panel.size.y - 22),
+		tr("Torpedo: 2 hunde el buque, 3 falla, 4 el submarino se retira y 5 lo hunden."), HORIZONTAL_ALIGNMENT_LEFT, panel.size.x - 28, 13, Color(INK, 0.7))
+	if settled:
+		draw_string(font, panel.position + Vector2(14, 52), tr("Dado %d · %s") % [dice_value, dice_result],
+			HORIZONTAL_ALIGNMENT_LEFT, panel.size.x - 28, 15, _result_color(dice_result).lightened(0.35))
 	else:
 		draw_string(font, panel.position + Vector2(14, 52), tr("Tirando el dado…"), HORIZONTAL_ALIGNMENT_LEFT, -1, 15, Color(INK, 0.7))
 
@@ -1897,9 +1934,10 @@ func _draw_target_previews(font: Font, radius: float) -> void:
 	for cell in target_previews:
 		var preview: Dictionary = target_previews[cell]
 		var column: int = preview.column
-		var odds := "<1:3" if column < 0 else (">6:1" if column >= Rules.ODDS.size() else "%d:%d" % [Rules.ODDS[column].x, Rules.ODDS[column].y])
+		var torpedo: bool = preview.get("torpedo", false)
+		var odds := tr("Torpedo · 2 hunde") if torpedo else ("<1:3" if column < 0 else (">6:1" if column >= Rules.ODDS.size() else "%d:%d" % [Rules.ODDS[column].x, Rules.ODDS[column].y]))
 		var modifiers: Array = preview.get("modifiers", [])
-		if not modifiers.is_empty() and column >= 0 and column < Rules.ODDS.size():
+		if not torpedo and not modifiers.is_empty() and column >= 0 and column < Rules.ODDS.size():
 			odds += " (" + ", ".join(modifiers) + ")"
 		var air: Vector2i = preview.air
 		var values: Vector2i = preview.get("values", Vector2i(-1, -1))
@@ -1914,7 +1952,7 @@ func _draw_target_previews(font: Font, radius: float) -> void:
 			crossing = tr("puente: puedes avanzar") if rules.has_bridge(rules.units[selected].position, cell) else tr("sin puente: no avanzas")
 			lines.append(crossing)
 		var hopeless := ""
-		if not rules.can_defender_lose(column):
+		if not torpedo and not rules.can_defender_lose(column):
 			hopeless = tr("no puedes ganar: solo NE, AR o AE")
 			lines.append(hopeless)
 		var font_size := clampi(roundi(radius * 0.28), 10, 16)
@@ -1924,7 +1962,7 @@ func _draw_target_previews(font: Font, radius: float) -> void:
 		var height := lines.size() * (font_size + 4) + 6
 		var anchor := screen_center(cell) + Vector2(0, radius * 0.56 + height / 2.0 - radius * 0.1)
 		var box := Rect2(anchor - Vector2(width / 2.0 + 6, height / 2.0), Vector2(width + 12, height))
-		var tone := Color("#3f8a4a") if column >= 4 else (Color("#b08a2e") if column >= 2 else Color("#b0413e"))
+		var tone := Color("#b08a2e") if torpedo else (Color("#3f8a4a") if column >= 4 else (Color("#b08a2e") if column >= 2 else Color("#b0413e")))
 		draw_rect(box, Color(0, 0, 0, 0.82))
 		draw_rect(box, tone.lightened(0.2), false, 2.0)
 		for line in lines.size():

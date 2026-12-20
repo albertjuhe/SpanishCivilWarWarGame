@@ -178,7 +178,8 @@ func _build() -> void:
 		"(al seleccionarlo, los objetivos salen en naranja): acierta con 2, 4 o 5 y el factor de las rallitas decide si el avión sobrevive.\n\n" +
 		"Por rol: el [b]caza[/b] es superior en duelo aéreo pero a superficie solo acierta con 4 o 5; el [b]caza-bombardero[/b] " +
 		"es polivalente; el [b]bombardero[/b] castiga tierra, barcos y puentes pero no ataca aviones. En el mar, el [b]destructor[/b] " +
-		"es el único que ataca submarinos y suma +1 contra ellos; el [b]submarino[/b] solo es atacable por destructores o aviones.\n\n" +
+		"es el único que ataca submarinos y suma +1 contra ellos; el [b]submarino[/b] solo es atacable por destructores o aviones, " +
+		"pero contra cruceros y acorazados lanza torpedos (2 hunde, 3 falla, 4 se retira, 5 lo hunden).\n\n" +
 		"En el turno enemigo tus aviones vuelven a estar listos y [b]defienden[/b] en los combates que haya dentro de su alcance.",
 		{"next": true, "mark": func(): return [city("CEU")]})
 	_step("Terminar el turno",

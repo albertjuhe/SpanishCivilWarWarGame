@@ -66,6 +66,6 @@ Además de las fichas ya existentes, el prototipo incorpora para ambos bandos:
 - **Cazas** (`FIGHTER`): 2-6 con 2 rallitas; +1 en duelo aéreo y a superficie solo aciertan con 4 o 5.
 - **Cazas-bombarderos** (`FIGHTER_BOMBER`): 3-6 con 3 rallitas; polivalentes, sin bonificaciones.
 - **Bombarderos** (`BOMBER`): 2-4 con 4 rallitas; atacan tierra, barcos y puentes, no aviones; −1 en duelo.
-- **Submarinos**: 2-4 con 2 rallitas; solo atacables por destructores o aviones, y no atacan destructores.
+- **Submarinos**: 2-4 con 2 rallitas; solo atacables por destructores o aviones, y no atacan destructores. Contra cruceros y acorazados lanzan torpedos (2 hunde, 3 falla, 4 se retira, 5 lo hunden).
 - **Destructores adicionales** 2-4 con 2 rallitas (+1 contra submarinos) y **transportes navales** 1-3 con 1 rallita.
 - **Buques insignia**: un único acorazado 4-3 con 4 rallitas por bando (Acorazado España y Acorazado Jaime I). No se añade ningún otro 4-3.

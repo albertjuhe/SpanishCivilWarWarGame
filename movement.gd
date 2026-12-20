@@ -41,6 +41,10 @@ const BOMBARD_SHIPS := ["BATTLESHIP", "CRUISER"]
 const NAVAL_MOVEMENT := {"BATTLESHIP": 3, "CRUISER": 4, "DESTROYER": 4, "SUBMARINE": 4, "TRANSPORT": 3}
 const AIR_ROLES := ["FIGHTER", "FIGHTER_BOMBER", "BOMBER", "TRANSPORT"]
 const AIR_SURFACE_DEFAULT := 1
+const TORPEDO_HIT := 2
+const TORPEDO_MISS := 3
+const TORPEDO_RETREAT := 4
+const TORPEDO_CAUGHT := 5
 const CRT := [
 	["AR", "AE", "AE", "AE"],
 	["NE", "AR", "AE", "AE"],
@@ -1026,6 +1030,8 @@ func naval_attack(origin: Vector2i, target: Vector2i, faction: String, dice: int
 	defenders = defenders.filter(func(index): return attackers.any(func(attacker): return naval_pair_allowed(attacker, index)))
 	if attackers.is_empty():
 		return ""
+	if torpedo_only(attackers, defenders):
+		return resolve_torpedo(attackers, defenders, origin, target, dice)
 	var attack_value := naval_battle_strength(attackers, defenders)
 	var defense := naval_battle_strength(defenders, attackers)
 	var step := record("COMBATE_NAVAL", attackers[0], origin, target)
@@ -1054,6 +1060,53 @@ func naval_attack(origin: Vector2i, target: Vector2i, faction: String, dice: int
 	return result
 
 
+func torpedo_only(attackers: Array, defenders: Array) -> bool:
+	return attackers.all(func(index): return naval_class(index) == "SUBMARINE") \
+		and defenders.all(func(index): return naval_class(index) in ["CRUISER", "BATTLESHIP"])
+
+
+func is_torpedo_attack(origin: Vector2i, target: Vector2i, faction: String) -> bool:
+	var defenders := naval_stack(target).filter(func(index): return units[index].faction != faction)
+	var attackers := naval_stack(origin).filter(func(index): return units[index].faction == faction \
+		and not units[index].attacked and can_engage_naval(index, defenders))
+	defenders = defenders.filter(func(index): return attackers.any(func(attacker): return naval_pair_allowed(attacker, index)))
+	return not attackers.is_empty() and torpedo_only(attackers, defenders)
+
+
+func torpedo_result(dice: int) -> String:
+	match dice:
+		TORPEDO_HIT:
+			return "DE"
+		TORPEDO_MISS:
+			return "NE"
+		TORPEDO_RETREAT:
+			return "AR"
+		TORPEDO_CAUGHT:
+			return "AE"
+	return "NE"
+
+
+func resolve_torpedo(attackers: Array, defenders: Array, origin: Vector2i, target: Vector2i, dice: int) -> String:
+	var result := torpedo_result(dice)
+	last_column = -2
+	var step := record("COMBATE_NAVAL", attackers[0], origin, target)
+	record_end(step, {"resultado": result, "dado": dice, "torpedo": 1,
+		"ataque": strength(attackers), "defensa": strength(defenders)})
+	for index in attackers:
+		units[index].attacked = true
+	match result:
+		"DE":
+			for index in defenders:
+				eliminate(index)
+		"AR":
+			for index in attackers:
+				send_to_port(index)
+		"AE":
+			for index in attackers:
+				eliminate(index)
+	return result
+
+
 func can_engage_naval(attacker: int, defenders: Array) -> bool:
 	return defenders.any(func(index): return naval_pair_allowed(attacker, index))
 
@@ -1064,7 +1117,7 @@ func naval_pair_allowed(attacker: int, defender: int) -> bool:
 	if defender_class == "SUBMARINE":
 		return attacker_class == "DESTROYER"
 	if attacker_class == "SUBMARINE":
-		return defender_class not in ["SUBMARINE", "DESTROYER"]
+		return defender_class in ["TRANSPORT", "CRUISER", "BATTLESHIP"]
 	return true
 
 

@@ -684,3 +684,14 @@ bb824deead • Fortification: 3 PP, on a hex with one of your counters. It lower
 94b1bfd232 Where they appear
 9ef13a32f7 In a city that has been yours since the start of the turn, outside the enemy zone of control and with free room (3 counters per hex). They can move and fight that same turn.
 1139e97251 Historical reinforcements from the calendar arrive for free on their turn: they cost no PP.
+fc6f7cff09	Submarine: only destroyers or aircraft can attack it; it sinks transports and launches torpedoes at cruisers and battleships.
+775f7c4e7a	Torpedo attack
+7c28840263	Rolling the die…
+981ddf3d1a	Die %d · %s
+2e45bc5204	sinks
+65835262a7	misses
+9d46e878ac	withdraws
+e5f21a0fcf	is sunk
+8c7187e5b2	Torpedo: 2 sinks the ship, 3 misses, 4 the submarine withdraws and 5 it is sunk.
+911c09a433	Torpedo · 2 sinks
+043862d0c9	Each aircraft supports [b]one combat only[/b] per turn, the first one you make within its range. If you want to save it, select it in the combat phase and press [b]Reserve aircraft[/b]: it will not support your attacks.\n\nYou can also use it to [b]bomb directly[/b] an enemy aircraft, land unit or ship within its range (when selected, the targets appear in orange): it hits on 2, 4 or 5 and the bar factor decides whether the aircraft survives.\n\nBy role: the [b]fighter[/b] is superior in air duels but only hits surface targets on 4 or 5; the [b]fighter-bomber[/b] is versatile; the [b]bomber[/b] punishes land, ships and bridges but cannot attack aircraft. At sea, the [b]destroyer[/b] is the only ship that attacks submarines and gets +1 against them; the [b]submarine[/b] can only be attacked by destroyers or aircraft, but launches torpedoes at cruisers and battleships (2 sinks, 3 misses, 4 withdraws, 5 is sunk).\n\nOn the enemy turn your aircraft are ready again and [b]defend[/b] in combats within their range.

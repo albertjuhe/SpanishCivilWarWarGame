@@ -359,9 +359,13 @@ func choose_naval_attack(rules: Rules, level: int, random: RandomNumberGenerator
 				and attackers.any(func(attacker): return rules.naval_pair_allowed(attacker, index)))
 			if defenders.is_empty():
 				continue
+			var torpedo := rules.torpedo_only(attackers, defenders)
 			var column := rules.odds_column(rules.naval_battle_strength(attackers, defenders),
 				rules.naval_battle_strength(defenders, attackers))
-			if (level == 0 and random.randf() < 0.5) or (level >= 1 and column >= level + 1):
+			if torpedo:
+				if (level == 0 and random.randf() < 0.5) or (level >= 1 and random.randf() < 0.5 + 0.15 * level):
+					return [origin, target]
+			elif (level == 0 and random.randf() < 0.5) or (level >= 1 and column >= level + 1):
 				return [origin, target]
 	return []
 
