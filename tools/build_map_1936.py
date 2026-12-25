@@ -250,6 +250,11 @@ def main():
             else:
                 line.append("^" if mountain else ".")
         grid.append(line)
+    # La perspectiva de la foto hace caer el centro de dos casillas del
+    # borde oeste de Portugal sobre tierra. Son mar y sin ellas el Atlántico
+    # norte queda desconectado del Mediterráneo.
+    for cell in [(0, 25), (0, 26)]:
+        grid[cell[1]][cell[0]] = "~"
 
     def nearest(x, y, accept, taken):
         options = [(math.dist((x, y), center(c, r)), c, r)

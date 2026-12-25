@@ -232,17 +232,28 @@ Normas generales:
 - Doble referencia `position` y `occupying_unit_ids`, que se actualizan juntas.
 - El guardado serializa todo el árbol JSON.
 
-### Dataset de entrenamiento (retos)
+### Dataset de entrenamiento (retos y campañas)
 
-`recorder.gd` guarda las partidas de los retos para entrenar modelos (por ejemplo, `PostGrau/DeepLearning/GuerraCivilModel`).
+`recorder.gd` guarda las partidas de retos y campañas para entrenar modelos (por ejemplo, `PostGrau/DeepLearning/GuerraCivilModel`).
 
 - **Activación:**
-  - Para tus partidas: casilla «Guardar mis partidas de retos para entrenar una IA» del menú.
+  - Para tus partidas: casilla «Guardar mis partidas para entrenar una IA» del menú.
   - En scripts: variable `ESTRATEGIA_DATASET=1`.
 - **Carpeta:**
   - Por defecto, `dataset/` del proyecto (con `.gdignore`). Se cambia con `ESTRATEGIA_DATASET_DIR`.
-  - Un archivo `RNN_fecha_semilla.jsonl` por partida.
-  - Se escribe al acabar el reto. Si se abandona o se reintenta, queda con `terminada: false` y `resultado: null`.
+  - Un archivo `RNN_fecha_semilla.jsonl` por reto y `CAMP_fecha_semilla.jsonl` por campaña.
+  - Se escribe al acabar la partida. Si se abandona o se reintenta, queda con `terminada: false` y `resultado: null`.
+- **Campaña (`modo: campana`):**
+  - Graba las 1.571 casillas del mapa completo, no una ventana de radio 5.
+  - `radio` es 0 y `normalizacion_coords` es `minmax`: las coordenadas del mapa se normalizan entre −1 y 1.
+  - `jugada.destino` nunca vale −1: `cell_index` contiene todas las casillas del mapa.
+  - Formato compacto (`version: 3`, `formato: compacto`): unos 17 KB por paso (~6 MB por campaña de 380 pasos), frente a ~52 KB con el formato de retos.
+  - `estatico.flags_hex` guarda en la cabecera los flags que no cambian (ciudad, puerto, aeródromo, río, carretera). Cada paso guarda solo lo dinámico.
+  - `estado.bando_hex`, `suministro_hex`, `zoc_enemiga` y `meta_hex` van en RLE: pares `[valor, repeticiones]`.
+  - `estado.fortificaciones` es la lista de índices de casilla fortificados; `puentes` la lista `[hex, dirección]`.
+  - `estado.flags_hex` ya no se emite por paso: se reconstruye con `estatico.flags_hex` + `fortificaciones` + `puentes`.
+  - Las campañas antiguas (v2) se convierten con `python3 tools/compact_campaign.py FICHERO.jsonl [SALIDA.jsonl]`.
+  - Sin retos, `rondas_restantes` usa el número de rondas del calendario de campaña.
 - **Generación masiva:**
   - Comando: `RETOS=1-30 PARTIDAS=20 godot --headless --path . --script tools/generate_dataset.gd`.
   - La IA juega los dos bandos (`NIVELES_BOT`, por defecto `0,1,2`, rotando por partida).
@@ -255,13 +266,13 @@ Normas generales:
   - Ataques resueltos: AE 55, AR 93, EX 50, DR 69, DE 74, NE 46. Bombardeos: 351 aciertos, 217 fallos y 105 puentes volados.
   - El bando del reto ganó 53 de las 180 partidas (el bot no planifica cercos y pierde varios retos fáciles).
   - Los 147 ficheros de los retos anteriores están en `dataset_retos_antiguos/`.
-- **Ventana:** hexagonal de radio 5 (91 casillas), centrada en la primera casilla objetivo del reto. Orden: `dq` de −5 a 5 y, dentro, `dr` creciente; las coordenadas están en `celdas_qr`.
+- **Ventana (retos):** hexagonal de radio 5 (91 casillas), centrada en la primera casilla objetivo del reto. Orden: `dq` de −5 a 5 y, dentro, `dr` creciente; las coordenadas están en `celdas_qr`. En campaña, `celdas_qr` son las 1.571 casillas del mapa ordenadas por fila y columna.
 - **Primera línea (`tipo: cabecera`):**
   - Reto, título, bando del reto, nivel de la IA, semilla, origen (`partida` o `bot`), ganador, rondas y vocabularios.
   - `vocabulario_unidades`: diccionario global `nombre de unidad → número` (1–275, ordenado por nombre, igual en todos los ficheros). Está congelado en `data/vocabulario_unidades.json`: el número de una unidad nunca cambia; si se añade una unidad nueva se le asigna el siguiente número al final. El 0 queda libre para unidades desconocidas; sirve como tabla de embeddings.
   - Terreno: 0 llanura, 1 montaña, 2 mar, 3 neutral bloqueado, 4 Portugal, 5 fuera del mapa.
   - Fichas: 0 ejército, 1 blindado, 2 guarnición, 3 ingenieros, 4 artillería, 5 caza, 6 bombardero, 7 transporte aéreo, 8 acorazado, 9 crucero, 10 destructor, 11 transporte naval, 12 portugués, 13 vacío, 14 caza-bombardero, 15 submarino.
-  - `estatico`, que no cambia en la partida: `id_terreno`, `coords_qr` (relativas, divididas por 5), `rios_borde` y `carreteras_borde` (6 bordes en el orden de `direcciones`) y `produccion_hex`.
+  - `estatico`, que no cambia en la partida: `id_terreno`, `coords_qr` (en retos, relativas y divididas por 5; en campaña, normalizadas minmax entre −1 y 1), `rios_borde` y `carreteras_borde` (6 bordes en el orden de `direcciones`) y `produccion_hex`.
 - **Una línea por jugada (`tipo: paso`), registrada antes de aplicarla:**
   - `faccion` y `bando` (1 nacional, −1 republicano); `jugador` (`humano` o `ia`); `lado` (`reto` o `rival`); `fase`.
   - `global`: ronda, rondas restantes, PP y ciudades propios y enemigos, carreteras y Portugal.
@@ -312,7 +323,8 @@ Abre la carpeta en Godot 4.7.2 y pulsa F5. Eliges bando (República o Nacional) 
   - Lleva a Ceuta a los ejércitos de África que no cruzan por el puente aéreo y los traslada a un puerto peninsular, arriesgando la intercepción en el Estrecho.
   - En Normal busca combates navales a 1:1 o mejor, y en Difícil a 2:1 o mejor.
 - Aviación:
-  - Bases: ciudades propias con aeródromo o con 2 PP o más, sin enemigos dentro. Los aeródromos extra (Lleida, Tarragona, Girona y Guadalajara) se añadieron porque Barcelona y Madrid no tenían ninguna base propia a su alcance y sus aviones no podían moverse. Una vez por turno, en la fase de movimiento, un avión puede cambiar a otra base dentro de su radio (6–8 según la ficha).
+  - Bases: ciudades propias con aeródromo o con 2 PP o más, sin enemigos dentro ni aviones enemigos. Los aeródromos extra (Lleida, Tarragona, Girona y Guadalajara) se añadieron porque Barcelona y Madrid no tenían ninguna base propia a su alcance y sus aviones no podían moverse. Una vez por turno, en la fase de movimiento, un avión puede cambiar a otra base dentro de su radio de traslado (una vez y media su alcance: 9–12 según la ficha). El alcance de combate y de apoyo sigue siendo el de la ficha (6–8).
+  - Los refuerzos aéreos solo pueden desplegarse en una base propia (`is_air_base`), no en cualquier ciudad.
   - Cada escuadrilla actúa una vez en el turno de cada bando. Se suma sola a la primera batalla terrestre, naval o anfibia que quede dentro de su radio, tanto en ataque como en defensa.
   - Si los dos bandos aportan aviones, primero hay un duelo aéreo con la CRT. AE: cae el avión atacante más débil y el resto no apoya. AR: los atacantes no apoyan. EX: cae uno de cada bando. DR: los defensores no apoyan. DE: cae el defensor más débil y el resto no apoya.
   - El mensaje del combate indica el duelo y el apoyo aéreo de cada bando.
@@ -338,7 +350,7 @@ Abre la carpeta en Godot 4.7.2 y pulsa F5. Eliges bando (República o Nacional) 
 
 - La silueta y la escala se aproximan a la foto; los ríos no se copian del tablero.
 - Los PP solo se gastan en fortificaciones (3 PP, máximo 2 por bando). No hay reclutamiento ni reconstrucción con PP: las tropas nuevas llegan únicamente por el calendario de refuerzos.
-- Si una unidad terrestre enemiga entra en el hexágono de un avión o un barco, estos quedan eliminados, junto con las tropas embarcadas.
+- Si una unidad terrestre enemiga entra en el hexágono de un avión o un barco, estos quedan eliminados, junto con las tropas embarcadas. Si el avión estaba en una ciudad, se destruye en tierra: la interfaz lo indica con un mensaje («El avión enemigo … queda destruido en tierra al ocupar la base»). Un avión no puede cambiar de base a una ciudad que tenga un avión enemigo, de modo que dos aviones enemigos no pueden coexistir en la misma base.
 - El apoyo aéreo es automático para los combates; además, en la fase de Combate un avión puede bombardear directamente aviones, tierra o barcos dentro de su alcance (dado 2/4/5). El factor aire-superficie son las rallitas de la ficha: se usa al atacar desde el aire y al defenderse de un avión. Los aviones eliminados no se reconstruyen.
 - Roles aéreos (`air_role`): **caza** (2-6, 2 rallitas) suma +1 en duelo aéreo y a superficie solo acierta con 4 o 5; **caza-bombardero** (3-6, 3 rallitas, marca «FB») es polivalente; **bombardero** (2-4, 4 rallitas) ataca tierra, barcos y puentes, pero no aviones y resta 1 en duelo; **transporte** (1-4, 0 rallitas).
 - Roles navales: **acorazado** 4-3 (4 rallitas), **crucero** 3-4 (3), **destructor** 2-4 (2), **submarino** 2-4 (2) y **transporte** 1-3 (1). El destructor suma +1 contra submarinos y es el único barco que puede atacarlos; el submarino no puede atacar destructores y solo aviones o destructores pueden atacarlo. Contra **cruceros y acorazados** el submarino lanza **torpedos** con tirada propia: 2 hunde el buque, 3 falla, 4 el submarino se retira y 5 lo hunden. Acorazados y cruceros bombardean a 2 hexágonos; destructores y submarinos no bombardean puentes ni tierra.

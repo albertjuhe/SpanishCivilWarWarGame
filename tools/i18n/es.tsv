@@ -84,6 +84,7 @@ ea71b362e3	Portugal
 79ce83303e	Borde rojo: República · Borde amarillo: Nacional. El relleno indica el contingente.
 3525f717c9	Círculo negro con número: fichas apiladas en el hexágono (se ve la más fuerte; tócalo para elegir otra).
 d5b87c0009	«+Av» / «+Fl»: aviones o barcos en el mismo hexágono. Amplía el mapa para ver dibujos y nombres.
+f3b8ae94dd	Si una unidad terrestre entra en una ciudad con un avión enemigo, el avión queda destruido en tierra. Un avión no puede cambiar de base a una ciudad con avión enemigo.
 b3efa60be7	Avión morado en la esquina: el ejército puede volar con el puente aéreo (Ceuta → Sevilla o Cádiz, turnos 1 y 2).
 a51c027fe6	Rallitas junto al tipo: factor aire-superficie (1 infantería; 2 blindados, cazas y destructores; 3 cruceros; 4 antiaéreas, bombarderos y acorazados).
 503b3211e6	Barco en el borde de una ciudad, unido con una raya: flota amarrada en ese puerto.
@@ -162,6 +163,8 @@ d53e3fa05d	Combate naval en %s: dado %d · %s
 5347cb7da1	%s eliminado
 d10444f7cd	aguas de
 f9a0fd6b80	cerca de
+df3e3f23e9	El avión enemigo %s queda destruido en tierra al ocupar la base.
+449d3920a4	Los aviones enemigos %s quedan destruidos en tierra al ocupar la base.
 cacd8a0c26	Empate.
 12cc3756a1	Victoria republicana por aniquilación.
 0573388794	Victoria nacional por aniquilación.
@@ -293,8 +296,8 @@ f58f2ce2e4	Turno %d · Juegas: %s
 d7998af4c8	Empezar nueva
 847607d75e	Cancelar
 a26ac1f38c	Ajustes · Idioma:
-13a94fdfe1	Guardar mis partidas de retos para entrenar una IA
-40c7a1ce48	Cada jugada se guarda en la carpeta dataset del proyecto, en formato JSON.
+65f760e475	Guardar mis partidas para entrenar una IA
+b429581d6e	Guarda en la carpeta dataset del proyecto, en formato JSON, las jugadas de retos y campañas.
 7174b1d173	Cae Bilbao: la República pierde %d PP por turno de forma permanente%s.
 3054ed614f	 desde el turno %d
 14becc846e	Cae el Frente Norte: el bando Nacional gana +%d PP por turno de industria pesada%s.
@@ -568,7 +571,7 @@ de9da71166	Cada turno tiene tres fases: [b]Refuerzos[/b] (llegan tropas y se for
 281d767c3d	Las 6 casillas que rodean a una unidad enemiga son su [b]zona de control[/b] (ZOC). Al entrar en ella una ficha se detiene: por eso algunas casillas salían en naranja. Un río sin puente corta la ZOC: el enemigo de la otra orilla no te detiene.\n\nTu columna está ahora pegada a las [b]Milicias de Huelva[/b] y podrá atacarlas en la fase de combate.
 319275d7bb	En los turnos 1 y 2 los Nacionales pueden llevar en avión hasta 2 ejércitos de Ceuta a Sevilla o Cádiz.\n\n[b]Haz esto:[/b] toca Ceuta para seleccionar el [b]Ejército de África I[/b]. En una pila, cada toque elige la ficha siguiente. Después toca [b]Sevilla[/b], marcada en morado.
 b3d73d08fa	Aviación: cambiar de base
-8dca3284b0	La [b]Escuadrilla de Tablada[/b] está en Cádiz. Al seleccionarla verás su [b]alcance[/b] (6 casillas, con borde discontinuo): apoya sola los combates que haya dentro de esa zona. En la fase de Combate también puede bombardear directamente a un enemigo dentro de su alcance (dado 2/4/5), con riesgo de ser derribada según el factor aire-superficie de las rallitas.\n\nEn la fase de Movimiento puede cambiar de base una vez por turno a una ciudad propia con aeródromo o de 2 PP o más.\n\n[b]Haz esto:[/b] tócala y llévala a [b]Sevilla[/b].
+5a4bfc709b	La [b]Escuadrilla de Tablada[/b] está en Cádiz. Al seleccionarla verás su [b]alcance[/b] (6 casillas, con borde discontinuo): apoya sola los combates que haya dentro de esa zona. En la fase de Combate también puede bombardear directamente a un enemigo dentro de su alcance (dado 2/4/5), con riesgo de ser derribada según el factor aire-superficie de las rallitas.\n\nEn la fase de Movimiento puede cambiar de base una vez por turno a una ciudad propia con aeródromo o de 2 PP o más, dentro de su radio de traslado (una vez y media su alcance).\n\n[b]Haz esto:[/b] tócala y llévala a [b]Sevilla[/b].
 9b05124d43	La [b]Flotilla del Estrecho[/b] está en Ceuta y puede llevar 2 ejércitos. Para embarcar, la ficha tiene que estar en el puerto con el barco y no haberse movido.\n\n[b]Haz esto:[/b] toca Ceuta hasta seleccionar el [b]Ejército de África II[/b] y pulsa [b]Embarcar[/b], abajo. Repite con el [b]África III[/b].
 a5c4921a96	Navegar
 99ab2d33e7	Cada barco tiene un [b]factor de movimiento[/b]: el segundo número de su ficha. La [b]Flotilla del Estrecho[/b] es [b]1-3[/b], así que navega hasta 3 casillas por turno.\n\nLas casillas azules son las alcanzables. Un barco se detiene al llegar junto a una flota enemiga y, si lleva tropas, puede ser interceptado.\n\nEste turno acércate a la casilla marcada; el próximo llegarás frente a [b]Málaga[/b].\n\n[b]Haz esto:[/b] selecciona la flotilla en Ceuta y llévala a la casilla marcada.

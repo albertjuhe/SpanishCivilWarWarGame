@@ -16,6 +16,7 @@ const UNIT_SOURCES := ["res://data/scenario_1936.json", "res://data/scenario_tut
 	"res://data/scenario_tutorial_combat.json", "res://data/scenario_tutorial_economy.json", "res://data/challenges.json"]
 const HEX_FLAGS := ["ciudad", "puerto", "aerodromo", "fortificacion", "rio", "puente", "carretera"]
 const COUNTER_STATE := ["suministro", "ha_atacado", "reserva"]
+const CAMPAIGN_VERSION := 3
 const ACTION_PHASES := {"MOVER": "MOVIMIENTO", "MARCHA": "MOVIMIENTO", "NAVEGAR": "MOVIMIENTO", "EMBARCAR": "MOVIMIENTO",
 	"DESEMBARCAR": "MOVIMIENTO", "PUENTE": "MOVIMIENTO", "PUENTE_AEREO": "MOVIMIENTO", "TRANSPORTE_AEREO": "MOVIMIENTO",
 	"CAMBIO_BASE": "MOVIMIENTO", "ATACAR": "COMBATE", "COMBATE_NAVAL": "COMBATE", "DESEMBARCO_ANFIBIO": "COMBATE",
@@ -30,6 +31,7 @@ var steps: Array[Dictionary] = []
 var header: Dictionary = {}
 var finished := false
 var directory := ""
+var full_map := false
 
 
 static func enabled() -> bool:
@@ -56,23 +58,42 @@ static func output_directory() -> String:
 	return ProjectSettings.globalize_path("res://dataset")
 
 
-func _init(game_rules, game_board, focus: Vector2i, details: Dictionary) -> void:
+func _init(game_rules, game_board, focus: Vector2i, details: Dictionary, campaign := false) -> void:
 	rules = game_rules
 	board = game_board
 	center = focus
-	for dq in range(-RADIUS, RADIUS + 1):
-		for dr in range(maxi(-RADIUS, -dq - RADIUS), mini(RADIUS, -dq + RADIUS) + 1):
-			var cell := center + Vector2i(dq, dr)
-			cell_index[cell] = cells.size()
-			cells.append(cell)
+	full_map = campaign
+	if full_map:
+		var all_cells: Array = rules.tiles.keys()
+		all_cells.sort_custom(func(first: Vector2i, second: Vector2i):
+			return first.y < second.y if first.y != second.y else first.x < second.x)
+		cells.assign(all_cells)
+		center = Vector2i.ZERO
+	else:
+		for dq in range(-RADIUS, RADIUS + 1):
+			for dr in range(maxi(-RADIUS, -dq - RADIUS), mini(RADIUS, -dq + RADIUS) + 1):
+				var cell := center + Vector2i(dq, dr)
+				cells.append(cell)
+	for cell in cells:
+		cell_index[cell] = cell_index.size()
 	directory = output_directory()
 	header = details.duplicate()
-	header.merge({"tipo": "cabecera", "version": VERSION, "radio": RADIUS, "hexagonos": cells.size(), "fichas_por_hex": SLOTS,
+	header.merge({"tipo": "cabecera", "version": CAMPAIGN_VERSION if full_map else VERSION,
+		"modo": "campana" if full_map else "reto",
+		"radio": 0 if full_map else RADIUS, "hexagonos": cells.size(), "fichas_por_hex": SLOTS,
 		"centro": [center.x, center.y], "celdas_qr": cells.map(func(cell): return [cell.x, cell.y]),
 		"direcciones": Rules.DIRECTIONS.map(func(direction): return [direction.x, direction.y]),
 		"vocabulario_terreno": TERRAIN_NAMES, "vocabulario_ficha": COUNTER_NAMES, "vocabulario_unidades": unit_vocabulary(rules),
 		"flags_hex": HEX_FLAGS,
 		"estado_ficha": COUNTER_STATE, "fecha": Time.get_datetime_string_from_system(), "estatico": _static_state()})
+	if full_map:
+		header["normalizacion_coords"] = "minmax"
+		header["formato"] = "compacto"
+		header["codificacion"] = {
+			"rle": "pares [valor, repeticiones]",
+			"lista_hex": "índices de casilla con el bit a 1",
+			"flags_estaticos": "en estatico.flags_hex; por paso solo fortificacion (bit 3) y puente (bit 5)",
+		}
 
 
 static func unit_vocabulary(game_rules) -> Dictionary:
@@ -196,7 +217,7 @@ func finish(winner: String, last_round: int) -> String:
 func _global(faction: String) -> Dictionary:
 	var enemy := "REPUBLICAN" if faction == "NATIONALIST" else "NATIONALIST"
 	var tutorial = board.tutorial
-	var last_round: int = tutorial.end_round() if tutorial != null else 0
+	var last_round: int = tutorial.end_round() if tutorial != null else board.calendar.size()
 	return {
 		"ronda": board.round_number,
 		"rondas_restantes": maxi(0, last_round - board.round_number),
@@ -211,10 +232,32 @@ func _global(faction: String) -> Dictionary:
 
 func _static_state() -> Dictionary:
 	var state := {"id_terreno": [], "coords_qr": [], "rios_borde": [], "carreteras_borde": [], "produccion_hex": []}
+	if full_map:
+		state["flags_hex"] = []
+	var min_x := 0
+	var max_x := 0
+	var min_y := 0
+	var max_y := 0
+	if full_map:
+		min_x = cells[0].x
+		max_x = cells[0].x
+		min_y = cells[0].y
+		max_y = cells[0].y
+		for cell in cells:
+			min_x = mini(min_x, cell.x)
+			max_x = maxi(max_x, cell.x)
+			min_y = mini(min_y, cell.y)
+			max_y = maxi(max_y, cell.y)
 	for cell in cells:
 		state.id_terreno.append(_terrain_id(cell))
-		var offset := cell - center
-		state.coords_qr.append([snappedf(float(offset.x) / RADIUS, 0.001), snappedf(float(offset.y) / RADIUS, 0.001)])
+		if full_map:
+			var span_x := maxf(1.0, float(max_x - min_x))
+			var span_y := maxf(1.0, float(max_y - min_y))
+			state.coords_qr.append([snappedf(2.0 * float(cell.x - min_x) / span_x - 1.0, 0.001),
+				snappedf(2.0 * float(cell.y - min_y) / span_y - 1.0, 0.001)])
+		else:
+			var offset := cell - center
+			state.coords_qr.append([snappedf(float(offset.x) / RADIUS, 0.001), snappedf(float(offset.y) / RADIUS, 0.001)])
 		var rivers := []
 		var roads := []
 		for direction in Rules.DIRECTIONS:
@@ -223,10 +266,41 @@ func _static_state() -> Dictionary:
 		state.rios_borde.append(rivers)
 		state.carreteras_borde.append(roads)
 		state.produccion_hex.append(int(rules.cities.get(cell, {}).get("production", 0)))
+		if full_map:
+			var city: Dictionary = rules.cities.get(cell, {})
+			state.flags_hex.append([1 if not city.is_empty() else 0, 1 if city.get("port", false) else 0,
+				1 if city.get("airfield", false) else 0, 0,
+				1 if _has_edge(rivers) else 0, 0, 1 if _has_edge(roads) else 0])
 	return state
 
 
+func _has_edge(edges: Array) -> bool:
+	for edge in edges:
+		if edge:
+			return true
+	return false
+
+
+func _rle(values: Array) -> Array:
+	var runs := []
+	if values.is_empty():
+		return runs
+	var current = values[0]
+	var count := 1
+	for index in range(1, values.size()):
+		if values[index] == current:
+			count += 1
+		else:
+			runs.append([current, count])
+			current = values[index]
+			count = 1
+	runs.append([current, count])
+	return runs
+
+
 func _state(faction: String) -> Dictionary:
+	if full_map:
+		return _state_compact(faction)
 	var state := {"bando_hex": [], "flags_hex": [], "meta_hex": [], "zoc_enemiga": [], "suministro_hex": [], "puentes": [], "fichas": []}
 	var goal_cells: Array = board.tutorial.marks() if board.tutorial != null else []
 	var network: Dictionary = rules.supply_network.get(faction, {})
@@ -259,6 +333,46 @@ func _state(faction: String) -> Dictionary:
 		state.zoc_enemiga.append(1 if rules.tiles.has(cell) and rules.in_enemy_zoc(cell, faction) else 0)
 		state.suministro_hex.append(1 if network.has(cell) else 0)
 	return state
+
+
+func _state_compact(faction: String) -> Dictionary:
+	var bando: Array = []
+	var zoc: Array = []
+	var suministro: Array = []
+	var meta: Array = []
+	var forts: Array = []
+	var puentes: Array = []
+	var fichas: Array = []
+	var goal_cells: Array = board.tutorial.marks() if board.tutorial != null else []
+	var network: Dictionary = rules.supply_network.get(faction, {})
+	for hex in cells.size():
+		var cell := cells[hex]
+		var stack := _stack(cell)
+		for slot in mini(SLOTS, stack.size()):
+			var index: int = stack[slot]
+			var unit: Dictionary = rules.units[index]
+			fichas.append({"hex": hex, "hueco": slot, "id": _counter_id(index), "fuerza": rules.effective_strength(index),
+				"movimiento": int(unit.get("remaining_movement", 0)), "bando": 1 if unit.faction == faction else -1, "unidad": index,
+				"suministro": 1 if unit.get("supplied", true) else 0, "ha_atacado": 1 if unit.get("attacked", false) else 0,
+				"reserva": 1 if unit.get("reserve", false) else 0})
+		bando.append(_hex_side(cell, stack, faction))
+		zoc.append(1 if rules.tiles.has(cell) and rules.in_enemy_zoc(cell, faction) else 0)
+		suministro.append(1 if network.has(cell) else 0)
+		meta.append(1 if cell in goal_cells else 0)
+		if rules.fortifications.has(cell):
+			forts.append(hex)
+		for direction in Rules.DIRECTIONS.size():
+			if rules.has_bridge(cell, cell + Rules.DIRECTIONS[direction]):
+				puentes.append([hex, direction])
+	return {
+		"bando_hex": _rle(bando),
+		"suministro_hex": _rle(suministro),
+		"zoc_enemiga": _rle(zoc),
+		"meta_hex": _rle(meta),
+		"fortificaciones": forts,
+		"puentes": puentes,
+		"fichas": fichas,
+	}
 
 
 func _legal(faction: String, phase: String) -> Array:

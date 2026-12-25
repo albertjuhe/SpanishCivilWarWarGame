@@ -340,7 +340,8 @@ func _build() -> void:
 		"apoya sola los combates que haya dentro de esa zona. En la fase de Combate también puede bombardear directamente a un enemigo " +
 		"dentro de su alcance (dado 2/4/5), con riesgo de ser derribada según el factor aire-superficie de las rallitas.\n\n" +
 		"En la fase de Movimiento puede cambiar de base una vez por turno " +
-		"a una ciudad propia con aeródromo o de 2 PP o más.\n\n[b]Haz esto:[/b] tócala y llévala a [b]Sevilla[/b].",
+		"a una ciudad propia con aeródromo o de 2 PP o más, dentro de su radio de traslado " +
+		"(una vez y media su alcance).\n\n[b]Haz esto:[/b] tócala y llévala a [b]Sevilla[/b].",
 		{"select": ["TUT_AIR"], "unit": "TUT_AIR", "cells": func(): return [city("SEV")],
 			"done": func(): return at("TUT_AIR") == city("SEV")})
 	_step("Embarcar",

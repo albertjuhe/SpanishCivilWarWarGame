@@ -216,6 +216,7 @@ func _restart() -> void:
 	rules.load_scenario(map_data, scenario_data, province_data, road_data)
 	rules.manual_faction = player
 	round_number = 1
+	_start_recorder()
 	fit_view()
 	if cpu_side == NATIONALIST:
 		await _cpu_turn()
@@ -450,6 +451,7 @@ func _draw_legend() -> void:
 		tr("Borde rojo: República · Borde amarillo: Nacional. El relleno indica el contingente."),
 		tr("Círculo negro con número: fichas apiladas en el hexágono (se ve la más fuerte; tócalo para elegir otra)."),
 		tr("«+Av» / «+Fl»: aviones o barcos en el mismo hexágono. Amplía el mapa para ver dibujos y nombres."),
+		tr("Si una unidad terrestre entra en una ciudad con un avión enemigo, el avión queda destruido en tierra. Un avión no puede cambiar de base a una ciudad con avión enemigo."),
 		tr("Avión morado en la esquina: el ejército puede volar con el puente aéreo (Ceuta → Sevilla o Cádiz, turnos 1 y 2)."),
 		tr("Rallitas junto al tipo: factor aire-superficie (1 infantería; 2 blindados, cazas y destructores; 3 cruceros; 4 antiaéreas, bombarderos y acorazados)."),
 		tr("Barco en el borde de una ciudad, unido con una raya: flota amarrada en ese puerto."),
@@ -897,6 +899,7 @@ func _cpu_turn() -> void:
 		var texts := {"LANDED": tr("aterriza en %s"), "ABORTED": tr("aborta el vuelo hacia %s"), "DESTROYED": tr("es derribado rumbo a %s")}
 		if texts.has(outcome):
 			message = tr("Puente aéreo: %s %s.") % [rules.units[order[0]].name, texts[outcome] % rules.cities[order[1]].name]
+			message += _overrun_text()
 			queue_redraw()
 			if not await _replay_moves(token) or not await _pause(0.5 / speed, token):
 				return
@@ -923,7 +926,7 @@ func _cpu_turn() -> void:
 			continue
 		var destination := opponent.choose_move(rules, index, level, random)
 		if destination != unit.position and (rules.move(index, destination) or rules.strategic_move(index, destination)):
-			message = tr("Movimiento %s: %s.") % [tr(SIDE_ADJECTIVES[cpu_side]), unit.name]
+			message = tr("Movimiento %s: %s.") % [tr(SIDE_ADJECTIVES[cpu_side]), unit.name] + _overrun_text()
 			if not await _replay_moves(token):
 				return
 	for order in opponent.engineer_orders(rules):
@@ -971,6 +974,7 @@ func _cpu_turn() -> void:
 		message = tr("Ataque %s en %s: dado %d · %s") % [tr(SIDE_ADJECTIVES[cpu_side]), place_name(order[1]), roll, result]
 		if not rules.air_report.is_empty():
 			message += tr(" (%s)") % rules.air_report
+		message += _overrun_text()
 		queue_redraw()
 		if not await _pause(1.2 / speed, token):
 			return
@@ -1009,6 +1013,7 @@ func _cpu_turn() -> void:
 		_show_dice_result(result)
 		_label_last_attack(result)
 		message = tr("Desembarco anfibio %s en %s: dado %d · %s") % [tr(SIDE_ADJECTIVES[cpu_side]), place_name(order[1]), roll, result]
+		message += _overrun_text()
 		queue_redraw()
 		if not await _pause(1.2 / speed, token):
 			return
@@ -1049,18 +1054,30 @@ func place_name(cell: Vector2i) -> String:
 	return tr("%s %s") % [prefix, rules.cities[nearest].name]
 
 
+func _overrun_text() -> String:
+	if rules.overrun_aircraft.is_empty():
+		return ""
+	if rules.overrun_aircraft.size() == 1:
+		return " " + tr("El avión enemigo %s queda destruido en tierra al ocupar la base.") % rules.overrun_aircraft[0]
+	return " " + tr("Los aviones enemigos %s quedan destruidos en tierra al ocupar la base.") % ", ".join(PackedStringArray(rules.overrun_aircraft))
+
+
 func _check_result(final_round := false) -> bool:
 	if tutorial != null:
 		return false
 	var republic := rules.land_count(REPUBLIC)
 	var nationalist := rules.land_count(NATIONALIST)
 	var outcome := ""
+	var winner := ""
 	if republic == 0 or nationalist == 0:
 		outcome = tr("Empate.") if republic == nationalist else (tr("Victoria republicana por aniquilación.") if nationalist == 0 else tr("Victoria nacional por aniquilación."))
+		winner = "" if republic == nationalist else (REPUBLIC if nationalist == 0 else NATIONALIST)
 	elif republic >= nationalist * 10:
 		outcome = tr("Victoria republicana por superioridad 10:1.")
+		winner = REPUBLIC
 	elif nationalist >= republic * 10:
 		outcome = tr("Victoria nacional por superioridad 10:1.")
+		winner = NATIONALIST
 	elif final_round:
 		var republic_cities := rules.city_count(REPUBLIC) + rules.province_count(REPUBLIC)
 		var nationalist_cities := rules.city_count(NATIONALIST) + rules.province_count(NATIONALIST)
@@ -1068,12 +1085,15 @@ func _check_result(final_round := false) -> bool:
 			outcome = tr("Empate: %d puntos (ciudades + provincias) por bando.") % republic_cities
 		elif republic_cities > nationalist_cities:
 			outcome = tr("Victoria republicana por ciudades y provincias (%d a %d).") % [republic_cities, nationalist_cities]
+			winner = REPUBLIC
 		else:
 			outcome = tr("Victoria nacional por ciudades y provincias (%d a %d).") % [nationalist_cities, republic_cities]
+			winner = NATIONALIST
 	if outcome.is_empty():
 		return false
 	message = outcome
 	phase = "FINISHED"
+	_finish_recorder(winner)
 	_select(-1)
 	_set_busy(false)
 	$EndTurn.disabled = true
@@ -1327,6 +1347,7 @@ func _special_target_at(point: Vector2) -> Vector2i:
 
 func _click_cell(cell: Vector2i) -> void:
 	rules.move_log.clear()
+	rules.overrun_aircraft.clear()
 	if phase == "REINFORCE":
 		var kind: String = RECRUIT_KINDS[$RecruitKind.selected]
 		if round_number > 1 and kind == "FORT":
@@ -1347,6 +1368,7 @@ func _click_cell(cell: Vector2i) -> void:
 			_animate_flight(selected, origin, cell)
 		var texts := {"LANDED": tr("aterriza en %s"), "ABORTED": tr("aborta el vuelo hacia %s (dado 2)"), "DESTROYED": tr("es derribado rumbo a %s (dado 5)")}
 		message = tr("Puente aéreo: %s %s.") % [rules.units[selected].name, texts.get(outcome, tr("no puede volar a %s")) % place_name(cell)]
+		message += _overrun_text()
 		_select(selected if rules.units[selected].alive else -1)
 	elif phase == "MOVE" and selected >= 0 and cell in air_cells:
 		var origin: Vector2i = rules.units[selected].position
@@ -1386,7 +1408,7 @@ func _click_cell(cell: Vector2i) -> void:
 		var advanced := rules.advance(index)
 		if advanced:
 			_note("advance")
-		message = tr("%s avanza a %s.") % [name, place_name(cell)] if advanced else tr("No se puede avanzar.")
+		message = (tr("%s avanza a %s.") % [name, place_name(cell)] + _overrun_text()) if advanced else tr("No se puede avanzar.")
 		_select(-1)
 	elif phase == "MOVE" and selected >= 0 and rules.is_air(selected) and reachable.has(cell):
 		if rules.rebase(selected, cell):
@@ -1405,14 +1427,15 @@ func _click_cell(cell: Vector2i) -> void:
 		_select(selected if rules.units[selected].alive else -1)
 	elif phase == "MOVE" and selected >= 0 and rules.is_naval(selected) and cell in landing:
 		var name := rules.disembark(selected, cell)
-		message = tr("%s desembarca en %s.") % [name, place_name(cell)]
+		message = tr("%s desembarca en %s.") % [name, place_name(cell)] + _overrun_text()
 		_select(selected)
 	elif phase == "MOVE" and selected >= 0 and reachable.has(cell) and rules.move(selected, cell):
 		message = tr("Detenida por ZOC enemiga.") if rules.in_enemy_zoc(cell, player) else tr("Movimiento realizado.")
+		message += _overrun_text()
 		_select(selected)
 	elif phase == "MOVE" and selected >= 0 and strategic.has(cell) and rules.strategic_move(selected, cell):
 		_note("strategic")
-		message = tr("Marcha estratégica: la unidad no podrá atacar este turno.")
+		message = tr("Marcha estratégica: la unidad no podrá atacar este turno.") + _overrun_text()
 		_select(selected)
 	elif phase == "COMBAT" and selected >= 0 and cell in targets:
 		var origin: Vector2i = rules.units[selected].position
@@ -1446,6 +1469,7 @@ func _click_cell(cell: Vector2i) -> void:
 			message = tr("%s en %s: dado %d · %s") % [kind, place_name(cell), roll, result]
 			if not rules.air_report.is_empty():
 				message += tr(" (%s)") % rules.air_report
+			message += _overrun_text()
 			if not rules.pending_advance.is_empty():
 				message += tr("  ·  Toca el hexágono liberado para avanzar (toca antes el origen para elegir la ficha).")
 			elif rules.advance_blocked:
@@ -2575,21 +2599,35 @@ func _draw_tutorial_marks(radius: float) -> void:
 
 func _start_recorder() -> void:
 	rules.recorder = null
-	if start_mode != "CHALLENGE" or not Recorder.enabled():
+	if start_mode not in ["CHALLENGE", "GAME"] or not Recorder.enabled():
 		return
-	var focus_cells: Array[Vector2i] = tutorial.marks()
-	var focus: Vector2i = focus_cells[0] if not focus_cells.is_empty() else tutorial.view()[0]
 	var seed_text := OS.get_environment("ESTRATEGIA_DATASET_SEMILLA")
-	rules.recorder = Recorder.new(rules, self, focus, {
-		"reto": tutorial.data.get("id", "R%02d" % (start_challenge + 1)), "titulo": tutorial.data.title,
-		"bando_reto": player, "nivel_ia": int(tutorial.data.get("level", 1)), "ia_rival": tutorial.uses_ai(),
-		"ronda_inicial": tutorial.start_round(),
-		"rondas_reto": tutorial.end_round() - tutorial.start_round(),
-		"ciudades_reto": rules.cities.size(),
-		"ciudades_iniciales": {"nacional": rules.control.values().count(NATIONALIST),
-			"republicano": rules.control.values().count(REPUBLIC)},
-		"semilla": int(seed_text) if seed_text != "" else randi() % 1000000,
-		"origen": OS.get_environment("ESTRATEGIA_DATASET_ORIGEN") if OS.get_environment("ESTRATEGIA_DATASET_ORIGEN") != "" else "partida"})
+	var campaign := start_mode == "GAME"
+	var focus := Vector2i.ZERO
+	var details := {}
+	if campaign:
+		details = {
+			"reto": "CAMP", "titulo": "Campaña completa", "bando_reto": player,
+			"nivel_ia": int($Difficulty.selected), "ia_rival": true,
+			"ronda_inicial": 1, "rondas_reto": calendar.size(), "ciudades_reto": rules.cities.size(),
+			"ciudades_iniciales": {"nacional": rules.control.values().count(NATIONALIST),
+				"republicano": rules.control.values().count(REPUBLIC)},
+			"semilla": int(seed_text) if seed_text != "" else randi() % 1000000,
+			"origen": OS.get_environment("ESTRATEGIA_DATASET_ORIGEN") if OS.get_environment("ESTRATEGIA_DATASET_ORIGEN") != "" else "partida"}
+	else:
+		var focus_cells: Array[Vector2i] = tutorial.marks()
+		focus = focus_cells[0] if not focus_cells.is_empty() else tutorial.view()[0]
+		details = {
+			"reto": tutorial.data.get("id", "R%02d" % (start_challenge + 1)), "titulo": tutorial.data.title,
+			"bando_reto": player, "nivel_ia": int(tutorial.data.get("level", 1)), "ia_rival": tutorial.uses_ai(),
+			"ronda_inicial": tutorial.start_round(),
+			"rondas_reto": tutorial.end_round() - tutorial.start_round(),
+			"ciudades_reto": rules.cities.size(),
+			"ciudades_iniciales": {"nacional": rules.control.values().count(NATIONALIST),
+				"republicano": rules.control.values().count(REPUBLIC)},
+			"semilla": int(seed_text) if seed_text != "" else randi() % 1000000,
+			"origen": OS.get_environment("ESTRATEGIA_DATASET_ORIGEN") if OS.get_environment("ESTRATEGIA_DATASET_ORIGEN") != "" else "partida"}
+	rules.recorder = Recorder.new(rules, self, focus, details, campaign)
 
 
 func _finish_recorder(winner: String) -> void:
@@ -2644,7 +2682,7 @@ func _tutorial_cpu_turn() -> void:
 				if Rules.distance(cell, goal) < Rules.distance(best, goal):
 					best = cell
 			if best != unit.position and rules.move(index, best):
-				message = tr("Movimiento republicano: %s.") % unit.name
+				message = tr("Movimiento republicano: %s.") % unit.name + _overrun_text()
 				if not await _replay_moves(token):
 					return
 		else:
@@ -2666,6 +2704,7 @@ func _tutorial_cpu_turn() -> void:
 			message = tr("Ataque republicano en %s: dado %d · %s") % [place_name(target), roll, result]
 			if not rules.air_report.is_empty():
 				message += tr(" (%s)") % rules.air_report
+			message += _overrun_text()
 			queue_redraw()
 			if not await _pause(1.6 / speed, token):
 				return

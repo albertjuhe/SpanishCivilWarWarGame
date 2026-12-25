@@ -95,6 +95,7 @@ var air_report := ""
 var last_column := 0
 var move_log: Array[Dictionary] = []
 var last_arrivals: Array[int] = []
+var overrun_aircraft: Array[String] = []
 var advance_blocked := false
 var random := RandomNumberGenerator.new()
 var recorder = null
@@ -111,6 +112,7 @@ func load_scenario(map: Dictionary, scenario: Dictionary, province_data: Array =
 	event_log.clear()
 	move_log.clear()
 	last_arrivals.clear()
+	overrun_aircraft.clear()
 	turn = 0
 	airlift_used = 0
 	active_faction = ""
@@ -549,6 +551,13 @@ func enemy_at(cell: Vector2i, faction: String) -> bool:
 	return false
 
 
+func enemy_air_at(cell: Vector2i, faction: String) -> bool:
+	for index in occupants.get(cell, []):
+		if units[index].alive and units[index].faction != faction and is_air(index) and not is_neutral(index):
+			return true
+	return false
+
+
 func in_enemy_zoc(cell: Vector2i, faction: String) -> bool:
 	for direction in DIRECTIONS:
 		if not can_cross(cell, cell + direction):
@@ -679,6 +688,7 @@ func log_move(index: int, route: Array[Vector2i]) -> void:
 
 
 func move(index: int, destination: Vector2i) -> bool:
+	overrun_aircraft.clear()
 	var destinations := reachable(index)
 	if not destinations.has(destination):
 		return false
@@ -695,6 +705,7 @@ func move(index: int, destination: Vector2i) -> bool:
 
 
 func strategic_move(index: int, destination: Vector2i) -> bool:
+	overrun_aircraft.clear()
 	var destinations := strategic_reachable(index)
 	if not destinations.has(destination):
 		return false
@@ -742,6 +753,8 @@ func enter(index: int, destination: Vector2i) -> void:
 		enter_war_with_portugal()
 	for other in stack.duplicate():
 		if units[other].faction != unit.faction:
+			if is_air(other):
+				overrun_aircraft.append(str(units[other].name))
 			eliminate(other)
 	if province_of.has(destination):
 		territory[destination] = unit.faction
@@ -772,6 +785,7 @@ func mission_key() -> String:
 
 func is_air_base(cell: Vector2i, faction: String) -> bool:
 	return cities.has(cell) and control.get(cell, "") == faction and not enemy_at(cell, faction) \
+		and not enemy_air_at(cell, faction) \
 		and (cities[cell].airfield or int(cities[cell].production) >= 2)
 
 
@@ -780,13 +794,19 @@ func air_bases(index: int) -> Dictionary[Vector2i, int]:
 	var unit: Dictionary = units[index]
 	if not unit.alive or not is_air(index) or unit.get("rebased", false) or unit.get("mission", "") == mission_key():
 		return destinations
+	var transfer := air_transfer_range(index)
 	for cell in cities:
-		if cell != unit.position and is_air_base(cell, unit.faction) and distance(cell, unit.position) <= int(unit.get("range", 6)):
+		if cell != unit.position and is_air_base(cell, unit.faction) and distance(cell, unit.position) <= transfer:
 			destinations[cell] = 0
 	return destinations
 
 
+func air_transfer_range(index: int) -> int:
+	return int(units[index].get("range", 6)) * 3 / 2
+
+
 func rebase(index: int, cell: Vector2i) -> bool:
+	overrun_aircraft.clear()
 	if not air_bases(index).has(cell):
 		return false
 	record("CAMBIO_BASE", index, units[index].position, cell)
@@ -878,6 +898,7 @@ func naval_reachable(index: int) -> Dictionary[Vector2i, int]:
 
 
 func move_fleet(index: int, destination: Vector2i, dice := 0) -> String:
+	overrun_aircraft.clear()
 	var destinations := naval_reachable(index)
 	if not destinations.has(destination):
 		return ""
@@ -987,6 +1008,7 @@ func landing_cells(fleet: int) -> Array[Vector2i]:
 
 
 func disembark(fleet: int, cell: Vector2i) -> String:
+	overrun_aircraft.clear()
 	if cell not in landing_cells(fleet):
 		return ""
 	record("DESEMBARCAR", fleet, units[fleet].position, cell)
@@ -1022,6 +1044,7 @@ func send_to_port(index: int) -> void:
 
 
 func naval_attack(origin: Vector2i, target: Vector2i, faction: String, dice: int) -> String:
+	overrun_aircraft.clear()
 	if distance(origin, target) != 1 or not enemy_fleet_at(target, faction):
 		return ""
 	var defenders := naval_stack(target).filter(func(index): return units[index].faction != faction)
@@ -1122,6 +1145,7 @@ func naval_pair_allowed(attacker: int, defender: int) -> bool:
 
 
 func assault(fleet: int, target: Vector2i, dice: int) -> String:
+	overrun_aircraft.clear()
 	var ship: Dictionary = units[fleet]
 	if not ship.alive or distance(ship.position, target) != 1 or not enemy_at(target, ship.faction):
 		return ""
@@ -1356,6 +1380,7 @@ func battle_values(attackers: Array, target: Vector2i, faction: String, air := V
 
 
 func attack(origin: Vector2i, target: Vector2i, faction: String, dice: int) -> String:
+	overrun_aircraft.clear()
 	if distance(origin, target) != 1 or not enemy_at(target, faction):
 		return ""
 	var attackers := fighters(origin)
@@ -1424,6 +1449,7 @@ func resolve_battle(attackers: Array, origin: Vector2i, target: Vector2i, factio
 
 
 func advance(index: int) -> bool:
+	overrun_aircraft.clear()
 	if pending_advance.is_empty() or index not in pending_advance.units or not units[index].alive:
 		return false
 	var target: Vector2i = pending_advance.target
@@ -1565,7 +1591,9 @@ func can_deploy(index: int, cell: Vector2i) -> bool:
 		return false
 	if unit.category == "NAVAL":
 		return is_harbor(cell, unit.faction)
-	return unit.category == "AIR" or can_end_at(index, cell)
+	if unit.category == "AIR":
+		return is_air_base(cell, unit.faction)
+	return can_end_at(index, cell)
 
 
 func unit_cost(index: int) -> int:
@@ -1606,6 +1634,7 @@ func can_airlift_unit(unit: Dictionary) -> bool:
 
 
 func airlift(index: int, destination: Vector2i, dice: int) -> String:
+	overrun_aircraft.clear()
 	if not can_airlift(index) or not cities.has(destination) \
 			or cities[destination].id not in AIRLIFT_DESTINATIONS or not can_end_at(index, destination):
 		return ""
@@ -1728,6 +1757,7 @@ func bombard_targets(index: int) -> Dictionary[Vector2i, String]:
 
 
 func bombard(index: int, cell: Vector2i, dice: int) -> String:
+	overrun_aircraft.clear()
 	if not bombard_targets(index).has(cell):
 		return ""
 	var step := record("BOMBARDEAR", index, units[index].position, cell)
@@ -1850,6 +1880,7 @@ func air_transport_cells(index: int) -> Array[Vector2i]:
 
 
 func air_transport(index: int, cell: Vector2i) -> bool:
+	overrun_aircraft.clear()
 	if cell not in air_transport_cells(index):
 		return false
 	record("TRANSPORTE_AEREO", index, units[index].position, cell)
@@ -1864,7 +1895,7 @@ func air_transport(index: int, cell: Vector2i) -> bool:
 func save_state() -> Dictionary:
 	var state: Dictionary = {}
 	for property in get_property_list():
-		if property.usage & PROPERTY_USAGE_SCRIPT_VARIABLE and property.name != "random":
+		if property.usage & PROPERTY_USAGE_SCRIPT_VARIABLE and property.name not in ["random", "recorder"]:
 			state[property.name] = get(property.name)
 	return state
 

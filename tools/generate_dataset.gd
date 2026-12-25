@@ -1,5 +1,8 @@
 extends SceneTree
 
+const SEED_BLOCK := 1_000_000
+const SEED_PER_CHALLENGE := 10_000
+
 var board
 
 
@@ -38,6 +41,7 @@ func _init() -> void:
 	var numbers := challenge_numbers(setting("RETOS", "1-%d" % total), total)
 	var games := int(setting("PARTIDAS", "5"))
 	var base_seed := int(setting("SEMILLA", "1"))
+	var first_game := int(setting("PARTIDA_INICIAL", "0"))
 	var levels := Array(setting("NIVELES_BOT", "0,1,2").split(",", false)).map(func(level): return int(level))
 	var exploration := float(setting("EXPLORACION", "0.15"))
 	OS.set_environment("ESTRATEGIA_DATASET", "1")
@@ -46,12 +50,12 @@ func _init() -> void:
 	var played := 0
 	for number in numbers:
 		for game in games:
-			var seed := base_seed + number * 1000 + game
+			var seed := base_seed * SEED_BLOCK + (number - 1) * SEED_PER_CHALLENGE + first_game + game
 			var level: int = levels[game % levels.size()]
 			var won: bool = await play(number - 1, seed, level, exploration)
 			played += 1
 			wins += 1 if won else 0
-			print("R%02d partida %d semilla %d bot nivel %d -> %s" % [number, game + 1, seed, level, "gana" if won else "pierde"])
+			print("R%02d partida %d semilla %d bot nivel %d -> %s" % [number, first_game + game + 1, seed, level, "gana" if won else "pierde"])
 	print("Hecho: %d partidas, %d ganadas por el bando del reto." % [played, wins])
 	quit()
 
