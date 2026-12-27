@@ -50,7 +50,7 @@ cdd863a654	Blindados: cuadro con un óvalo. Mismas reglas que los ejércitos.
 27116c52a7	Guarnición (cuadro con punto)
 e5a61f9bbc	2-3: fuerza 2 y movimiento 3.
 7a7483794f	No entra en montaña ni hace marcha estratégica.
-c4ca2012fc	Esquina naranja «½»: sin suministro; combate con la mitad de su fuerza.
+ec4476910d	Esquina naranja «½»: sin suministro; combate con la mitad de su fuerza. Esquina roja «−»: herida por un bombardeo; fuerza a la mitad hasta el final de su turno.
 b783a8a5ca	Aviación (avión de fondo)
 0825087c34	Caza (2-6, 2 rallitas): +1 en duelo aéreo; a superficie solo acierta con 4 o 5.
 01df5d30c2	Caza-bombardero (3-6, 3 rallitas, «FB»): polivalente, sin bonus.
@@ -132,6 +132,7 @@ d38d538eff	queda en reserva: no apoyará tus ataques, pero sí defenderá
 5734892a46	%s embarca en %s. Mueve el barco y toca la costa morada para desembarcar.
 362c0571f8	%s embarca en %s. Queda sitio: pulsa otra vez Embarcar para subir %s.
 6e26fd1aac	Toca una ficha propia y después un destino resaltado. Cada barco navega tantos hexágonos como su factor de movimiento (segundo número).
+90e83a3350	 Los destinos amarillos son de travesía (×%d, sin entrar en ZOC naval): ese barco ya no combate y solo desembarca en un puerto propio.
 9908c80ef5	Toca una ficha propia y luego un enemigo adyacente marcado en rojo. Cada objetivo muestra la proporción y el apoyo aéreo (tuyo vs. del enemigo).
 4439045038	El bando %s está jugando…
 a718e1015b	fortificación en 
@@ -160,6 +161,7 @@ d53e3fa05d	Combate naval en %s: dado %d · %s
 7824139f00	puente destruido
 12b4c5b56d	%s derribado
 142c895cf8	duelo aéreo %s
+aeabee9d69	%s desgastado (fuerza a la mitad hasta el final de su turno)
 5347cb7da1	%s eliminado
 d10444f7cd	aguas de
 f9a0fd6b80	cerca de
@@ -170,9 +172,9 @@ cacd8a0c26	Empate.
 0573388794	Victoria nacional por aniquilación.
 5f245953d6	Victoria republicana por superioridad 10:1.
 1595320b44	Victoria nacional por superioridad 10:1.
-771ea690fc	Empate: %d puntos (ciudades + provincias) por bando.
-eb03a71ae0	Victoria republicana por ciudades y provincias (%d a %d).
-6a16599820	Victoria nacional por ciudades y provincias (%d a %d).
+b860e455ba	Empate: %d puntos de victoria por bando.
+fba5c13e63	Victoria republicana por puntos de victoria (%d a %d).
+a1d5f6e5e3	Victoria nacional por puntos de victoria (%d a %d).
 c5bac33393	Fortificación construida en %s (−1 columna al atacarla).
 5c1168c553	No es posible: hace falta una unidad propia en el hexágono, %d PP y no superar %d fortificaciones.
 74b612b5eb	aborta el vuelo hacia %s (dado 2)
@@ -195,6 +197,7 @@ ca548071b0	¡Interceptado! Dado %d: %s.
 13dee951cb	Detenido junto a la flota enemiga.
 2de497a191	Navegación realizada.
 00feeb3bb5	%s desembarca en %s.
+5db93f344c	Travesía realizada: el barco no podrá combatir este turno y solo desembarca en un puerto propio.
 228b8a1742	Detenida por ZOC enemiga.
 72034013a0	Movimiento realizado.
 be5428bcf8	Marcha estratégica: la unidad no podrá atacar este turno.
@@ -219,6 +222,7 @@ b4f399c91c	Portugal (en guerra)
 2c0a01925c	Portugal (neutral)
 6cedb5b8d7	Fortificada (%s, −1 columna)
 9a703dd45e	 (aislada: fuerza %d)
+ffdc5afad4	 (herida: fuerza %d)
 5e9d21563d	 [a bordo: %s %s]
 7c536de892	 (radio %d%s)
 517b525ac1	, ya actuó
@@ -239,7 +243,7 @@ c4b9b1150d	 (más de 6:1)
 5d0b03803c	Dado
 57d1f77548	Resultado
 94c4f09579	acierto
-074e106458	Acierta con 2, 4 o 5: elimina la ficha enemiga más débil o el puente.
+eeebaa6386	Acierta con 2, 4 o 5: hiere a la ficha enemiga más débil (fuerza a la mitad hasta el final de su turno) o destruye el puente. Si ya estaba herida o aislada, la elimina.
 981ddf3d1a	Dado %d · %s
 2e45bc5204	hunde
 65835262a7	falla
@@ -264,7 +268,7 @@ aa4109511a	Movimiento
 3bb2d80a0a	Combate
 7434b37278	Turno rival
 0475def81f	Fin
-7b5491677d	Turno %d/%d · %s · %s · PP %d · Ciudades R%d N%d · Prov. R%d N%d
+4bb12d2de6	Turno %d/%d · %s · %s · PP %d · Ciudades R%d N%d · PV R%d N%d
 8c1c4f831c	%s %s · %d PM  |  %s
 bc3adcf31b	Zoom: rueda, pellizco o +/− · 0: encuadrar · Mover: arrastrar o flechas · Espacio: acelerar la IA · F: pantalla completa
 ebfbce571e	Mostrar en el mapa
@@ -320,7 +324,7 @@ eb7cca3a2c	%s desembarca junto a %s
 5d5ddb4cd0	Tutorial de %s · paso %d de %d · turno %d
 70093db865	ninguna ciudad
 9bca4c0859	¡Tutorial completado!
-d29b306e7b	Has conquistado [b]Málaga[/b] y [b]Jaén[/b]. Ya sabes mover, atacar, usar la aviación y la flota, desembarcar, manejar los puentes y fortificar con PP.\n\nEn la partida completa hay 17 turnos, toda España y un rival que piensa. ¡Suerte!
+437d155d6e	Has conquistado [b]Málaga[/b] y [b]Jaén[/b]. Ya sabes mover, atacar, usar la aviación y la flota, desembarcar, manejar los puentes y fortificar con PP.\n\nEn la partida completa hay 17 turnos, toda España y un rival que piensa. Si nadie logra la victoria total, gana quien sume más [b]puntos de victoria[/b]: la producción de sus ciudades (Madrid y Barcelona valen 4). ¡Suerte!
 efd3dd09ca	Fin del tutorial
 eb8a9224af	Se acabaron los 4 turnos sin tomar [b]%s[/b]. No pasa nada: lo importante es que ya conoces todas las acciones.\n\n
 ee23c4f89c	 y 
@@ -428,7 +432,7 @@ ed1302908b	Septiembre de 1936. Toma [b]Toledo[/b] en cuatro turnos. Madrid envia
 58f8489fab	Aislar la ciudad antes del asalto vale más que llegar el primero.
 e3c19874c2	Fuego de artillería
 44ba2ad62a	Jaén está defendida por dos fichas que suman 5 y la República tiene artillería en la ciudad. Tu pila de 11 solo saca 1:1 contra ella. Tienes tres turnos y la IA juega al máximo nivel.\n\nLa [b]Artillería pesada[/b] dispara a 2 casillas o menos en la fase de combate.
-ea53c016fa	En combate, selecciona la artillería, pulsa Bombardear y toca Jaén: con 2, 4 o 5 elimina la ficha más débil. Después ataca con la pila. Cuidado: su artillería también puede bombardear tu pila. Si falla, bombardea otra vez el turno siguiente antes de que llegue la columna de Úbeda.
+ca4a384034	En combate, selecciona la artillería, pulsa Bombardear y toca Jaén: con 2, 4 o 5 hiere a la ficha más débil (fuerza a la mitad hasta el final de su turno); si vuelve a acertar cuando ya está herida, la elimina. Después ataca con la pila. Cuidado: su artillería también puede bombardear tu pila. Si falla, bombardea otra vez el turno siguiente antes de que llegue la columna de Úbeda.
 f4a3c1adad	Bombardear antes de asaltar debilita al defensor sin arriesgar tus tropas.
 e7a36a894d	Los tanques de Seseña
 29bc2f0ed5	Octubre de 1936. Llegan los primeros [b]blindados soviéticos[/b]. Las columnas africanas están a las puertas de Madrid y ya han tomado Toledo.\n\nRecupera [b]Toledo[/b] en cuatro turnos sin perder [b]Madrid[/b]. Desde el turno 4 las carreteras están abiertas.
@@ -504,21 +508,21 @@ ea7d69b741	Fuerzas iniciales.
 64254d998c	Sep–Oct 1936
 2f67266bc8	Sigue activo el puente aéreo del Estrecho.
 4d28dbd3c5	Crucero Canarias (A Coruña / El Ferrol); Voluntarios Italianos (Cádiz o Sevilla).
-95a4cc983e	XI y XII Brigadas Internacionales (Alicante y Cartagena); T-26 y Cazas Chatos (Valencia o Cartagena).
+85a7500f7c	T-26 y Cazas Chatos (Valencia o Cartagena).
 017b62e05d	Nov–Dic 1936
 be86834305	Termina el puente aéreo; el cruce pasa a requerir transporte naval.
 b5575bf5cc	Legión Cóndor (Sevilla o Cádiz); Frecce Nere (Cádiz).
-85736a0431	XIII, XIV y XV Brigadas Internacionales (Valencia y Alicante); 1.ª y 2.ª Divisiones del Ejército Popular (Madrid y Barcelona).
+2df7e29656	XI y XII Brigadas Internacionales (Alicante y Cartagena); 1.ª y 2.ª Divisiones del Ejército Popular (Madrid y Barcelona).
 43844a536b	Ene–Feb 1937
 9c74658880	Bonificación de carretera (+2 PM); marcha estratégica de hasta 10 hexágonos por territorio amigo.
 2568e07ef3	División Littorio (Cádiz); Flechas Azules (Sevilla).
-ded2424112	Blindados BT-5 (Cartagena); Escuadrilla Moscas (Valencia).
+a1a9d9765c	XIII, XIV y XV Brigadas Internacionales (Valencia y Alicante); Blindados BT-5 (Cartagena); Escuadrilla Moscas (Valencia).
 736e6f5cc0	Mar–Abr 1937
 61730027a3	Crucero Baleares (A Coruña / El Ferrol); Brigada Navarra III (Pamplona o Burgos).
 5c4c4e7f70	División Vasca (Bilbao); División Santanderina (Santander).
 03b23b602d	May–Jun 1937
 d66f4aa976	La caída de Bilbao resta 3 puntos de producción permanentes a la República.
-a0dd9ba7e5	Legión Cóndor II (Burgos o Vitoria); Cuerpo de Ejército de Castilla (Valladolid).
+29b315d51a	Legión Cóndor II (Burgos o Vitoria); Cuerpo de Ejército de Castilla (Valladolid); Brigada de Choque (Cádiz o Sevilla).
 57e2e048e4	V Cuerpo de Ejército (Madrid); División Asturiana (Gijón).
 4c7c739bde	Jul–Ago 1937
 691c5d3ee2	Cuerpo de Ejército de Galicia (León o A Coruña) y de Navarra (Burgos).
@@ -532,7 +536,7 @@ bf943647b1	Invierno sin cambios de terreno.
 66d5090c84	Cuerpo de Ejército de Aragón (Zaragoza).
 0b25017195	XXII Cuerpo de Ejército (Valencia o Teruel).
 3a3af4469c	Ene–Feb 1938
-5228e73d8a	Refuerzos Aéreos Hispano-Alemanes (Zaragoza).
+72a8e25b6f	Refuerzos Aéreos Hispano-Alemanes (Zaragoza); División de Reserva (Burgos o Zaragoza).
 36f641cc71	Ejército del Este (Barcelona o Lleida).
 80e6d03e3c	Mar–Abr 1938
 4b98203ca6	Un avance nacional a la costa entre Tarragona y Castellón separa Cataluña del Centro-Sur por tierra.
@@ -547,6 +551,7 @@ b8f041f935	Ejército de Levante (Valencia).
 af968f3ce8	Refuerzos Soviéticos Finales (Barcelona), si se cumple la condición.
 69d94c87eb	Sep–Oct 1938
 b99412af98	Retirada de Brigadas Internacionales y reducción del CTV italiano en una unidad.
+7779b98983	Cuerpo de Ejército de Reserva (Lleida o Zaragoza); reemplazos ordinarios.
 296a221e9a	Nov–Dic 1938
 c8e16117ad	Cuerpo de Ejército de Urgel (Lleida o Huesca).
 287cccdd72	Guarniciones de Defensa de Cataluña (Barcelona y Girona).
@@ -554,7 +559,7 @@ c8e16117ad	Cuerpo de Ejército de Urgel (Lleida o Huesca).
 2df8da2b0f	Si cae Barcelona/Cataluña, se eliminan las unidades republicanas que queden en la región.
 f132e2c476	Últimas Reservas Centro-Sur (Madrid y Valencia).
 a987ba1317	Mar–Abr 1939
-b6ca440816	Fin de campaña. Victoria total por eliminación o superioridad 10:1. Si no, recuento de ciudades y provincias al terminar el turno republicano.
+6af1798a0b	Fin de campaña. Victoria total por eliminación o superioridad 10:1. Si no, gana quien tenga más puntos de victoria (producción de sus ciudades) al terminar el turno republicano.
 34054e6dfc	Sin refuerzos históricos externos.
 d40c98980d	Reiniciar
 6ff9d1b7c4	Bienvenido al tutorial
@@ -574,7 +579,7 @@ b3d73d08fa	Aviación: cambiar de base
 5a4bfc709b	La [b]Escuadrilla de Tablada[/b] está en Cádiz. Al seleccionarla verás su [b]alcance[/b] (6 casillas, con borde discontinuo): apoya sola los combates que haya dentro de esa zona. En la fase de Combate también puede bombardear directamente a un enemigo dentro de su alcance (dado 2/4/5), con riesgo de ser derribada según el factor aire-superficie de las rallitas.\n\nEn la fase de Movimiento puede cambiar de base una vez por turno a una ciudad propia con aeródromo o de 2 PP o más, dentro de su radio de traslado (una vez y media su alcance).\n\n[b]Haz esto:[/b] tócala y llévala a [b]Sevilla[/b].
 9b05124d43	La [b]Flotilla del Estrecho[/b] está en Ceuta y puede llevar 2 ejércitos. Para embarcar, la ficha tiene que estar en el puerto con el barco y no haberse movido.\n\n[b]Haz esto:[/b] toca Ceuta hasta seleccionar el [b]Ejército de África II[/b] y pulsa [b]Embarcar[/b], abajo. Repite con el [b]África III[/b].
 a5c4921a96	Navegar
-99ab2d33e7	Cada barco tiene un [b]factor de movimiento[/b]: el segundo número de su ficha. La [b]Flotilla del Estrecho[/b] es [b]1-3[/b], así que navega hasta 3 casillas por turno.\n\nLas casillas azules son las alcanzables. Un barco se detiene al llegar junto a una flota enemiga y, si lleva tropas, puede ser interceptado.\n\nEste turno acércate a la casilla marcada; el próximo llegarás frente a [b]Málaga[/b].\n\n[b]Haz esto:[/b] selecciona la flotilla en Ceuta y llévala a la casilla marcada.
+3dda7d0920	Cada barco tiene un [b]factor de movimiento[/b]: el segundo número de su ficha. La [b]Flotilla del Estrecho[/b] es [b]1-3[/b], así que navega hasta 3 casillas por turno.\n\nLas casillas azules son las alcanzables. Un barco se detiene al llegar junto a una flota enemiga y, si lleva tropas, puede ser interceptado.\n\nEn la campaña, un barco que empieza lejos de flotas enemigas también puede hacer una [b]travesía[/b] de hasta 4 veces su factor (casillas amarillas), sin pasar junto al enemigo. Ese turno no combate y solo desembarca en un puerto propio.\n\nEste turno acércate a la casilla marcada; el próximo llegarás frente a [b]Málaga[/b].\n\n[b]Haz esto:[/b] selecciona la flotilla en Ceuta y llévala a la casilla marcada.
 99a1e2a438	Flota de guerra
 35de68fcd6	El [b]Crucero Almirante Cervera[/b] es [b]3-4[/b]: navega hasta 4 casillas por turno. Está en Algeciras y frente a Málaga esperan los [b]Destructores republicanos[/b]. En la casilla marcada tienes ya al destructor de escolta [b]Huesca[/b] (2-4).\n\nLos barcos apilados en la misma casilla combinan su fuerza: 3 + 2 = 5 contra 2.\n\n[b]Haz esto:[/b] lleva el crucero a la casilla marcada para atacar juntos en la fase de combate.
 c414215038	A la fase de combate
@@ -600,7 +605,7 @@ ced0b22c2e	La flotilla lleva dos ejércitos a bordo y vuelve a tener sus 3 PM: d
 4f33c7713a	Crucero a Málaga
 fa5b4ba723	El [b]Crucero Almirante Cervera[/b] también vuelve a tener sus 4 PM. Si lo acercas a Málaga, sus 3 puntos de fuerza se sumarán como [b]bombardeo costero[/b] al desembarco.\n\n[b]Haz esto:[/b] selecciona el crucero y llévalo a la casilla marcada junto a Málaga.
 8b3c977323	Marcha estratégica
-37f4a491e5	Un ejército que empieza lejos del enemigo puede hacer [b]marcha estratégica[/b]: hasta 7 casillas (las amarillas), pero esa ficha no podrá atacar este turno.\n\n[b]Haz esto:[/b] selecciona el [b]Ejército de África I[/b] en Sevilla y llévalo a la casilla marcada junto a Córdoba.
+85624337ca	Un ejército que empieza lejos del enemigo puede hacer [b]marcha estratégica[/b]: hasta 7 casillas (las amarillas), pero esa ficha no podrá atacar este turno ni entrar en ciudades enemigas.\n\n[b]Haz esto:[/b] selecciona el [b]Ejército de África I[/b] en Sevilla y llévalo a la casilla marcada junto a Córdoba.
 8be58c27e4	Ríos y puentes
 bcfeac0f31	Mira Sevilla: el [b]Guadalquivir[/b] (línea azul) la rodea por el sur y el este, y lo cruzan dos [b]puentes[/b] (las tablas marrones).\n\nUn río [b]solo se cruza por un puente[/b]: al mover, al retroceder y al avanzar tras un combate. Se puede atacar a través de cualquier río (−1 columna), pero sin puente el vencedor no puede avanzar.\n\nHan llegado tres fichas para practicar: dos de [b]ingenieros[/b] (pictograma de puente) y una de [b]artillería[/b] (tres puntos).
 42d52b2162	Un río sin puente
@@ -632,7 +637,7 @@ eb0df8c13b	Tocar cualquier ciudad muestra su producción y su dueño en la barra
 901c84671b	Quién cobra
 8be0cf8cea	Huelva da [b]1 PP[/b] y está vacía. Para cobrar una ciudad se necesitan dos cosas:\n\n1. Tenerla [b]al empezar el turno[/b].\n2. Que esté [b]abastecida[/b]: unida por territorio propio, sin enemigos ni zonas de control, a una ciudad de 2 PP o más o a un puerto propio.\n\nEn el turno 1 aún no se gasta nada: los PP se guardan y se acumulan.
 415eff6179	Conquistar producción
-04eb65835f	Una ciudad enemiga vacía se toma solo con entrar.\n\n[b]Haz esto:[/b] selecciona la [b]Columna de Sevilla[/b] y llévala a [b]Huelva[/b].
+84959d1eee	Una ciudad enemiga vacía se toma solo con entrar, pero la ficha se detiene en ella: no se puede tomar de paso ni con marcha estratégica.\n\n[b]Haz esto:[/b] selecciona la [b]Columna de Sevilla[/b] y llévala a [b]Huelva[/b].
 5df17b927d	Una ciudad recién tomada
 6471f60851	Huelva ya es tuya, pero [b]este turno no la cobra nadie[/b]: tú no la tenías al empezar el turno y la República ya no la tiene abastecida.\n\nDesde el turno que viene te dará 1 PP. Tampoco puedes fortificar en una ciudad el mismo turno en que se toma.
 2f8a5f1b27	Cortar el suministro (1)
@@ -689,6 +694,6 @@ bc304e1499	La [b]Columna de Écija[/b] ataca a las [b]Milicias de Coria[/b] cruz
 6e395c3ad2	Sin puente no hay avance
 d5761cf163	Las milicias han caído, pero la casilla [b]no se marca en verde[/b]: sin puente nadie cruza el río, ni siquiera tras una victoria.\n\nPara pasar por aquí necesitarías [b]ingenieros[/b] que tiendan un puente, o dar un rodeo hasta otro puente. Y al revés: si el enemigo [b]vuela[/b] tus puentes, tu ataque se queda en la orilla. Un río sin puentes es una muralla.
 8a5583d480	Cada avión, una vez
-043862d0c9	Cada avión apoya [b]un solo combate[/b] en tu turno, el primero que hagas dentro de su alcance. Si quieres guardarlo, selecciónalo en la fase de combate y pulsa [b]Reservar avión[/b]: no apoyará tus ataques.\n\nTambién puedes usarlo para [b]bombardear directamente[/b] un avión, unidad terrestre o barco enemigo dentro de su alcance (al seleccionarlo, los objetivos salen en naranja): acierta con 2, 4 o 5 y el factor de las rallitas decide si el avión sobrevive.\n\nPor rol: el [b]caza[/b] es superior en duelo aéreo pero a superficie solo acierta con 4 o 5; el [b]caza-bombardero[/b] es polivalente; el [b]bombardero[/b] castiga tierra, barcos y puentes pero no ataca aviones. En el mar, el [b]destructor[/b] es el único que ataca submarinos y suma +1 contra ellos; el [b]submarino[/b] solo es atacable por destructores o aviones, pero contra cruceros y acorazados lanza torpedos (2 hunde, 3 falla, 4 se retira, 5 lo hunden).\n\nEn el turno enemigo tus aviones vuelven a estar listos y [b]defienden[/b] en los combates que haya dentro de su alcance.
+d837958dc5	Cada avión apoya [b]un solo combate[/b] en tu turno, el primero que hagas dentro de su alcance. Si quieres guardarlo, selecciónalo en la fase de combate y pulsa [b]Reservar avión[/b]: no apoyará tus ataques.\n\nTambién puedes usarlo para [b]bombardear directamente[/b] un avión, unidad terrestre o barco enemigo dentro de su alcance (al seleccionarlo, los objetivos salen en naranja): acierta con 2, 4 o 5; hiere a la ficha más débil (fuerza a la mitad hasta el final de su turno), y el factor de las rallitas decide si el avión sobrevive.\n\nPor rol: el [b]caza[/b] es superior en duelo aéreo pero a superficie solo acierta con 4 o 5; el [b]caza-bombardero[/b] es polivalente; el [b]bombardero[/b] castiga tierra, barcos y puentes pero no ataca aviones. En el mar, el [b]destructor[/b] es el único que ataca submarinos y suma +1 contra ellos; el [b]submarino[/b] solo es atacable por destructores o aviones, pero contra cruceros y acorazados lanza torpedos (2 hunde, 3 falla, 4 se retira, 5 lo hunden).\n\nEn el turno enemigo tus aviones vuelven a estar listos y [b]defienden[/b] en los combates que haya dentro de su alcance.
 c98896774b	[b]Haz esto:[/b] pulsa [b]Terminar turno[/b] y mira el contraataque republicano.
 f01c6fa4aa	Fin del reto

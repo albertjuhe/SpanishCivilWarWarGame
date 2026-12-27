@@ -701,3 +701,32 @@ df3e3f23e9	Enemy aircraft %s is destroyed on the ground when the base is occupie
 65f760e475	Save my games to train an AI
 b429581d6e	Saves challenge and campaign moves to the project dataset folder in JSON format.
 5a4bfc709b	The [b]Tablada Squadron[/b] is in Cádiz. When you select it you will see its [b]range[/b] (6 hexes, with a dashed border): it automatically supports the battles inside that area. In the Combat phase it can also bomb directly an enemy within its range (roll 2/4/5), with a chance of being shot down depending on the air-surface factor of the bars.\n\nIn the Movement phase it can rebase once per turn to one of your cities with an airfield or worth 2 PP or more, within its transfer range (one and a half times its range).\n\n[b]Do this:[/b] tap it and take it to [b]Sevilla[/b].
+2df7e29656	XI and XII International Brigades (Alicante and Cartagena); 1st and 2nd Popular Army Divisions (Madrid and Barcelona).
+3dda7d0920	Each ship has a [b]movement factor[/b]: the second number on its counter. The [b]Strait Flotilla[/b] is [b]1-3[/b], so it sails up to 3 hexes per turn.\n\nThe blue hexes are the ones it can reach. A ship stops when it arrives next to an enemy fleet and, if it carries troops, it can be intercepted.\n\nIn the campaign, a ship that starts away from enemy fleets can also make a [b]voyage[/b] of up to 4 times its factor (yellow hexes), without passing next to the enemy. That turn it does not fight and can only unload in a friendly port.\n\nThis turn, move closer to the marked hex; next turn you will reach [b]Málaga[/b].\n\n[b]Do this:[/b] select the flotilla in Ceuta and take it to the marked hex.
+437d155d6e	You have conquered [b]Málaga[/b] and [b]Jaén[/b]. You now know how to move, attack, use aircraft and the fleet, land troops, handle bridges and fortify with PP.\n\nThe full game has 17 turns, all of Spain and a thinking opponent. If nobody achieves total victory, whoever has more [b]victory points[/b] wins: the production of their cities (Madrid and Barcelona are worth 4). Good luck!
+4bb12d2de6	Turn %d/%d · %s · %s · PP %d · Cities R%d N%d · VP R%d N%d
+5db93f344c	Voyage done: the ship cannot fight this turn and can only unload in a friendly port.
+6af1798a0b	End of the campaign. Total victory by elimination or 10:1 superiority. Otherwise, whoever has more victory points (production of their cities) at the end of the Republican turn wins.
+85a7500f7c	T-26 and Chato Fighters (Valencia or Cartagena).
+90e83a3350	 Yellow destinations are voyages (×%d, without entering naval ZOC): that ship no longer fights and can only unload in a friendly port.
+a1a9d9765c	XIII, XIV and XV International Brigades (Valencia and Alicante); BT-5 Armour (Cartagena); Mosca Squadron (Valencia).
+a1d5f6e5e3	Nationalist victory on victory points (%d to %d).
+b860e455ba	Draw: %d victory points per side.
+fba5c13e63	Republican victory on victory points (%d to %d).
+84959d1eee	An empty enemy city is taken just by entering it, but the counter stops there: you cannot take it in passing or with a strategic march.\n\n[b]Do this:[/b] select the [b]Sevilla Column[/b] and take it to [b]Huelva[/b].
+85624337ca	An army that starts far from the enemy can make a [b]strategic march[/b]: up to 7 hexes (the yellow ones), but that counter cannot attack this turn or enter enemy cities.\n\n[b]Do this:[/b] select the [b]Army of Africa I[/b] in Sevilla and take it to the marked hex next to Córdoba.
+aeabee9d69	%s worn down (half strength until the end of its turn)
+d837958dc5	Each aircraft supports [b]one combat only[/b] in your turn, the first one within its range. If you want to save it, select it in the combat phase and press [b]Hold aircraft[/b]: it will not support your attacks.
+
+You can also use it to [b]bomb directly[/b] an enemy aircraft, land unit or ship within its range (when selected, targets turn orange): it hits on 2, 4 or 5 and wounds the weakest counter (half strength until the end of its turn); the air-surface pips decide whether the aircraft survives.
+
+By role: the [b]fighter[/b] is better in air duels but only hits ground on 4 or 5; the [b]fighter-bomber[/b] is versatile; the [b]bomber[/b] hits ground, ships and bridges but not aircraft. At sea, the [b]destroyer[/b] is the only ship that attacks submarines and gets +1 against them; the [b]submarine[/b] can only be attacked by destroyers or aircraft, but against cruisers and battleships it fires torpedoes (2 sinks, 3 misses, 4 retreats, 5 is sunk).
+
+On the enemy turn your aircraft are ready again and [b]defend[/b] in combats within their range.
+ec4476910d	Orange «½» corner: out of supply; fights at half strength. Red «−» corner: wounded by a bombardment; half strength until the end of its turn.
+eeebaa6386	Hits on 2, 4 or 5: wounds the weakest enemy counter (half strength until the end of its turn) or destroys the bridge. If it was already wounded or out of supply, it is eliminated.
+ffdc5afad4	 (wounded: strength %d)
+ca4a384034	In combat, select the artillery, press Bombard and tap Jaén: a 2, 4 or 5 wounds the weakest counter (half strength until the end of its turn); hitting it again while wounded eliminates it. Then attack with the stack. Careful: their artillery can also bombard your stack. If it misses, bombard again next turn before the Úbeda column arrives.
+29b315d51a	Condor Legion II (Burgos or Vitoria); Castilla Army Corps (Valladolid); Shock Brigade (Cádiz or Sevilla).
+72a8e25b6f	Spanish-German Air Reinforcements (Zaragoza); Reserve Division (Burgos or Zaragoza).
+7779b98983	Reserve Army Corps (Lleida or Zaragoza); ordinary replacements.

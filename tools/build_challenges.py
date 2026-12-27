@@ -315,7 +315,7 @@ TIERS = [
         {
             "title": "Fuego de artillería",
             "text": "Jaén está defendida por dos fichas que suman 5 y la República tiene artillería en la ciudad. Tu pila de 11 solo saca 1:1 contra ella. Tienes tres turnos y la IA juega al máximo nivel.\n\nLa [b]Artillería pesada[/b] dispara a 2 casillas o menos en la fase de combate.",
-            "hint": "En combate, selecciona la artillería, pulsa Bombardear y toca Jaén: con 2, 4 o 5 elimina la ficha más débil. Después ataca con la pila. Cuidado: su artillería también puede bombardear tu pila. Si falla, bombardea otra vez el turno siguiente antes de que llegue la columna de Úbeda.",
+            "hint": "En combate, selecciona la artillería, pulsa Bombardear y toca Jaén: con 2, 4 o 5 hiere a la ficha más débil (fuerza a la mitad hasta el final de su turno); si vuelve a acertar cuando ya está herida, la elimina. Después ataca con la pila. Cuidado: su artillería también puede bombardear tu pila. Si falla, bombardea otra vez el turno siguiente antes de que llegue la columna de Úbeda.",
             "lesson": "Bombardear antes de asaltar debilita al defensor sin arriesgar tus tropas.",
             "rounds": 3, "ai": True, "level": 2,
             "units": [artillery("ART", "Artillería pesada de Córdoba", NAT, [1, 24]),

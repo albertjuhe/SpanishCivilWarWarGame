@@ -389,7 +389,7 @@ func _draw_legend() -> void:
 			"combat_strength": 2, "movement_allowance": 3, "supplied": false}, tr("Guarnición (cuadro con punto)"), [
 			tr("2-3: fuerza 2 y movimiento 3."),
 			tr("No entra en montaña ni hace marcha estratégica."),
-			tr("Esquina naranja «½»: sin suministro; combate con la mitad de su fuerza.")]],
+			tr("Esquina naranja «½»: sin suministro; combate con la mitad de su fuerza. Esquina roja «−»: herida por un bombardeo; fuerza a la mitad hasta el final de su turno.")]],
 		[{"category": "AIR", "type": "AIR", "faction": REPUBLIC, "sub": "USSR", "name": Lang.unit_name("Cazas Chatos"), "source_name": "Cazas Chatos",
 			"combat_strength": 3, "range": 7, "reserve": true, "air_role": "FIGHTER", "air_surface": 2}, tr("Aviación (avión de fondo)"), [
 			tr("Caza (2-6, 2 rallitas): +1 en duelo aéreo; a superficie solo acierta con 4 o 5."),
@@ -695,6 +695,8 @@ func _advance() -> void:
 		trails.clear()
 		rules.begin_naval(player)
 		message = tr("Toca una ficha propia y después un destino resaltado. Cada barco navega tantos hexágonos como su factor de movimiento (segundo número).")
+		if rules.voyage_factor > 1:
+			message += tr(" Los destinos amarillos son de travesía (×%d, sin entrar en ZOC naval): ese barco ya no combate y solo desembarca en un puerto propio.") % rules.voyage_factor
 		$EndTurn.text = tr("Ir a combate")
 	elif phase == "MOVE":
 		phase = "COMBAT"
@@ -1038,6 +1040,8 @@ func bombard_text(outcome: String) -> String:
 	if outcome.begins_with("DUEL_"):
 		var code := outcome.trim_prefix("DUEL_")
 		return tr("duelo aéreo %s") % code
+	if outcome.begins_with("DAMAGED:"):
+		return tr("%s desgastado (fuerza a la mitad hasta el final de su turno)") % outcome.trim_prefix("DAMAGED:")
 	return tr("%s eliminado") % outcome.trim_prefix("HIT:")
 
 
@@ -1079,15 +1083,15 @@ func _check_result(final_round := false) -> bool:
 		outcome = tr("Victoria nacional por superioridad 10:1.")
 		winner = NATIONALIST
 	elif final_round:
-		var republic_cities := rules.city_count(REPUBLIC) + rules.province_count(REPUBLIC)
-		var nationalist_cities := rules.city_count(NATIONALIST) + rules.province_count(NATIONALIST)
-		if republic_cities == nationalist_cities:
-			outcome = tr("Empate: %d puntos (ciudades + provincias) por bando.") % republic_cities
-		elif republic_cities > nationalist_cities:
-			outcome = tr("Victoria republicana por ciudades y provincias (%d a %d).") % [republic_cities, nationalist_cities]
+		var republic_points := rules.victory_points(REPUBLIC)
+		var nationalist_points := rules.victory_points(NATIONALIST)
+		if republic_points == nationalist_points:
+			outcome = tr("Empate: %d puntos de victoria por bando.") % republic_points
+		elif republic_points > nationalist_points:
+			outcome = tr("Victoria republicana por puntos de victoria (%d a %d).") % [republic_points, nationalist_points]
 			winner = REPUBLIC
 		else:
-			outcome = tr("Victoria nacional por ciudades y provincias (%d a %d).") % [nationalist_cities, republic_cities]
+			outcome = tr("Victoria nacional por puntos de victoria (%d a %d).") % [nationalist_points, republic_points]
 			winner = NATIONALIST
 	if outcome.is_empty():
 		return false
@@ -1119,6 +1123,10 @@ func _select(index: int) -> void:
 		elif rules.is_naval(selected):
 			reachable = rules.naval_reachable(selected)
 			landing = rules.landing_cells(selected)
+			if rules.units[selected].faction == player:
+				strategic = rules.voyage_reachable(selected)
+				for cell in reachable:
+					strategic.erase(cell)
 		else:
 			strategic = rules.strategic_reachable(selected)
 			reachable = rules.reachable(selected)
@@ -1429,6 +1437,10 @@ func _click_cell(cell: Vector2i) -> void:
 		var name := rules.disembark(selected, cell)
 		message = tr("%s desembarca en %s.") % [name, place_name(cell)] + _overrun_text()
 		_select(selected)
+	elif phase == "MOVE" and selected >= 0 and rules.is_naval(selected) and strategic.has(cell) and rules.voyage(selected, cell):
+		_note("voyage")
+		message = tr("Travesía realizada: el barco no podrá combatir este turno y solo desembarca en un puerto propio.")
+		_select(selected)
 	elif phase == "MOVE" and selected >= 0 and reachable.has(cell) and rules.move(selected, cell):
 		message = tr("Detenida por ZOC enemiga.") if rules.in_enemy_zoc(cell, player) else tr("Movimiento realizado.")
 		message += _overrun_text()
@@ -1519,6 +1531,8 @@ func describe(cell: Vector2i) -> String:
 		var unit: Dictionary = rules.units[index]
 		var supply := "" if unit.get("supplied", true) or not rules.is_land(index) \
 			else tr(" (aislada: fuerza %d)") % rules.effective_strength(index)
+		if unit.get("damaged", false):
+			supply += tr(" (herida: fuerza %d)") % rules.effective_strength(index)
 		for cargo in unit.cargo:
 			supply += tr(" [a bordo: %s %s]") % [rules.units[cargo].name, counter_label(rules.units[cargo])]
 		if rules.is_air(index):
@@ -1686,9 +1700,9 @@ func _draw_bombard_table(font: Font, panel: Rect2, table_origin: Vector2, cell_s
 		_center_text(font, box.get_center() + Vector2(0, 5), tr("acierto") if hit else tr("fallo"), 13,
 			Color.WHITE if rolled else Color(INK, 0.75))
 	draw_string(font, panel.position + Vector2(14, panel.size.y - 22),
-		tr("Acierta con 2, 4 o 5: elimina la ficha enemiga más débil o el puente."), HORIZONTAL_ALIGNMENT_LEFT, panel.size.x - 28, 13, Color(INK, 0.7))
+		tr("Acierta con 2, 4 o 5: hiere a la ficha enemiga más débil (fuerza a la mitad hasta el final de su turno) o destruye el puente. Si ya estaba herida o aislada, la elimina."), HORIZONTAL_ALIGNMENT_LEFT, panel.size.x - 28, 13, Color(INK, 0.7))
 	if settled:
-		var hit_now := dice_result.begins_with("HIT:") or dice_result == "BRIDGE" \
+		var hit_now := dice_result.begins_with("HIT:") or dice_result.begins_with("DAMAGED:") or dice_result == "BRIDGE" \
 			or dice_result in ["DUEL_DE", "DUEL_EX", "DUEL_DR"]
 		draw_string(font, panel.position + Vector2(14, 52), tr("Dado %d · %s") % [dice_value, bombard_text(dice_result)],
 			HORIZONTAL_ALIGNMENT_LEFT, panel.size.x - 28, 15, _result_color("DE" if hit_now else "NE").lightened(0.35))
@@ -2111,12 +2125,13 @@ func _draw_counter(font: Font, unit: Dictionary, box: Rect2, radius: float) -> v
 	elif radius >= 8:
 		var font_size := clampi(roundi(radius * 0.44), 7, 20)
 		_center_text(font, box.get_center() + Vector2(0, font_size * 0.35), counter_label(unit), font_size, COUNTER_INK)
-	if unit.category == "LAND" and not unit.get("supplied", true):
+	if unit.category == "LAND" and (not unit.get("supplied", true) or unit.get("damaged", false)):
 		var corner := box.position + Vector2(0, box.size.y)
 		var mark := maxf(4.0, radius * 0.22)
-		canvas.draw_colored_polygon(PackedVector2Array([corner, corner + Vector2(mark * 2, 0), corner + Vector2(0, -mark * 2)]), Color("#ff8c1a"))
+		var isolated: bool = not unit.get("supplied", true)
+		canvas.draw_colored_polygon(PackedVector2Array([corner, corner + Vector2(mark * 2, 0), corner + Vector2(0, -mark * 2)]), Color("#ff8c1a") if isolated else Color("#c8382a"))
 		if radius >= 14:
-			_center_text(font, corner + Vector2(mark * 0.6, -mark * 0.3), "½", clampi(roundi(radius * 0.3), 7, 14), Color.BLACK)
+			_center_text(font, corner + Vector2(mark * 0.6, -mark * 0.3), "½" if isolated else "−", clampi(roundi(radius * 0.3), 7, 14), Color.BLACK)
 	if canvas == self and not flying and phase in ["REINFORCE", "MOVE"] and unit.faction == player and rules.can_airlift_unit(unit):
 		_draw_airlift_badge(box, radius)
 
@@ -2330,9 +2345,9 @@ func _draw_hud(font: Font) -> void:
 	draw_string(font, Vector2(18, 32), tr("La Guerra Civil Española (1936)"), HORIZONTAL_ALIGNMENT_LEFT, -1, 22, INK)
 	var labels := {"REINFORCE": tr("Refuerzos"), "MOVE": tr("Movimiento"), "COMBAT": tr("Combate"), "CPU": tr("Turno rival"), "FINISHED": tr("Fin")}
 	var date: String = tr(calendar[round_number - 1].date) if round_number <= calendar.size() else ""
-	var status := tr("Turno %d/%d · %s · %s · PP %d · Ciudades R%d N%d · Prov. R%d N%d") % [round_number,
+	var status := tr("Turno %d/%d · %s · %s · PP %d · Ciudades R%d N%d · PV R%d N%d") % [round_number,
 		calendar.size(), date, labels[phase], rules.points.get(player, 0), rules.city_count(REPUBLIC),
-		rules.city_count(NATIONALIST), rules.province_count(REPUBLIC), rules.province_count(NATIONALIST)]
+		rules.city_count(NATIONALIST), rules.victory_points(REPUBLIC), rules.victory_points(NATIONALIST)]
 	draw_string(font, Vector2(18, 56), status, HORIZONTAL_ALIGNMENT_LEFT, size.x - 760, 15, INK)
 	var info := message
 	if selected >= 0:

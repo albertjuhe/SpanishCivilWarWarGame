@@ -175,7 +175,7 @@ func _build() -> void:
 		"Cada avión apoya [b]un solo combate[/b] en tu turno, el primero que hagas dentro de su alcance. Si quieres guardarlo, " +
 		"selecciónalo en la fase de combate y pulsa [b]Reservar avión[/b]: no apoyará tus ataques.\n\n" +
 		"También puedes usarlo para [b]bombardear directamente[/b] un avión, unidad terrestre o barco enemigo dentro de su alcance " +
-		"(al seleccionarlo, los objetivos salen en naranja): acierta con 2, 4 o 5 y el factor de las rallitas decide si el avión sobrevive.\n\n" +
+		"(al seleccionarlo, los objetivos salen en naranja): acierta con 2, 4 o 5; hiere a la ficha más débil (fuerza a la mitad hasta el final de su turno), y el factor de las rallitas decide si el avión sobrevive.\n\n" +
 		"Por rol: el [b]caza[/b] es superior en duelo aéreo pero a superficie solo acierta con 4 o 5; el [b]caza-bombardero[/b] " +
 		"es polivalente; el [b]bombardero[/b] castiga tierra, barcos y puentes pero no ataca aviones. En el mar, el [b]destructor[/b] " +
 		"es el único que ataca submarinos y suma +1 contra ellos; el [b]submarino[/b] solo es atacable por destructores o aviones, " +

@@ -701,3 +701,32 @@ df3e3f23e9	L'avió enemic %s queda destruït a terra en ocupar la base.
 65f760e475	Desar les meves partides per entrenar una IA
 b429581d6e	Desa a la carpeta dataset del projecte, en format JSON, les jugades de reptes i campanyes.
 5a4bfc709b	L'[b]Esquadrilla de Tablada[/b] és a Cádiz. En seleccionar-la veuràs el seu [b]abast[/b] (6 caselles, amb vora discontínua): dona suport tota sola als combats que hi hagi dins d'aquesta zona. A la fase de Combat també pot bombardejar directament un enemic dins del seu abast (dau 2/4/5), amb risc de ser abatuda segons el factor aire-superfície de les ratlles.\n\nA la fase de Moviment pot canviar de base un cop per torn a una ciutat pròpia amb aeròdrom o de 2 PP o més, dins del seu radi de trasllat (una vegada i mitja el seu abast).\n\n[b]Fes això:[/b] toca-la i porta-la a [b]Sevilla[/b].
+2df7e29656	XI i XII Brigades Internacionals (Alicante i Cartagena); 1a i 2a Divisions de l'Exèrcit Popular (Madrid i Barcelona).
+3dda7d0920	Cada vaixell té un [b]factor de moviment[/b]: el segon número de la fitxa. La [b]Flotilla de l'Estret[/b] és [b]1-3[/b], així que navega fins a 3 caselles per torn.\n\nLes caselles blaves són les que pot assolir. Un vaixell s'atura en arribar al costat d'una flota enemiga i, si porta tropes, pot ser interceptat.\n\nA la campanya, un vaixell que comença lluny de flotes enemigues també pot fer una [b]travessia[/b] de fins a 4 vegades el seu factor (caselles grogues), sense passar al costat de l'enemic. Aquell torn no combat i només desembarca en un port propi.\n\nAquest torn acosta't a la casella marcada; el pròxim arribaràs davant de [b]Màlaga[/b].\n\n[b]Fes això:[/b] selecciona la flotilla a Ceuta i porta-la a la casella marcada.
+437d155d6e	Has conquerit [b]Màlaga[/b] i [b]Jaén[/b]. Ja saps moure, atacar, fer servir l'aviació i la flota, desembarcar, gestionar els ponts i fortificar amb PP.\n\nA la partida completa hi ha 17 torns, tota Espanya i un rival que pensa. Si ningú aconsegueix la victòria total, guanya qui sumi més [b]punts de victòria[/b]: la producció de les seves ciutats (Madrid i Barcelona valen 4). Sort!
+4bb12d2de6	Torn %d/%d · %s · %s · PP %d · Ciutats R%d N%d · PV R%d N%d
+5db93f344c	Travessia feta: el vaixell no podrà combatre aquest torn i només desembarca en un port propi.
+6af1798a0b	Fi de la campanya. Victòria total per eliminació o superioritat 10:1. Si no, guanya qui tingui més punts de victòria (producció de les seves ciutats) en acabar el torn republicà.
+85a7500f7c	T-26 i Caces Chatos (Valencia o Cartagena).
+90e83a3350	 Les destinacions grogues són de travessia (×%d, sense entrar en ZOC naval): aquell vaixell ja no combat i només desembarca en un port propi.
+a1a9d9765c	XIII, XIV i XV Brigades Internacionals (Valencia i Alicante); Blindats BT-5 (Cartagena); Esquadrilla Moscas (Valencia).
+a1d5f6e5e3	Victòria nacional per punts de victòria (%d a %d).
+b860e455ba	Empat: %d punts de victòria per bàndol.
+fba5c13e63	Victòria republicana per punts de victòria (%d a %d).
+84959d1eee	Una ciutat enemiga buida es pren només entrant-hi, però la fitxa s'hi atura: no es pot prendre de passada ni amb marxa estratègica.\n\n[b]Fes això:[/b] selecciona la [b]Columna de Sevilla[/b] i porta-la a [b]Huelva[/b].
+85624337ca	Un exèrcit que comença lluny de l'enemic pot fer [b]marxa estratègica[/b]: fins a 7 caselles (les grogues), però aquella fitxa no podrà atacar aquest torn ni entrar en ciutats enemigues.\n\n[b]Fes això:[/b] selecciona l'[b]Exèrcit d'Àfrica I[/b] a Sevilla i porta'l a la casella marcada al costat de Córdoba.
+aeabee9d69	%s desgastat (força a la meitat fins al final del seu torn)
+d837958dc5	Cada avió dóna suport a [b]un sol combat[/b] en el teu torn, el primer que facis dins del seu abast. Si vols guardar-lo, selecciona'l en la fase de combat i prem [b]Reservar avió[/b]: no donarà suport als teus atacs.
+
+També el pots fer servir per [b]bombardejar directament[/b] un avió, unitat terrestre o vaixell enemic dins del seu abast (en seleccionar-lo, els objectius surten en taronja): encerta amb 2, 4 o 5 i fereix la fitxa més feble (força a la meitat fins al final del seu torn), i el factor de les ratlletes decideix si l'avió sobreviu.
+
+Per rol: el [b]caça[/b] és superior en duel aeri però a superfície només encerta amb 4 o 5; el [b]caça-bombarder[/b] és polivalent; el [b]bombarder[/b] castiga terra, vaixells i ponts però no ataca avions. Al mar, el [b]destructor[/b] és l'únic que ataca submarins i suma +1 contra ells; el [b]submarí[/b] només és atacable per destructors o avions, però contra creuers i cuirassats llança torpedes (2 enfonsa, 3 falla, 4 es retira, 5 l'enfonsen).
+
+En el torn enemic els teus avions tornen a estar a punt i [b]defensen[/b] en els combats que hi hagi dins del seu abast.
+ec4476910d	Cantonada taronja «½»: sense subministrament; combat amb la meitat de la força. Cantonada vermella «−»: ferida per un bombardeig; força a la meitat fins al final del seu torn.
+eeebaa6386	Encerta amb 2, 4 o 5: fereix la fitxa enemiga més feble (força a la meitat fins al final del seu torn) o destrueix el pont. Si ja estava ferida o aïllada, l'elimina.
+ffdc5afad4	 (ferida: força %d)
+ca4a384034	En combat, selecciona l'artilleria, prem Bombardejar i toca Jaén: amb 2, 4 o 5 fereix la fitxa més feble (força a la meitat fins al final del seu torn); si torna a encertar quan ja està ferida, l'elimina. Després ataca amb la pila. Compte: la seva artilleria també pot bombardejar la teva pila. Si falla, bombardeja una altra vegada el torn següent abans que arribi la columna d'Úbeda.
+29b315d51a	Legió Còndor II (Burgos o Vitoria); Cos d'Exèrcit de Castella (Valladolid); Brigada de Xoc (Cadis o Sevilla).
+72a8e25b6f	Reforços Aeris Hispanoalemanys (Saragossa); Divisió de Reserva (Burgos o Saragossa).
+7779b98983	Cos d'Exèrcit de Reserva (Lleida o Saragossa); reemplaçaments ordinaris.

@@ -15,9 +15,9 @@ const UNIT_VOCABULARY_PATH := "res://data/vocabulario_unidades.json"
 const UNIT_SOURCES := ["res://data/scenario_1936.json", "res://data/scenario_tutorial.json",
 	"res://data/scenario_tutorial_combat.json", "res://data/scenario_tutorial_economy.json", "res://data/challenges.json"]
 const HEX_FLAGS := ["ciudad", "puerto", "aerodromo", "fortificacion", "rio", "puente", "carretera"]
-const COUNTER_STATE := ["suministro", "ha_atacado", "reserva"]
+const COUNTER_STATE := ["suministro", "ha_atacado", "reserva", "herida"]
 const CAMPAIGN_VERSION := 3
-const ACTION_PHASES := {"MOVER": "MOVIMIENTO", "MARCHA": "MOVIMIENTO", "NAVEGAR": "MOVIMIENTO", "EMBARCAR": "MOVIMIENTO",
+const ACTION_PHASES := {"MOVER": "MOVIMIENTO", "MARCHA": "MOVIMIENTO", "NAVEGAR": "MOVIMIENTO", "TRAVESIA": "MOVIMIENTO", "EMBARCAR": "MOVIMIENTO",
 	"DESEMBARCAR": "MOVIMIENTO", "PUENTE": "MOVIMIENTO", "PUENTE_AEREO": "MOVIMIENTO", "TRANSPORTE_AEREO": "MOVIMIENTO",
 	"CAMBIO_BASE": "MOVIMIENTO", "ATACAR": "COMBATE", "COMBATE_NAVAL": "COMBATE", "DESEMBARCO_ANFIBIO": "COMBATE",
 	"BOMBARDEAR": "COMBATE", "AVANZAR": "COMBATE", "RECLUTAR": "REFUERZOS", "FORTIFICAR": "REFUERZOS"}
@@ -313,7 +313,7 @@ func _state(faction: String) -> Dictionary:
 			state.fichas.append({"hex": hex, "hueco": slot, "id": _counter_id(index), "fuerza": rules.effective_strength(index),
 				"movimiento": int(unit.get("remaining_movement", 0)), "bando": 1 if unit.faction == faction else -1, "unidad": index,
 				"suministro": 1 if unit.get("supplied", true) else 0, "ha_atacado": 1 if unit.get("attacked", false) else 0,
-				"reserva": 1 if unit.get("reserve", false) else 0})
+				"reserva": 1 if unit.get("reserve", false) else 0, "herida": 1 if unit.get("damaged", false) else 0})
 		state.bando_hex.append(_hex_side(cell, stack, faction))
 		var river := false
 		var bridge := false
@@ -354,7 +354,7 @@ func _state_compact(faction: String) -> Dictionary:
 			fichas.append({"hex": hex, "hueco": slot, "id": _counter_id(index), "fuerza": rules.effective_strength(index),
 				"movimiento": int(unit.get("remaining_movement", 0)), "bando": 1 if unit.faction == faction else -1, "unidad": index,
 				"suministro": 1 if unit.get("supplied", true) else 0, "ha_atacado": 1 if unit.get("attacked", false) else 0,
-				"reserva": 1 if unit.get("reserve", false) else 0})
+				"reserva": 1 if unit.get("reserve", false) else 0, "herida": 1 if unit.get("damaged", false) else 0})
 		bando.append(_hex_side(cell, stack, faction))
 		zoc.append(1 if rules.tiles.has(cell) and rules.in_enemy_zoc(cell, faction) else 0)
 		suministro.append(1 if network.has(cell) else 0)
@@ -388,6 +388,7 @@ func _legal(faction: String, phase: String) -> Array:
 				entry["marcha"] = _indices(rules.strategic_reachable(index).keys())
 			elif rules.is_naval(index):
 				entry["navegar"] = _indices(rules.naval_reachable(index).keys())
+				entry["travesia"] = _indices(rules.voyage_reachable(index).keys())
 			elif rules.is_air(index):
 				entry["cambio_base"] = _indices(rules.air_bases(index).keys())
 			if rules.is_engineer(index):

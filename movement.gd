@@ -84,6 +84,7 @@ var bridges: Dictionary[Vector4i, bool] = {}
 var portugal: Dictionary[Vector2i, bool] = {}
 var blown_bridges: Dictionary[Vector4i, bool] = {}
 var portugal_at_war := false
+var voyage_factor := 0
 var fortifications: Dictionary[Vector2i, String] = {}
 var forts_built: Dictionary[String, int] = {}
 var flags: Dictionary[String, int] = {}
@@ -117,6 +118,7 @@ func load_scenario(map: Dictionary, scenario: Dictionary, province_data: Array =
 	airlift_used = 0
 	active_faction = ""
 	portugal_at_war = bool(scenario.get("portugal_at_war", false))
+	voyage_factor = int(scenario.get("travesia_naval", 0))
 	air_report = ""
 	var rows: Array = map.rows
 	dimensions = Vector2i(map.columns, rows.size())
@@ -207,6 +209,7 @@ func add_unit(entry: Dictionary) -> int:
 	unit.alive = false
 	unit.attacked = false
 	unit.supplied = true
+	unit.damaged = false
 	unit.supported = false
 	unit.embarked_on = -1
 	unit.cargo = []
@@ -329,8 +332,11 @@ func end_turn(faction: String) -> void:
 	for cell in occupants:
 		if enemy_at(cell, faction) and province_of.has(cell):
 			contested[province_of[cell]] = true
+	var held := held_supply_network(faction)
 	for province_id in provinces:
 		if contested.has(province_id) or province_controller(province_id) != faction:
+			continue
+		if not held.has(city_cells.get(provinces[province_id].capital, Vector2i(-999, -999))):
 			continue
 		for cell in province_cells[province_id]:
 			claim(cell, faction)
@@ -341,7 +347,31 @@ func end_turn(faction: String) -> void:
 			if not land_stack(cell + direction).is_empty() and units[land_stack(cell + direction)[0]].faction == faction:
 				territory[cell] = faction
 				break
+	for unit in units:
+		if unit.faction == faction and unit.alive:
+			unit.damaged = false
 	check_events()
+
+
+func held_supply_network(faction: String) -> Dictionary:
+	var network: Dictionary = {}
+	var frontier: Array[Vector2i] = []
+	for cell in cities:
+		if turn_start_control.get(cell, "") == faction and is_supply_source(cell, faction):
+			network[cell] = true
+			frontier.append(cell)
+	while not frontier.is_empty():
+		var current: Vector2i = frontier.pop_back()
+		for direction in DIRECTIONS:
+			var neighbor := current + direction
+			if not network.has(neighbor) and supply_traversable(current, neighbor, faction):
+				network[neighbor] = true
+				frontier.append(neighbor)
+	return network
+
+
+func hostile_city(cell: Vector2i, faction: String) -> bool:
+	return cities.has(cell) and control.get(cell, "") != faction
 
 
 func controls(city_id: String, faction: String) -> bool:
@@ -622,7 +652,7 @@ func search(index: int, base_budget: int, bonus_budget: int, bonus_rule: String,
 		frontier.erase(current)
 		var cell := Vector2i(current.x, current.y)
 		var cost: int = costs[current]
-		var stops := cell != origin and in_enemy_zoc(cell, faction)
+		var stops := cell != origin and (in_enemy_zoc(cell, faction) or hostile_city(cell, faction))
 		if cell != origin and land_stack(cell).size() < STACK_LIMIT \
 				and (not last_best.has(cell) or cost < costs[last_best[cell]]):
 			last_best[cell] = current
@@ -631,7 +661,7 @@ func search(index: int, base_budget: int, bonus_budget: int, bonus_rule: String,
 		for direction in DIRECTIONS:
 			var neighbor := cell + direction
 			if not passable(index, cell, neighbor) or enemy_at(neighbor, faction) \
-					or (not enter_zoc and in_enemy_zoc(neighbor, faction)):
+					or (not enter_zoc and (in_enemy_zoc(neighbor, faction) or hostile_city(neighbor, faction))):
 				continue
 			var on_road := roads_open() and has_road(cell, neighbor)
 			var next_cost := cost + (1 if on_road or tiles[neighbor] != "MOUNTAIN" else 2)
@@ -695,8 +725,9 @@ func move(index: int, destination: Vector2i) -> bool:
 	var step := record("MOVER", index, units[index].position, destination)
 	log_move(index, route_to(destination))
 	paint_path(destination, units[index].faction)
+	var captures := hostile_city(destination, units[index].faction)
 	relocate(index, destination)
-	if in_enemy_zoc(destination, units[index].faction):
+	if captures or in_enemy_zoc(destination, units[index].faction):
 		units[index].remaining_movement = 0
 	else:
 		units[index].remaining_movement = maxi(0, units[index].remaining_movement - destinations[destination])
@@ -864,6 +895,7 @@ func begin_naval(faction: String) -> void:
 		if unit.faction == faction and unit.alive and unit.category == "NAVAL":
 			unit.remaining_movement = int(unit.movement_allowance)
 			unit.turn_start = unit.position
+			unit.voyage = false
 
 
 func naval_reachable(index: int) -> Dictionary[Vector2i, int]:
@@ -916,6 +948,61 @@ func move_fleet(index: int, destination: Vector2i, dice := 0) -> String:
 		record_end(step, {"resultado": outcome, "dado": intercept_dice})
 		return outcome
 	return "MOVED"
+
+
+func can_voyage(index: int) -> bool:
+	var unit: Dictionary = units[index]
+	return voyage_factor > 1 and unit.alive and is_naval(index) and not unit.attacked \
+		and unit.remaining_movement == int(unit.movement_allowance) and not in_naval_zoc(unit.position, unit.faction)
+
+
+func voyage_reachable(index: int) -> Dictionary[Vector2i, int]:
+	var destinations: Dictionary[Vector2i, int] = {}
+	last_paths.clear()
+	if not can_voyage(index):
+		return destinations
+	var unit: Dictionary = units[index]
+	var budget: int = int(unit.movement_allowance) * voyage_factor
+	var origin: Vector2i = unit.position
+	var distances: Dictionary[Vector2i, int] = {origin: 0}
+	var queue: Array[Vector2i] = [origin]
+	var head := 0
+	while head < queue.size():
+		var current := queue[head]
+		head += 1
+		if current != origin:
+			destinations[current] = distances[current]
+			if tiles[current] != "SEA":
+				continue
+		for direction in DIRECTIONS:
+			var neighbor := current + direction
+			if distances.has(neighbor) or distances[current] + 1 > budget or enemy_fleet_at(neighbor, unit.faction) \
+					or in_naval_zoc(neighbor, unit.faction):
+				continue
+			if tiles.get(neighbor, "") != "SEA" and not is_harbor(neighbor, unit.faction):
+				continue
+			distances[neighbor] = distances[current] + 1
+			last_paths[neighbor] = current
+			queue.append(neighbor)
+	return destinations
+
+
+func voyage(index: int, destination: Vector2i) -> bool:
+	overrun_aircraft.clear()
+	var destinations := voyage_reachable(index)
+	if not destinations.has(destination):
+		return false
+	var origin: Vector2i = units[index].position
+	record("TRAVESIA", index, origin, destination)
+	var route: Array[Vector2i] = [destination]
+	while last_paths.has(route[0]) and route[0] != origin:
+		route.push_front(last_paths[route[0]])
+	log_move(index, route)
+	relocate(index, destination)
+	units[index].remaining_movement = 0
+	units[index].attacked = true
+	units[index].voyage = true
+	return true
 
 
 func intercept(index: int, origin: Vector2i, dice: int) -> String:
@@ -994,6 +1081,8 @@ func landing_cells(fleet: int) -> Array[Vector2i]:
 	var cells: Array[Vector2i] = []
 	var ship: Dictionary = units[fleet]
 	if not ship.alive or ship.cargo.is_empty():
+		return cells
+	if ship.get("voyage", false) and not is_harbor(ship.position, ship.faction):
 		return cells
 	var options: Array = [Vector2i.ZERO] if tiles.get(ship.position, "SEA") != "SEA" else DIRECTIONS
 	for direction in options:
@@ -1147,7 +1236,7 @@ func naval_pair_allowed(attacker: int, defender: int) -> bool:
 func assault(fleet: int, target: Vector2i, dice: int) -> String:
 	overrun_aircraft.clear()
 	var ship: Dictionary = units[fleet]
-	if not ship.alive or distance(ship.position, target) != 1 or not enemy_at(target, ship.faction):
+	if not ship.alive or ship.get("voyage", false) or distance(ship.position, target) != 1 or not enemy_at(target, ship.faction):
 		return ""
 	var attackers: Array = ship.cargo.filter(func(index): return not units[index].attacked)
 	if attackers.is_empty():
@@ -1212,6 +1301,8 @@ func strength(indices: Array) -> int:
 func effective_strength(index: int) -> int:
 	var value := int(units[index].combat_strength)
 	if is_land(index) and not units[index].get("supplied", true):
+		return maxi(1, value / 2)
+	if units[index].get("damaged", false):
 		return maxi(1, value / 2)
 	return value
 
@@ -1525,6 +1616,14 @@ func city_count(faction: String) -> int:
 	return control.values().count(faction)
 
 
+func victory_points(faction: String) -> int:
+	var total := 0
+	for cell in control:
+		if control[cell] == faction:
+			total += int(cities[cell].production)
+	return total
+
+
 func land_count(faction: String) -> int:
 	var total := 0
 	for index in units.size():
@@ -1615,6 +1714,7 @@ func deploy(index: int, cell: Vector2i) -> void:
 	unit.alive = true
 	unit.attacked = false
 	unit.supplied = true
+	unit.damaged = false
 	unit.embarked_on = -1
 	unit.cargo = []
 	unit.remaining_movement = int(unit.movement_allowance)
@@ -1810,9 +1910,13 @@ func resolve_bombard(index: int, cell: Vector2i, dice: int) -> String:
 			var lost: String = unit.name
 			eliminate(index)
 			return "SHOT_DOWN:" + lost
-	var name: String = units[victims[0]].name
-	eliminate(victims[0])
-	return "HIT:" + name
+	var hurt: int = victims[0]
+	var name: String = units[hurt].name
+	if units[hurt].get("damaged", false) or not units[hurt].get("supplied", true):
+		eliminate(hurt)
+		return "HIT:" + name
+	units[hurt].damaged = true
+	return "DAMAGED:" + name
 
 
 func resolve_antiair_fire(index: int, cell: Vector2i, dice: int) -> String:

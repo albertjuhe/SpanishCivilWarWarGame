@@ -77,7 +77,7 @@ func _build() -> void:
 		"[b]Haz esto:[/b] pulsa [b]Ir a movimiento[/b].",
 		{"end_turn": true, "done": func(): return board.phase == "MOVE"})
 	_step("Conquistar producción",
-		"Una ciudad enemiga vacía se toma solo con entrar.\n\n[b]Haz esto:[/b] selecciona la [b]Columna de Sevilla[/b] " +
+		"Una ciudad enemiga vacía se toma solo con entrar, pero la ficha se detiene en ella: no se puede tomar de paso ni con marcha estratégica.\n\n[b]Haz esto:[/b] selecciona la [b]Columna de Sevilla[/b] " +
 		"y llévala a [b]Huelva[/b].",
 		{"select": ["ECO_SEV"], "unit": "ECO_SEV", "cells": func(): return [city("HUV")],
 			"done": func(): return at("ECO_SEV") == city("HUV"), "focus": func(): return [city("SEV"), city("HUV")]})

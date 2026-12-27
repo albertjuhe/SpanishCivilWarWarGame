@@ -9,19 +9,19 @@
   "date": "Sep–Oct 1936",
   "event": "Sigue activo el puente aéreo del Estrecho.",
   "nationalist": "Crucero Canarias (A Coruña / El Ferrol); Voluntarios Italianos (Cádiz o Sevilla).",
-  "republican": "XI y XII Brigadas Internacionales (Alicante y Cartagena); T-26 y Cazas Chatos (Valencia o Cartagena)."
+  "republican": "T-26 y Cazas Chatos (Valencia o Cartagena)."
  },
  {
   "date": "Nov–Dic 1936",
   "event": "Termina el puente aéreo; el cruce pasa a requerir transporte naval.",
   "nationalist": "Legión Cóndor (Sevilla o Cádiz); Frecce Nere (Cádiz).",
-  "republican": "XIII, XIV y XV Brigadas Internacionales (Valencia y Alicante); 1.ª y 2.ª Divisiones del Ejército Popular (Madrid y Barcelona)."
+  "republican": "XI y XII Brigadas Internacionales (Alicante y Cartagena); 1.ª y 2.ª Divisiones del Ejército Popular (Madrid y Barcelona)."
  },
  {
   "date": "Ene–Feb 1937",
   "event": "Bonificación de carretera (+2 PM); marcha estratégica de hasta 10 hexágonos por territorio amigo.",
   "nationalist": "División Littorio (Cádiz); Flechas Azules (Sevilla).",
-  "republican": "Blindados BT-5 (Cartagena); Escuadrilla Moscas (Valencia)."
+  "republican": "XIII, XIV y XV Brigadas Internacionales (Valencia y Alicante); Blindados BT-5 (Cartagena); Escuadrilla Moscas (Valencia)."
  },
  {
   "date": "Mar–Abr 1937",
@@ -31,7 +31,7 @@
  {
   "date": "May–Jun 1937",
   "event": "La caída de Bilbao resta 3 puntos de producción permanentes a la República.",
-  "nationalist": "Legión Cóndor II (Burgos o Vitoria); Cuerpo de Ejército de Castilla (Valladolid).",
+  "nationalist": "Legión Cóndor II (Burgos o Vitoria); Cuerpo de Ejército de Castilla (Valladolid); Brigada de Choque (Cádiz o Sevilla).",
   "republican": "V Cuerpo de Ejército (Madrid); División Asturiana (Gijón)."
  },
  {
@@ -53,7 +53,7 @@
  },
  {
   "date": "Ene–Feb 1938",
-  "nationalist": "Refuerzos Aéreos Hispano-Alemanes (Zaragoza).",
+  "nationalist": "Refuerzos Aéreos Hispano-Alemanes (Zaragoza); División de Reserva (Burgos o Zaragoza).",
   "republican": "Ejército del Este (Barcelona o Lleida)."
  },
  {
@@ -76,7 +76,7 @@
  {
   "date": "Sep–Oct 1938",
   "event": "Retirada de Brigadas Internacionales y reducción del CTV italiano en una unidad.",
-  "nationalist": "Reemplazos ordinarios.",
+  "nationalist": "Cuerpo de Ejército de Reserva (Lleida o Zaragoza); reemplazos ordinarios.",
   "republican": "Reemplazos ordinarios."
  },
  {
@@ -92,7 +92,7 @@
  },
  {
   "date": "Mar–Abr 1939",
-  "event": "Fin de campaña. Victoria total por eliminación o superioridad 10:1. Si no, recuento de ciudades y provincias al terminar el turno republicano.",
+  "event": "Fin de campaña. Victoria total por eliminación o superioridad 10:1. Si no, gana quien tenga más puntos de victoria (producción de sus ciudades) al terminar el turno republicano.",
   "nationalist": "Sin refuerzos históricos externos.",
   "republican": "Sin refuerzos históricos externos."
  }

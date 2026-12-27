@@ -217,6 +217,29 @@ func steer(rules: Rules, fleet: int, goals: Array, avoid_zoc: bool) -> Vector2i:
 	return best
 
 
+func sail(rules: Rules, fleet: int, goals: Array, avoid_zoc: bool, dice: int) -> String:
+	var ship: Dictionary = rules.units[fleet]
+	var destination := steer(rules, fleet, goals, avoid_zoc)
+	var nearest := INF
+	for goal in goals:
+		nearest = minf(nearest, Rules.distance(destination, goal))
+	if nearest > 1 and rules.can_voyage(fleet):
+		var best := destination
+		var best_score := nearest - 2.0
+		for cell in rules.voyage_reachable(fleet):
+			var score := INF
+			for goal in goals:
+				score = minf(score, Rules.distance(cell, goal))
+			if score < best_score:
+				best_score = score
+				best = cell
+		if best != destination and rules.voyage(fleet, best):
+			return "VOYAGE"
+	if destination == ship.position:
+		return ""
+	return rules.move_fleet(fleet, destination, dice)
+
+
 func naval_turn(rules: Rules, level: int, random: RandomNumberGenerator) -> Array[String]:
 	var log: Array[String] = []
 	var africa_armies := waiting_in_africa(rules)
@@ -244,11 +267,9 @@ func naval_turn(rules: Rules, level: int, random: RandomNumberGenerator) -> Arra
 					log.append(tr("%s embarca en %s") % [rules.units[army].name, ship.name])
 			if not ship.cargo.is_empty():
 				var harbors := iberian_harbors(rules)
-				var destination := steer(rules, fleet, harbors, level >= 1)
-				if destination != ship.position:
-					var outcome := rules.move_fleet(fleet, destination, Rules.roll_die(random))
-					if outcome.begins_with("INTERCEPT"):
-						log.append(tr("%s interceptado: %s") % [ship.name, outcome.trim_prefix("INTERCEPT_")])
+				var outcome := sail(rules, fleet, harbors, level >= 1, Rules.roll_die(random))
+				if outcome.begins_with("INTERCEPT"):
+					log.append(tr("%s interceptado: %s") % [ship.name, outcome.trim_prefix("INTERCEPT_")])
 				while ship.alive and not ship.cargo.is_empty() and ship.position in harbors:
 					var name := rules.disembark(fleet, ship.position)
 					if name.is_empty():
@@ -262,7 +283,7 @@ func naval_turn(rules: Rules, level: int, random: RandomNumberGenerator) -> Arra
 				if pickups.is_empty():
 					pickups.append(ceuta)
 				if ship.position not in pickups:
-					rules.move_fleet(fleet, steer(rules, fleet, pickups, level >= 1), 1)
+					sail(rules, fleet, pickups, level >= 1, 1)
 			continue
 		if level == 0:
 			var options := rules.naval_reachable(fleet).keys()
@@ -281,9 +302,9 @@ func naval_turn(rules: Rules, level: int, random: RandomNumberGenerator) -> Arra
 					rules.naval_battle_strength(defenders, [fleet])) >= level + 1:
 				targets.append(enemy.position)
 		if not targets.is_empty():
-			rules.move_fleet(fleet, steer(rules, fleet, targets, false), 1)
+			sail(rules, fleet, targets, false, 1)
 		elif not hostile_coast(rules).is_empty():
-			rules.move_fleet(fleet, steer(rules, fleet, hostile_coast(rules), false), 1)
+			sail(rules, fleet, hostile_coast(rules), false, 1)
 	return log
 
 
@@ -318,11 +339,9 @@ func landing_turn(rules: Rules, fleet: int, level: int) -> Array[String]:
 		ship.landing = true
 	if goals.is_empty():
 		goals = iberian_harbors(rules)
-	var destination := steer(rules, fleet, goals, true)
-	if destination != ship.position:
-		var outcome := rules.move_fleet(fleet, destination, Rules.roll_die(rules.random))
-		if outcome.begins_with("INTERCEPT"):
-			log.append(tr("%s interceptado: %s") % [ship.name, outcome.trim_prefix("INTERCEPT_")])
+	var outcome := sail(rules, fleet, goals, true, Rules.roll_die(rules.random))
+	if outcome.begins_with("INTERCEPT"):
+		log.append(tr("%s interceptado: %s") % [ship.name, outcome.trim_prefix("INTERCEPT_")])
 	if not ship.alive or ship.cargo.is_empty():
 		return log
 	for goal in goals:

@@ -1,5 +1,6 @@
 {
  "note": "Despliegue y refuerzos inspirados en la plantilla original (NAC 1984); valores de ficha simplificados para el prototipo. Un único acorazado 4-3 por bando.",
+ "travesia_naval": 4,
  "units": [
   {
    "id": "NAT_AFR_1",
@@ -893,7 +894,7 @@
    "type": "ARMY",
    "movement_allowance": 4,
    "withdraw_turn": 14,
-   "entry_turn": 2,
+   "entry_turn": 3,
    "spawn": [
     "ALI"
    ]
@@ -908,7 +909,7 @@
    "type": "ARMY",
    "movement_allowance": 4,
    "withdraw_turn": 14,
-   "entry_turn": 2,
+   "entry_turn": 3,
    "spawn": [
     "CAR"
    ]
@@ -988,7 +989,7 @@
    "type": "ARMY",
    "movement_allowance": 4,
    "withdraw_turn": 14,
-   "entry_turn": 3,
+   "entry_turn": 4,
    "spawn": [
     "VLC"
    ]
@@ -1003,7 +1004,7 @@
    "type": "ARMY",
    "movement_allowance": 4,
    "withdraw_turn": 14,
-   "entry_turn": 3,
+   "entry_turn": 4,
    "spawn": [
     "ALI"
    ]
@@ -1018,7 +1019,7 @@
    "type": "ARMY",
    "movement_allowance": 4,
    "withdraw_turn": 14,
-   "entry_turn": 3,
+   "entry_turn": 4,
    "spawn": [
     "VLC",
     "ALI"
@@ -1681,6 +1682,51 @@
    "entry_turn": 4,
    "spawn": [
     "VLC"
+   ]
+  },
+  {
+   "id": "NAT_DIV_EXTRA_6",
+   "name": "Brigada de Choque",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 4,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "entry_turn": 6,
+   "spawn": [
+    "SEV",
+    "CAD"
+   ]
+  },
+  {
+   "id": "NAT_DIV_EXTRA_10",
+   "name": "División de Reserva",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 4,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "entry_turn": 10,
+   "spawn": [
+    "ZAR",
+    "BUR"
+   ]
+  },
+  {
+   "id": "NAT_DIV_EXTRA_14",
+   "name": "Cuerpo de Ejército de Reserva",
+   "faction": "NATIONALIST",
+   "category": "LAND",
+   "sub": "REGULAR",
+   "combat_strength": 4,
+   "type": "ARMY",
+   "movement_allowance": 4,
+   "entry_turn": 14,
+   "spawn": [
+    "LLE",
+    "ZAR"
    ]
   }
  ],

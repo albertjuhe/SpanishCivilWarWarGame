@@ -45,7 +45,7 @@ Búsquedas sin resultado: Scribd, BoardGameGeek (bloquea el acceso automático),
 - Juega primero el bando Nacional y después el Republicano.
 - Apilamiento máximo: 3 unidades terrestres al terminar el movimiento.
 - Victoria total: aniquilación, rendición o superioridad 10:1 en fichas sobre el tablero.
-- Victoria por puntos: más ciudades y provincias controladas al terminar el turno 17.
+- Victoria por puntos: más puntos de victoria al terminar el turno 17. Cada ciudad controlada vale su producción (Madrid y Barcelona 4; Bilbao, Valencia, Sevilla y Zaragoza 3). Al empezar, cada bando tiene 40.
 
 ## 3. Secuencia del turno
 
@@ -138,7 +138,7 @@ Con el dado anterior (`[1, 2, 3, 4, 5, 5]`), a 2:1 se ganaba 1 de cada 3 veces; 
 
 - Cada barco lleva hasta 2 unidades terrestres.
 - Embarque en puerto propio, con barco y tropas en el mismo puerto al inicio de la fase. Una unidad que ya se movió por tierra no embarca.
-- Cada barco navega tantos hexágonos como su factor de movimiento (segundo número de la ficha: acorazado 4-3, crucero 3-4, destructor y submarino 2-4, transporte 1-3). Si pasa junto a una flota enemiga o entra en su hexágono, esta puede interceptarlo. Si el transporte es eliminado, mueren las tropas; si se retira, se aborta el desembarco.
+- Cada barco navega tantos hexágonos como su factor de movimiento (segundo número de la ficha: acorazado 4-3, crucero 3-4, destructor y submarino 2-4, transporte 1-3). En la campaña (`travesia_naval: 4` en `data/scenario_1936.json`), un barco sin mover, sin haber combatido y fuera de la ZOC naval enemiga puede hacer una **travesía** de hasta 4 veces su factor (destinos amarillos). La ruta no puede pasar junto a una flota enemiga. Después, ese turno, el barco no combate, no bombardea ni hace desembarco anfibio, y solo desembarca tropas en un puerto propio. Los retos y tutoriales no tienen travesía. Si pasa junto a una flota enemiga o entra en su hexágono, esta puede interceptarlo. Si el transporte es eliminado, mueren las tropas; si se retira, se aborta el desembarco.
 - Desembarco en puerto propio: hasta 5 hexágonos de movimiento posterior y, salvo regla del escenario, sin combate ese turno.
 - Desembarco anfibio en costa adyacente: asalto con −1 columna. Si falla y no hay retirada, las tropas se eliminan.
 - Una flota en puerto ocupa el hexágono de la ciudad. En el mapa se dibuja más pequeña, en el borde de la ciudad que da al mar y unida a ella con una raya (`dock_direction()`), con el número de barcos si hay más de uno; las tropas de la ciudad se desplazan hacia tierra.
@@ -281,10 +281,10 @@ Normas generales:
 	- `flags_hex` (91×7: ciudad, puerto, aeródromo, fortificación, río, puente, carretera).
 	- `meta_hex`, `zoc_enemiga` y `suministro_hex` (91).
 	- `puentes`: lista de `[hex, dirección]`.
-	- `fichas`: lista con `hex`, `hueco` (0–4: tierra primero, luego mar y aire), `id`, `fuerza` efectiva, `movimiento` restante, `bando`, `unidad`, `suministro`, `ha_atacado` y `reserva`.
-  - `legales`: por unidad propia, índices de casilla de `mover`, `marcha`, `navegar`, `cambio_base` y `puente` (movimiento), o de `atacar` y `bombardear` (combate). Solo incluye las que caen dentro de la ventana.
+	- `fichas`: lista con `hex`, `hueco` (0–4: tierra primero, luego mar y aire), `id`, `fuerza` efectiva, `movimiento` restante, `bando`, `unidad`, `suministro`, `ha_atacado`, `reserva` y `herida`.
+  - `legales`: por unidad propia, índices de casilla de `mover`, `marcha`, `navegar`, `travesia`, `cambio_base` y `puente` (movimiento), o de `atacar` y `bombardear` (combate). Solo incluye las que caen dentro de la ventana.
   - `jugada`:
-	- `tipo`: `MOVER`, `MARCHA`, `NAVEGAR`, `EMBARCAR`, `DESEMBARCAR`, `PUENTE`, `PUENTE_AEREO`, `TRANSPORTE_AEREO`, `CAMBIO_BASE`, `ATACAR`, `COMBATE_NAVAL`, `DESEMBARCO_ANFIBIO`, `BOMBARDEAR`, `AVANZAR`, `RECLUTAR` o `FORTIFICAR`.
+	- `tipo`: `MOVER`, `MARCHA`, `NAVEGAR`, `TRAVESIA`, `EMBARCAR`, `DESEMBARCAR`, `PUENTE`, `PUENTE_AEREO`, `TRANSPORTE_AEREO`, `CAMBIO_BASE`, `ATACAR`, `COMBATE_NAVAL`, `DESEMBARCO_ANFIBIO`, `BOMBARDEAR`, `AVANZAR`, `RECLUTAR` o `FORTIFICAR`.
 	- `unidad`, `ficha`, `origen` y `destino` (índice de la ventana, o −1 si queda fuera), más `origen_qr` y `destino_qr` absolutos.
   - `efecto`: resultado de la tabla, dado, columna, ataque y defensa en los combates; acierto o fallo en los bombardeos; volar o tender en los puentes.
   - `resultado`: 1 si la facción de ese paso ganó el reto y 0 si lo perdió.
@@ -299,18 +299,19 @@ Abre la carpeta en Godot 4.7.2 y pulsa F5. Eliges bando (República o Nacional) 
 - Mapa de 43×38 hexágonos (~35 km) generado desde la foto del tablero por `tools/build_map_1936.py`: mar, llanura, montaña, Portugal, Francia y resto del norte de África como neutrales, Baleares, recuadro de Canarias y protectorado.
 - 60 ciudades del catálogo con control inicial, producción y puertos. Se sitúan por latitud y longitud reales con una corrección local calibrada en 19 puntos de costa, porque las `(q, r)` del catálogo mezclaban sistemas de coordenadas.
 - Ocho ríos principales (Ebro, Duero, Tajo, Guadiana, Guadalquivir, Júcar, Segura y Miño) en las aristas, trazados con coordenadas reales; −1 columna al atacar a través de ellos.
-- Despliegue completo del turno 1 y los 45 refuerzos de los turnos 2–16, con ciudad alternativa, puertos para barcos y la condición soviética del turno 13.
+- Despliegue completo del turno 1 y los 48 refuerzos de los turnos 2–16, con ciudad alternativa, puertos para barcos y la condición soviética del turno 13.
 - Retirada en el turno 14 de las Brigadas Internacionales y de los Voluntarios Italianos (la unidad del CTV elegida).
 - Puente aéreo en los turnos 1–2 para dos ejércitos desde Ceuta/Tetuán a Sevilla o Cádiz, con intercepción si hay aviación republicana a su alcance.
 - Apilamiento 3, ZOC, montaña prohibida a guarniciones, Estrecho infranqueable por tierra.
 - CRT con ciudad, montaña y río; retiradas de 2 hexágonos; intercambio con pérdida mínima suficiente; avance tras combate.
 - Producción con el control al inicio del turno; los PP solo se gastan en fortificaciones (3 PP, máximo 2 por bando).
-- Suministro al inicio del turno de cada bando. Son fuentes las ciudades propias con 2 PP o más, y los puertos propios que no estén bloqueados (hay flota enemiga al lado y ninguna propia). Ninguna fuente puede tener enemigos dentro. La ruta va por tierra, por territorio propio y fuera de la ZOC enemiga. Un hexágono con una unidad terrestre propia siempre deja pasar. Una unidad aislada combate con la mitad de su fuerza (redondeando hacia abajo, mínimo 1). Si todos los defensores están aislados, el ataque sube 1 columna. Las ciudades sin conexión no aportan PP ese turno. Las fichas aisladas llevan una esquina naranja con «½». Oviedo empieza aislada.
+- Suministro al inicio del turno de cada bando. Son fuentes las ciudades propias con 2 PP o más, y los puertos propios que no estén bloqueados (hay flota enemiga al lado y ninguna propia). Ninguna fuente puede tener enemigos dentro. La ruta va por tierra, por territorio propio y fuera de la ZOC enemiga. Un hexágono con una unidad terrestre propia siempre deja pasar. Una unidad aislada combate con la mitad de su fuerza (redondeando hacia abajo, mínimo 1). Si todos los defensores están aislados, el ataque sube 1 columna. Las ciudades sin conexión no aportan PP ese turno. Las fichas aisladas llevan una esquina naranja con «½». Oviedo empieza aislada.\n- Desgaste: un acierto de bombardeo hiere a la ficha más débil (esquina roja «−»): combate con la mitad de su fuerza hasta el final de su propio turno, cuando se recupera. Si ya estaba herida o sin suministro, el acierto la elimina. Los bombardeos contra aviones y el fuego antiaéreo eliminan con normalidad.
 - Control por provincias (`data/provinces_1936.json`): 52 provincias con capital, ciudades y bando de julio de 1936. Baleares se divide en Mallorca/Ibiza y Menorca. Cada hexágono de tierra pertenece a la provincia de la ciudad más cercana por tierra, y el mapa colorea el territorio y dibuja las fronteras.
   - Un ejército que se mueve hace suyo todo el camino recorrido.
-  - Al final del turno de cada bando, una provincia cuya capital controla y sin tropas terrestres enemigas pasa entera a su poder, ciudades incluidas.
+  - Al final del turno de cada bando, una provincia cuya capital controla y sin tropas terrestres enemigas pasa entera a su poder, ciudades incluidas. Solo si la capital está abastecida desde ciudades que ya eran suyas al empezar la ronda: una incursión aislada toma la capital, pero no la provincia.
+  - Entrar en una ciudad enemiga detiene la ficha (como la ZOC), y la marcha estratégica no puede entrar ni pasar por ciudades enemigas.
   - Un hexágono enemigo vacío, junto a tropas propias y fuera de la ZOC enemiga, también cambia de bando, salvo las ciudades.
-  - La provincia pertenece a quien tiene su capital. La victoria por puntos suma ciudades y provincias.
+  - La provincia pertenece a quien tiene su capital. La victoria por puntos solo cuenta la producción de las ciudades.
 - Flota:
   - Movimiento con el factor propio de cada barco por turno. Un barco se detiene al entrar junto a una flota enemiga o en un puerto propio, y no puede entrar donde haya flota enemiga.
   - Cada barco lleva 2 unidades terrestres. Embarcan en un puerto propio si ni el barco ni la unidad se han movido; en pantalla, botón **Embarcar**.
@@ -343,7 +344,7 @@ Abre la carpeta en Godot 4.7.2 y pulsa F5. Eliges bando (República o Nacional) 
   - Desde el turno 2, cada bando puede construir 2 más (3 PP) en un hexágono con una unidad propia.
   - La fortificación desaparece si el enemigo entra en el hexágono o se queda con la provincia.
   - El rival fortifica sus ciudades de 2 PP o más que estén a 2 hexágonos o menos de una ciudad enemiga.
-- Victoria por aniquilación, superioridad 10:1 o ciudades + provincias al final.
+- Victoria por aniquilación, superioridad 10:1 o puntos de victoria (producción de las ciudades) al final.
 - Zoom (rueda, pellizco, trackpad), arrastre del mapa y botón **Encuadrar**.
 
 **Supuestos del prototipo**
@@ -351,7 +352,7 @@ Abre la carpeta en Godot 4.7.2 y pulsa F5. Eliges bando (República o Nacional) 
 - La silueta y la escala se aproximan a la foto; los ríos no se copian del tablero.
 - Los PP solo se gastan en fortificaciones (3 PP, máximo 2 por bando). No hay reclutamiento ni reconstrucción con PP: las tropas nuevas llegan únicamente por el calendario de refuerzos.
 - Si una unidad terrestre enemiga entra en el hexágono de un avión o un barco, estos quedan eliminados, junto con las tropas embarcadas. Si el avión estaba en una ciudad, se destruye en tierra: la interfaz lo indica con un mensaje («El avión enemigo … queda destruido en tierra al ocupar la base»). Un avión no puede cambiar de base a una ciudad que tenga un avión enemigo, de modo que dos aviones enemigos no pueden coexistir en la misma base.
-- El apoyo aéreo es automático para los combates; además, en la fase de Combate un avión puede bombardear directamente aviones, tierra o barcos dentro de su alcance (dado 2/4/5). El factor aire-superficie son las rallitas de la ficha: se usa al atacar desde el aire y al defenderse de un avión. Los aviones eliminados no se reconstruyen.
+- El apoyo aéreo es automático para los combates; además, en la fase de Combate un avión puede bombardear directamente aviones, tierra o barcos dentro de su alcance (dado 2/4/5). El factor aire-superficie son las rallitas de la ficha: se usa al atacar desde el aire y al defenderse de un avión. Los aviones eliminados no se reconstruyen. Un acierto contra una ficha de superficie la hiere en vez de eliminarla, salvo que ya estuviera herida o sin suministro.
 - Roles aéreos (`air_role`): **caza** (2-6, 2 rallitas) suma +1 en duelo aéreo y a superficie solo acierta con 4 o 5; **caza-bombardero** (3-6, 3 rallitas, marca «FB») es polivalente; **bombardero** (2-4, 4 rallitas) ataca tierra, barcos y puentes, pero no aviones y resta 1 en duelo; **transporte** (1-4, 0 rallitas).
 - Roles navales: **acorazado** 4-3 (4 rallitas), **crucero** 3-4 (3), **destructor** 2-4 (2), **submarino** 2-4 (2) y **transporte** 1-3 (1). El destructor suma +1 contra submarinos y es el único barco que puede atacarlos; el submarino no puede atacar destructores y solo aviones o destructores pueden atacarlo. Contra **cruceros y acorazados** el submarino lanza **torpedos** con tirada propia: 2 hunde el buque, 3 falla, 4 el submarino se retira y 5 lo hunden. Acorazados y cruceros bombardean a 2 hexágonos; destructores y submarinos no bombardean puentes ni tierra.
 - Eventos condicionales (se comprueban al final de cada turno y al empezar la producción):
@@ -390,7 +391,7 @@ Ninguno de la lista prevista. Quedan como mejoras posibles:
 | :--- | :--- | :--- |
 | Puentes | Manual 5.1 y 8 | Un río solo se cruza por un puente. Sin el manual del tablero, hay puente donde una carretera cruza un río (31). Se dibujan como un tablón marrón; los volados, con un aspa roja. Los retos pueden añadir (`extra_bridges`) o volar (`destroyed_bridges`) puentes. |
 | Ingenieros (1-2) | Manual 5.2 y 8 | En movimiento, botón **Puentes**: vuelan un puente de su hexágono o tienden uno hacia un hexágono vecino sin enemigos. Después no se mueven ni atacan ese turno. Las casillas naranjas llevan la etiqueta «Volar puente» o «Tender puente»; tocar la etiqueta o el propio puente cuenta como tocar la casilla (`_special_target_at`), porque la etiqueta sobresale hacia las casillas vecinas. |
-| Bombardeo a 2 hexágonos | Manual 8 | En combate. Artillería pesada (botón **Bombardear**), acorazados y cruceros contra fichas de superficie; bombarderos solo contra puentes. Acierta con 2, 4 o 5 y elimina la ficha más débil o el puente. No da avance: si deja la casilla vacía, un mensaje avisa de que se entra en el movimiento del turno siguiente. |
+| Bombardeo a 2 hexágonos | Manual 8 | En combate. Artillería pesada (botón **Bombardear**), acorazados y cruceros contra fichas de superficie; bombarderos solo contra puentes. Acierta con 2, 4 o 5 y hiere a la ficha más débil (fuerza a la mitad hasta el final de su turno) o destruye el puente; si ya estaba herida o aislada, la elimina. No da avance: si deja la casilla vacía, un mensaje avisa de que se entra en el movimiento del turno siguiente. |
 | Clases de barco | Manual 5.2 | Acorazado, crucero, destructor y transporte. Solo los transportes llevan tropas. Los barcos de guerra no asaltan casillas de tierra: apoyan desde el mar adyacente o bombardean (acorazados y cruceros). Si se toca una ciudad con uno seleccionado en combate, un mensaje lo explica y dice a qué distancia está. |
 | Aviones de transporte | Manual 5.2 | Llevan una tropa terrestre, sin mover, de un aeródromo propio a otro dentro de su alcance (8). No apoyan combates. |
 | Portugal | Manual 5.2 y 7 | Neutral hasta que una ficha republicana entra a propósito. Entonces sus dos ejércitos combaten del lado nacional. Los nacionales no entran antes. |
@@ -513,6 +514,7 @@ Ninguno de la lista prevista. Quedan como mejoras posibles:
   - `choose_bombard`: los bombarderos vuelan un puente cuando hay más fuerza enemiga que propia a 2 casillas.
   - `landing_turn`: un transporte que no hace falta para traer tropas de África embarca ejércitos en su puerto si el objetivo costero está a 4 casillas o más. Navega hacia él y asalta si la proporción es buena; si no, desembarca al lado.
   - Los buques de guerra sin presa naval navegan hacia la ciudad objetivo costera para bombardearla y apoyar.
+  - `sail`: si el objetivo queda fuera del alcance táctico y la travesía acerca al barco 2 casillas más, la IA hace travesía.
 - Comprobación (diciembre de 2026):
   - Con `tools/generate_dataset.gd` se jugaron 4 partidas por reto con bots de nivel 1 y 2, sin exploración. Las victorias del bando del reto bajan de unas 3/4 en los primeros niveles a 0–1/4 en los últimos.
   - El bot no planea rutas, cercos ni orden de puentes, así que pierde retos fáciles para una persona: Sin mojarse (ataca cruzando el río) y Volar el puente. La solución guionizada de Volar el puente se sigue superando.

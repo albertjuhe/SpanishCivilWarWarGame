@@ -107,7 +107,8 @@ func income_text(faction: String) -> String:
 func ending(success: bool) -> Array[String]:
 	if success:
 		return [tr("¡Tutorial completado!"), tr("Has conquistado [b]Málaga[/b] y [b]Jaén[/b]. Ya sabes mover, atacar, usar la aviación y la flota, " +
-			"desembarcar, manejar los puentes y fortificar con PP.\n\nEn la partida completa hay 17 turnos, toda España y un rival que piensa. ¡Suerte!")]
+			"desembarcar, manejar los puentes y fortificar con PP.\n\nEn la partida completa hay 17 turnos, toda España y un rival que piensa. " +
+			"Si nadie logra la victoria total, gana quien sume más [b]puntos de victoria[/b]: la producción de sus ciudades (Madrid y Barcelona valen 4). ¡Suerte!")]
 	var missing := PackedStringArray()
 	for pair in [["MAL", "Málaga"], ["JAE", "Jaén"]]:
 		if not owns(pair[0]):
@@ -354,6 +355,8 @@ func _build() -> void:
 		"Cada barco tiene un [b]factor de movimiento[/b]: el segundo número de su ficha. La [b]Flotilla del Estrecho[/b] " +
 		"es [b]1-3[/b], así que navega hasta 3 casillas por turno.\n\nLas casillas azules son las alcanzables. " +
 		"Un barco se detiene al llegar junto a una flota enemiga y, si lleva tropas, puede ser interceptado.\n\n" +
+		"En la campaña, un barco que empieza lejos de flotas enemigas también puede hacer una [b]travesía[/b] de hasta 4 veces su " +
+		"factor (casillas amarillas), sin pasar junto al enemigo. Ese turno no combate y solo desembarca en un puerto propio.\n\n" +
 		"Este turno acércate a la casilla marcada; el próximo llegarás frente a [b]Málaga[/b].\n\n" +
 		"[b]Haz esto:[/b] selecciona la flotilla en Ceuta y llévala a la casilla marcada.",
 		{"select": ["TUT_FLEET"], "unit": "TUT_FLEET", "cells": func(): return [CONVOY_STAND],
@@ -428,7 +431,7 @@ func _build() -> void:
 			"skip": func(): return not alive("TUT_CRUISER")})
 	_step("Marcha estratégica",
 		"Un ejército que empieza lejos del enemigo puede hacer [b]marcha estratégica[/b]: hasta 7 casillas (las amarillas), " +
-		"pero esa ficha no podrá atacar este turno.\n\n[b]Haz esto:[/b] selecciona el [b]Ejército de África I[/b] en Sevilla " +
+		"pero esa ficha no podrá atacar este turno ni entrar en ciudades enemigas.\n\n[b]Haz esto:[/b] selecciona el [b]Ejército de África I[/b] en Sevilla " +
 		"y llévalo a la casilla marcada junto a Córdoba.",
 		{"select": ["TUT_AFR1"], "unit": "TUT_AFR1", "cells": func(): return strategic_target(), "event": "strategic",
 			"skip": func(): return strategic_cells.is_empty(), "enter": func(): _find_strategic_target(),
