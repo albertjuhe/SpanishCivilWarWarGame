@@ -9,6 +9,7 @@ Incluye un rival controlado por la IA, tres niveles de dificultad, tutoriales de
 ### Idea: un agente de IA que juegue
 
 El objetivo es entrenar un agente capaz de jugar partidas completas y tomar decisiones tácticas y estratégicas, no solo seguir reglas. Para ello el juego graba cada jugada en JSONL con el estado del tablero, las acciones legales, la acción tomada, su efecto y el resultado final; ese dataset alimenta modelos supervisados y de refuerzo.
+https://github.com/albertjuhe/SpanishCivilWarWarGameModel
 
 La cabecera de cada partida incluye un vocabulario global y congelado de unidades (`data/vocabulario_unidades.json`) para usar como tabla de embeddings, de modo que los identificadores numéricos sean iguales en todas las partidas. La idea es separar la investigación del entorno del modelado: primero generar datos diversos con bots y exploración, después entrenar y evaluar un agente que aprenda a maniobrar, combatir, abastecer y ganar retos.
 
