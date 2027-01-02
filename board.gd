@@ -2048,13 +2048,20 @@ func _draw_stack(font: Font, cell: Vector2i, center: Vector2, radius: float) -> 
 		return
 	if selected in support:
 		_draw_counter(font, rules.units[selected], Rect2(center - Vector2(radius * 0.56, radius * 0.5), Vector2(radius * 1.12, radius)), radius)
+		if support.size() > 1 and radius >= 10:
+			var others := PackedStringArray()
+			for index in support:
+				if index != selected:
+					others.append("Av" if rules.units[index].category == "AIR" else "Fl")
+			_center_text(font, center + Vector2(-radius * 0.62, radius * 0.75), "+" + " ".join(others),
+				clampi(roundi(radius * 0.36), 8, 16), FACTION_FRAMES[rules.units[selected].faction], Color(0, 0, 0, 0.8))
 		return
 	if not land.is_empty() and not docked.is_empty():
 		center -= dock_direction(cell) * radius * 0.32
 	if not land.is_empty():
 		var index: int = selected if selected in land else land[0]
 		for other in land:
-			if rules.units[other].combat_strength > rules.units[index].combat_strength and selected not in land:
+			if selected not in land and _stronger(rules.units[other], rules.units[index]):
 				index = other
 		_draw_counter(font, rules.units[index], Rect2(center - Vector2(radius * 0.64, radius * 0.56), Vector2(radius * 1.28, radius * 1.12)), radius)
 		if land.size() > 1:
@@ -2063,9 +2070,10 @@ func _draw_stack(font: Font, cell: Vector2i, center: Vector2, radius: float) -> 
 			_center_text(font, badge + Vector2(0, radius * 0.12), str(land.size()), clampi(roundi(radius * 0.32), 7, 16), Color.WHITE)
 	if not support.is_empty():
 		var labels := PackedStringArray()
-		var unit: Dictionary = rules.units[support[0]]
+		var shown: int = _display_index(support)
+		var unit: Dictionary = rules.units[shown]
 		for index in support:
-			if index != support[0] or not land.is_empty():
+			if index != shown or not land.is_empty():
 				labels.append("Av" if rules.units[index].category == "AIR" else "Fl")
 		if land.is_empty():
 			_draw_counter(font, unit, Rect2(center - Vector2(radius * 0.56, radius * 0.5), Vector2(radius * 1.12, radius)), radius)
@@ -2094,12 +2102,26 @@ func dock_direction(cell: Vector2i) -> Vector2:
 	return direction
 
 
+func _stronger(first: Dictionary, second: Dictionary) -> bool:
+	var first_value := int(first.combat_strength) - (2 if first.get("damaged", false) else 0)
+	var second_value := int(second.combat_strength) - (2 if second.get("damaged", false) else 0)
+	return first_value > second_value
+
+
+func _display_index(stack: Array) -> int:
+	var chosen: int = stack[0]
+	for index in stack:
+		if _stronger(rules.units[index], rules.units[chosen]):
+			chosen = index
+	return chosen
+
+
 func _draw_docked(font: Font, cell: Vector2i, center: Vector2, radius: float, docked: Array) -> void:
 	var direction := dock_direction(cell)
 	var index: int = selected if selected in docked else docked[0]
 	if selected not in docked:
 		for other in docked:
-			if rules.units[other].combat_strength > rules.units[index].combat_strength:
+			if _stronger(rules.units[other], rules.units[index]):
 				index = other
 	var spot := center + direction * radius * 1.12
 	var box := Rect2(spot - Vector2(radius * 0.36, radius * 0.31), Vector2(radius * 0.72, radius * 0.62))
@@ -2125,10 +2147,10 @@ func _draw_counter(font: Font, unit: Dictionary, box: Rect2, radius: float) -> v
 	elif radius >= 8:
 		var font_size := clampi(roundi(radius * 0.44), 7, 20)
 		_center_text(font, box.get_center() + Vector2(0, font_size * 0.35), counter_label(unit), font_size, COUNTER_INK)
-	if unit.category == "LAND" and (not unit.get("supplied", true) or unit.get("damaged", false)):
+	var isolated: bool = unit.category == "LAND" and not unit.get("supplied", true)
+	if unit.get("damaged", false) or isolated:
 		var corner := box.position + Vector2(0, box.size.y)
 		var mark := maxf(4.0, radius * 0.22)
-		var isolated: bool = not unit.get("supplied", true)
 		canvas.draw_colored_polygon(PackedVector2Array([corner, corner + Vector2(mark * 2, 0), corner + Vector2(0, -mark * 2)]), Color("#ff8c1a") if isolated else Color("#c8382a"))
 		if radius >= 14:
 			_center_text(font, corner + Vector2(mark * 0.6, -mark * 0.3), "½" if isolated else "−", clampi(roundi(radius * 0.3), 7, 14), Color.BLACK)
